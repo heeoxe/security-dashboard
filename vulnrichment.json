@@ -1,5 +1,95 @@
 [
   {
+    "cve": "CVE-2023-5349",
+    "title": "Draw while calling getdrawinfo()",
+    "desc": "A memory leak flaw was found in ruby-magick, an interface between Ruby and ImageMagick. This issue can lead to a denial of service (DOS) by memory exhaustion.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-401"
+    ],
+    "affected": [
+      {
+        "vendor": "n/a",
+        "product": "rmagick"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat 3scale API Management Platform 2"
+      },
+      {
+        "vendor": "Fedora",
+        "product": "Fedora"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2023-10-30",
+    "updated": "2026-11-29",
+    "url": "https://access.redhat.com/security/cve/CVE-2023-5349",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-11-28",
+    "url": "https://go.dev/issue/80405",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-42504",
+    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "mime"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-06-02",
+    "updated": "2026-11-28",
+    "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134401",
+    "title": "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially",
+    "desc": "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Google",
+        "product": "Chrome"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-125163",
     "title": "TYPO3 CMS - Unrestricted File Upload in Form Framework",
     "desc": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty allowedMimeTypes list was treated as \"no restriction\". Forms containing upload elements without any configured MIME type, for example in manually created form definitions or when all MIME types were deselected in the form editor, accepted any ",
@@ -312,50 +402,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-137058",
-    "title": "cron-parser before 5.10.1 Unbounded Memory Allocation via CronExpressionParser.parse()",
-    "desc": "Cron-parser before 5.10.1 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-770"
-    ],
-    "affected": [
-      {
-        "vendor": "harrisiirak",
-        "product": "cron-parser"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-28",
-    "url": "https://github.com/harrisiirak/cron-parser/security/advisories/GHSA-r9w7-75q6-r884",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-137089",
-    "title": "merge-deep-composed before 0.1.6 Prototype Pollution via _mergeDeepOne()",
-    "desc": "merge-deep-composed before 0.1.6 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
-    "cvss": 7.3,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-1321"
-    ],
-    "affected": [
-      {
-        "vendor": "shanewholloway",
-        "product": "merge-deep-composed"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-28",
-    "url": "https://github.com/shanewholloway/node-merge-deep-composed/security/advisories/GHSA-g838-x865-33cw",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-63304",
     "title": "AVideo before 29.1.0 OS Command Injection via listFFmpegProcesses",
     "desc": "AVideo before 29.1.0 contains an OS command injection vulnerability in plugin/API/standAlone/functions.php where the listFFmpegProcesses() function interpolates unsanitized keyword parameters inside single quotes without escaping. Attackers who can craft a valid encrypted codeToExec payload can break out of the single-quoted grep context and execute arbitrary OS commands as the web-server user.",
@@ -419,28 +465,6 @@
     "published": "2026-07-29",
     "updated": "2026-11-28",
     "url": "https://joshua.hu/cjson-json-parser-cve-vulnerabilities",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-69697",
-    "title": "Faveo Helpdesk through 2.0.3 and 2.0.4.RC.1 Unauthenticated SSRF via checkUrl API Endpoint",
-    "desc": "Faveo Helpdesk (Community) through 2.0.3 and 2.0.4.RC.1 contains a server-side request forgery vulnerability in ApiExceptAuthController::checkUrl(), reachable through the unauthenticated and unthrottled GET /api/v1/helpdesk/url route, which validates the url parameter only as a well-formed URL, appends the fixed path api/v1/helpdesk/check-url and fetches it with curl with TLS certificate verificat",
-    "cvss": 5.8,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "Ladybird Web Solution",
-        "product": "Faveo Helpdesk"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-28",
-    "url": "https://github.com/faveosuite/faveo-helpdesk/commit/2aa2c249a50cb321795b5dc727bb6a612c484815",
     "source": "CISA Vulnrichment"
   },
   {
@@ -617,28 +641,6 @@
     "published": "2026-11-03",
     "updated": "2026-11-28",
     "url": "https://github.com/hathach/tinyusb/releases/tag/0.21.0",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-132876",
-    "title": "Dreamweaver Desktop | Dependency on Vulnerable Third-Party Component (CWE-1395)",
-    "desc": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope is",
-    "cvss": 7.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-1395"
-    ],
-    "affected": [
-      {
-        "vendor": "Adobe",
-        "product": "Dreamweaver Desktop"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-27",
-    "updated": "2026-11-28",
-    "url": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-223.html",
     "source": "CISA Vulnrichment"
   },
   {
@@ -2900,6 +2902,94 @@
     "published": "2026-10-22",
     "updated": "2026-11-28",
     "url": "https://access.redhat.com/errata/RHSA-2026:102252",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-132876",
+    "title": "Dreamweaver Desktop | Dependency on Vulnerable Third-Party Component (CWE-1395)",
+    "desc": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope is",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1395"
+    ],
+    "affected": [
+      {
+        "vendor": "Adobe",
+        "product": "Dreamweaver Desktop"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "url": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-223.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137058",
+    "title": "cron-parser through 5.10.0 Unbounded Memory Allocation via CronExpressionParser.parse()",
+    "desc": "Cron-parser through 5.10.0 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-770"
+    ],
+    "affected": [
+      {
+        "vendor": "harrisiirak",
+        "product": "cron-parser"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-27",
+    "url": "https://github.com/harrisiirak/cron-parser/security/advisories/GHSA-r9w7-75q6-r884",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137089",
+    "title": "merge-deep-composed through 0.1.4 Prototype Pollution via _mergeDeepOne()",
+    "desc": "merge-deep-composed through 0.1.4 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1321"
+    ],
+    "affected": [
+      {
+        "vendor": "shanewholloway",
+        "product": "merge-deep-composed"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-27",
+    "url": "https://github.com/shanewholloway/node-merge-deep-composed/security/advisories/GHSA-g838-x865-33cw",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-69697",
+    "title": "Faveo Helpdesk through 2.0.3 Unauthenticated SSRF via checkUrl API Endpoint",
+    "desc": "Faveo Helpdesk (Community) through 2.0.3 and 2.0.4.RC.1 contains a server-side request forgery vulnerability in ApiExceptAuthController::checkUrl(), reachable through the unauthenticated and unthrottled GET /api/v1/helpdesk/url route, which validates the url parameter only as a well-formed URL, appends the fixed path api/v1/helpdesk/check-url and fetches it with curl with TLS certificate verificat",
+    "cvss": 5.8,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "Ladybird Web Solution",
+        "product": "Faveo Helpdesk"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-27",
+    "url": "https://github.com/faveosuite/faveo-helpdesk/commit/2aa2c249a50cb321795b5dc727bb6a612c484815",
     "source": "CISA Vulnrichment"
   },
   {
@@ -8284,46 +8374,6 @@
     "published": "2026-11-18",
     "updated": "2026-11-27",
     "url": "https://access.redhat.com/security/cve/CVE-2026-132049",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2026-11-27",
-    "url": "https://go.dev/issue/80405",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-42504",
-    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "mime"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-06-02",
-    "updated": "2026-11-27",
-    "url": "https://go.dev/issue/79217",
     "source": "CISA Vulnrichment"
   },
   {
@@ -23782,28 +23832,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-50609",
-    "title": "Unauthorized Registry Modification Vulnerability in NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer System Monitoring component included with NitroSense and PredatorSense. Insufficient access controls within a privileged Named Pipe service may allow an authenticated local user to perform unauthorized registry operations. In certain situations, this could lead to privilege escalation or compromise of the affected system.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-284"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "System Monitoring"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19876",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2024-7431",
     "title": "Cross-Site Scripting Issue in Custom Link Actions module in Opentext Application Performance Management",
     "desc": "In Application Performance Management versions before 9.60 IP4, The application is vulnerable to cross-site scripting wherein the application does not properly validate the input parameters, allowing scripts to be injected and then executed in the context of a user’s browser. This can lead to the attacker stealing sensitive information, impersonating users, or performing actions on their behalf.  ",
@@ -25605,26 +25633,6 @@
     "published": "2026-11-21",
     "updated": "2026-11-25",
     "url": "https://github.com/py-pdf/pypdf/security/advisories/GHSA-cmpx-464x-82c3",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134401",
-    "title": "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially",
-    "desc": "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-    "cvss": 9.6,
-    "severity": "CRITICAL",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Google",
-        "product": "Chrome"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-25",
-    "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
     "source": "CISA Vulnrichment"
   },
   {
