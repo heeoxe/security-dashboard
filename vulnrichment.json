@@ -1,5 +1,71 @@
 [
   {
+    "cve": "CVE-2026-114066",
+    "title": "Trigger.dev before 4.7.0 Missing Authorization via Batch parentRunId Waitpoints",
+    "desc": "Trigger.dev before 4.7.0 contains a missing authorization vulnerability that allows holders of unrestricted environment API keys to block runs they do not own by supplying a foreign parentRunId to batch-creation endpoints. Attackers can send requests to POST /api/v3/batches or POST /api/v2/tasks/batch with resumeParentOnCompletion to suspend, indefinitely block, or inject errors into production or",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "triggerdotdev",
+        "product": "trigger.dev"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-21",
+    "updated": "2026-11-29",
+    "url": "https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-qwrm-2cq8-xfr8",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136912",
+    "title": "Paid Memberships Pro before 3.8.8 Information Disclosure via Restricted Post Excerpts",
+    "desc": "Paid Memberships Pro before 3.8.8 contains an information disclosure vulnerability that allows unauthenticated attackers to read restricted post excerpts because restriction is reapplied only through the_excerpt filter. Attackers can request RSS or Atom feeds, oEmbed URLs, or pages rendering the Post Excerpt block to read opening text or manual excerpts of member-only posts.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-200"
+    ],
+    "affected": [
+      {
+        "vendor": "strangerstudios",
+        "product": "Paid Memberships Pro – Content Restriction, User Registration, & Paid Subscriptions"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-29",
+    "url": "https://github.com/strangerstudios/paid-memberships-pro/pull/3853",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-5418",
+    "title": "appsmithorg appsmith Dashboard WebClientUtils.java computeDisallowedHosts server-side request forgery",
+    "desc": "A vulnerability was identified in appsmithorg appsmith up to 1.97. Impacted is the function computeDisallowedHosts of the file app/server/appsmith-interfaces/src/main/java/com/appsmith/util/WebClientUtils.java of the component Dashboard. Such manipulation leads to server-side request forgery. The attack may be launched remotely. The exploit is publicly available and might be used. Upgrading to ver",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "appsmithorg",
+        "product": "appsmith"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-04-02",
+    "updated": "2026-11-29",
+    "url": "https://vuldb.com/vuln/354855",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2023-5349",
     "title": "Draw while calling getdrawinfo()",
     "desc": "A memory leak flaw was found in ruby-magick, an interface between Ruby and ImageMagick. This issue can lead to a denial of service (DOS) by memory exhaustion.",
@@ -27,6 +93,1976 @@
     "published": "2023-10-30",
     "updated": "2026-11-29",
     "url": "https://access.redhat.com/security/cve/CVE-2023-5349",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-101866",
+    "title": "EUSurvey 1.6 Authorization Bypass via /runner/draft/runner",
+    "desc": "EUSurvey through 1.6, prior to commit 118facd, contains an authorization bypass vulnerability in the public POST /runner/draft/runner endpoint that allows unauthenticated attackers to overwrite another participant's saved draft and obtain its private invitation token. The draft save handler in RunnerController and AnswerService loads an existing draft by invitation alone without checking that the ",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "EUSurvey",
+        "product": "EUSURVEY"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/je-lv/eusurvey-security-research",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-121016",
+    "title": "Incorrect Resource Transfer Between Spheres in CODESYS Visualization",
+    "desc": "The affected products insufficiently restrict runtime-supplied visualization data, allowing local program execution on the engineering workstation, if a user is both logged in to a CODESYS Control runtime and operates a visualization. An unauthenticated remote attacker controlling a malicious runtime and tricking a user to trust it, or performing a man-in-the-middle attack on the communication bet",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-669"
+    ],
+    "affected": [
+      {
+        "vendor": "CODESYS",
+        "product": "Visualization"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://www.certvde.com/en/advisories/VDE-2026-154/",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-123342",
+    "title": "Adobe Campaign Classic (ACC) | Improper Control of Generation of Code ('Code Injection') (CWE-94)",
+    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "Adobe",
+        "product": "Adobe Campaign Classic"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://www.adobe.com/trust/security/products/campaign/apsb26-194.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-125718",
+    "title": "Adobe Campaign Classic (ACC) | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') (CWE-89)",
+    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to bypass security measures and gain unauthorized read and limited write access. Exploitation of this issue does not require user interaction. Sco",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "Adobe",
+        "product": "Adobe Campaign Classic"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://www.adobe.com/trust/security/products/campaign/apsb26-194.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-127224",
+    "title": "GFI HelpDesk before 4.99.13 SQL Injection via Archiver ExportAll",
+    "desc": "GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates t",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "GFI USA, LLC",
+        "product": "HelpDesk"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://gfi.ai/resource/helpdesk-product-releases/",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-129830",
+    "title": "Rsyslog: out-of-bounds read in tag parsing on imuxsock",
+    "desc": "When the rsyslog's `imuxsock` is parsing the TAG field from a message with a accepted shorter timestamp, the cursor used to read the message fields and the remaining message length to be read are left in a inconsistent state in relation to the content in the raw message, leading the module to read one byte past the end of the buffer holding the message.",
+    "cvss": 4.7,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-125"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 10"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 6"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 6"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 7"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 8"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://access.redhat.com/security/cve/CVE-2026-129830",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-129975",
+    "title": "Gpgme: gpgme: double free in read_status() via crafted signature",
+    "desc": "A flaw was found in gpgme. When processing crafted input, an early return following memory reallocation can leave internal buffer pointers referencing previously freed memory, resulting in a double-free condition during cleanup. A remote attacker could exploit this vulnerability to corrupt process memory, potentially leading to arbitrary code execution or a Denial of Service (DoS) crash.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-415"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Hardened Images"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 10"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 6"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 7"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat Enterprise Linux 8"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://access.redhat.com/errata/RHSA-2026:102781",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-130164",
+    "title": "Hermes Agent: Missing key validation for Bot Desktop screen environment file in non-local terminal backends",
+    "desc": "Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From 0.21.6 to 0.23.1, when Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment file without validating keys or values and merges its entries into the environment of processes s",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-15",
+      "CWE-426"
+    ],
+    "affected": [
+      {
+        "vendor": "NousResearch",
+        "product": "hermes-agent"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-130178",
+    "title": "AutoGPT: The unspecified address :: bypasses the request blocklist and reaches loopback services (SSRF)",
+    "desc": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, an incomplete IPv6 blocklist in AutoGPT's outbound SSRF protection allows authenticated users to reach local or private network services. Specifically, _is_ip_blocked and BLOCKED_IP_NETWORKS in autogpt_platform/backend/backend/util/request.py f",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "Significant-Gravitas",
+        "product": "AutoGPT"
+      },
+      {
+        "vendor": "Significant-Gravitas",
+        "product": "autogpt-platform-beta"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-3c7g-v5hv-wwv4",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-132876",
+    "title": "Dreamweaver Desktop | Dependency on Vulnerable Third-Party Component (CWE-1395)",
+    "desc": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope is",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1395"
+    ],
+    "affected": [
+      {
+        "vendor": "Adobe",
+        "product": "Dreamweaver Desktop"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-27",
+    "updated": "2026-11-28",
+    "url": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-223.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134020",
+    "title": "OpenEMR: Missing authorization on the portal OnsiteActivityView API discloses every patient's demographics and Social Security number",
+    "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to 8.5.0, the staff-facing portal endpoints GET api/onsiteactivityviews and GET api/onsiteactivityview/{id}, mapped to OnsiteActivityView.Query and OnsiteActivityView.Read with p_acl = p_none in portal/patient/_app_config.php, are handled without an authorization check for an authenticate",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "openemr",
+        "product": "openemr"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/openemr/openemr/security/advisories/GHSA-9f97-gqgj-wr6g",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134022",
+    "title": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
+    "desc": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.2.0, the User extension’s onRequestResetPassword() handler in src/Http/Controllers/Login.php calls resetPassword() and mailSendResetPasswordRequest() only when an account matches. The resulting database write and reset-email send take longer than the nonexistent-account path despite the ",
+    "cvss": 3.7,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-204"
+    ],
+    "affected": [
+      {
+        "vendor": "tastyigniter",
+        "product": "ti-ext-user"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-w5x6-r6v9-m8mg",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134731",
+    "title": "itsourcecode Insurance Management System insertClient.php sql injection",
+    "desc": "A vulnerability was detected in itsourcecode Insurance Management System 1.0. The impacted element is an unknown function of the file /insertClient.php. The manipulation of the argument client_id results in sql injection. The attack can be executed remotely. The exploit is now public and may be used.",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-89",
+      "CWE-74"
+    ],
+    "affected": [
+      {
+        "vendor": "itsourcecode",
+        "product": "Insurance Management System"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442087",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134735",
+    "title": "Webkul Bagisto Payu Payment Gateway PayUController.php success data authenticity",
+    "desc": "A vulnerability was determined in Webkul Bagisto up to 2.4.12. Affected by this vulnerability is the function Success of the file packages/Webkul/PayU/src/Http/Controllers/PayUController.php of the component Payu Payment Gateway. Executing a manipulation of the argument Status can lead to insufficient verification of data authenticity. It is possible to launch the attack remotely. Upgrading to ver",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-345"
+    ],
+    "affected": [
+      {
+        "vendor": "Webkul",
+        "product": "Bagisto"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442091",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134749",
+    "title": "Members WordPress Plugin before 3.3.1 Denial of Service via Block Permissions Message Attribute",
+    "desc": "MemberPress Members before 3.3.1, with the Block Permissions add-on enabled, contains a denial of service vulnerability that allows authenticated Author-level users to crash pages by saving a non-string blockPermissionsMessage block attribute. Attackers can store a JSON array in the attribute so wpautop() in get_block_replacement_content() throws a PHP 8 TypeError, causing fatal errors on post, ho",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-1287"
+    ],
+    "affected": [
+      {
+        "vendor": "MemberPress",
+        "product": "Members"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/caseproof/members/security/advisories/GHSA-3x7x-q94j-c2mq",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134753",
+    "title": "dsniff through 2.5a2 Integer Underflow Out-of-Bounds Write via decode_sniffer()",
+    "desc": "dsniff through 2.5a2 contains an integer underflow in decode_sniffer() in decode_sniffer.c that allows unauthenticated remote attackers to write past the global obuf buffer. Attackers can send a UDP datagram to port 2001 on a monitored segment with a 4096-byte string, disabling base64_pton bounds checks to corrupt memory and crash dsniff.",
+    "cvss": 7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-191"
+    ],
+    "affected": [
+      {
+        "vendor": "hackerschoice",
+        "product": "dsniff"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/hackerschoice/dsniff/issues/7",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134758",
+    "title": "wfuzz through 3.1.1 Stored XSS via HTML Report Printer",
+    "desc": "Wfuzz through 3.1.1 contains a stored cross-site scripting vulnerability that allows malicious target servers to inject script by returning crafted links written unescaped into HTML reports. When the links script and html printer are used, attacker-supplied href values close the unquoted anchor tag and execute JavaScript when the operator opens the report.",
+    "cvss": 4.7,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "xmendez",
+        "product": "wfuzz"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/xmendez/wfuzz/issues/395",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134764",
+    "title": "Ground Station before 0.8.25 Path Traversal via SatDump post_process_pipeline",
+    "desc": "Ground Station before 0.8.25 contains a path traversal vulnerability that allows authenticated non-administrator operators to write files outside data/decoded via the post_process_pipeline value. Attackers can insert ../ sequences into a scheduled observation's IQ task configuration so SatDump creates directories, overwrites same-named files, and recursively deletes created trees on failure.",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "sgoudelis",
+        "product": "ground-station"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/sgoudelis/ground-station/security/advisories/GHSA-cp73-7mxf-xj5j",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134782",
+    "title": "Open Asset Import Library Assimp ColladaLoader.cpp CreateMesh out-of-bounds",
+    "desc": "A flaw has been found in Open Asset Import Library Assimp up to 6.0.6. This impacts the function Assimp::ColladaLoader::CreateMesh of the file code/AssetLib/Collada/ColladaLoader.cpp. Executing a manipulation can lead to out-of-bounds read. The attack can be launched remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+    "cvss": 4.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-125",
+      "CWE-119"
+    ],
+    "affected": [
+      {
+        "vendor": "Open Asset Import Library",
+        "product": "Assimp"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442133",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134786",
+    "title": "Xuxueli xxl-job Job Termination Endpoint JobLogController.java authorization",
+    "desc": "A vulnerability has been found in Xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT. The affected element is an unknown function of the file JobLogController.java of the component Job Termination Endpoint. The manipulation leads to incorrect authorization. The attack can be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-863",
+      "CWE-285"
+    ],
+    "affected": [
+      {
+        "vendor": "Xuxueli",
+        "product": "xxl-job"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442152",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134796",
+    "title": "Donetick before 0.1.86 Path Traversal via AssetHandler",
+    "desc": "Donetick before 0.1.86 contains a path traversal vulnerability in the GET /api/v1/assets/*filepath route that allows unauthenticated attackers to bypass URL signature checks by prefixing paths with profiles/. Attackers who know a private upload's storage key can request profiles/../users/<id>/<uuid>.<ext> to retrieve private attachments without a signature or login.",
+    "cvss": 3.7,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "donetick",
+        "product": "Donetick"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/donetick/donetick/commit/12d8159783b1cc937ac50e00d5c4b6273b51dc9a",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134800",
+    "title": "VoidAuth before 1.19.2 Insufficient Session Expiration via Passkey Account Recovery",
+    "desc": "VoidAuth before 1.19.2 contains an insufficient session expiration vulnerability that allows attackers to retain account access because the POST /reset_password/passkey/end handler never calls endUserSessions(). Attackers holding a stolen session cookie keep authenticated access to the victim's account even after the victim recovers it by registering a new passkey.",
+    "cvss": 4.2,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-613"
+    ],
+    "affected": [
+      {
+        "vendor": "voidauth",
+        "product": "VoidAuth"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/voidauth/voidauth/commit/4aad1a25623aa11489f81a55cadda8e2a9afc76c",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134805",
+    "title": "Zipline before 4.8.3 Server-Side Request Forgery via OIDC Avatar URL",
+    "desc": "Zipline before 4.8.3 contains a server-side request forgery vulnerability that allows authenticated OIDC users to make the server fetch arbitrary URLs via the userinfo picture claim. Attackers who control their picture claim at the identity provider can force fetchToDataURL() to request internal or cloud-metadata URLs and read responses from their stored avatar.",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "diced",
+        "product": "Zipline"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/diced/zipline/commit/ca431b9c63f68308daa9b8255f30d601e0196af3",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134809",
+    "title": "OpenOLAT 20.2.2 before 20.3.12, 21.0.7, and 21.1.2 Missing Authentication via notifyResult",
+    "desc": "OpenOLAT 20.2.2 before 20.3.12, 21.0.0 before 21.0.7, and 21.1.0 before 21.1.2 contains a missing authentication vulnerability in the TranscodingDeliveryDispatcher notifyResult callback endpoint. Unauthenticated attackers can POST crafted TranscoderJobResult JSON with attacker-supplied URLs to overwrite transcoded video and audio files and force server-side requests.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-306"
+    ],
+    "affected": [
+      {
+        "vendor": "frentix",
+        "product": "OpenOLAT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/OpenOLAT/OpenOLAT/commit/5ac8d361389a8ef63911fbe524b6d5638705327a",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134814",
+    "title": "binary-parser before 2.3.1 Code Injection via String-Typed Parser Options",
+    "desc": "binary-parser before 2.3.1 contains a code injection vulnerability that allows attackers controlling parser definitions to inject JavaScript through string-typed options passed unvalidated by Context.generateOption(). Attackers can supply crafted length, lengthInBytes, key, tag, offset, or namely() alias values to execute arbitrary JavaScript in the Node.js process when the parser is compiled.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "keichi",
+        "product": "binary-parser"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/keichi/binary-parser/security/advisories/GHSA-xmxc-6c22-m377",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134818",
+    "title": "oasdiff 1.24.0 before 1.34.1 External Reference Policy Bypass via --open",
+    "desc": "oasdiff 1.24.0 before 1.34.1 fails to enforce --allow-external-refs=false when --open is used, because the recordingReader() capture reader in load/capture.go never applies the external-reference policy. Attackers supplying an untrusted OpenAPI spec can use external $ref values to read local files or trigger HTTP requests, with contents uploaded in the review bundle.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-610"
+    ],
+    "affected": [
+      {
+        "vendor": "oasdiff",
+        "product": "oasdiff"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/oasdiff/oasdiff/security/advisories/GHSA-6h5x-f3qr-cp23",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134827",
+    "title": "Lightdash before 3.212.0 Credential Exposure via AI Writeback GitLab Read Access",
+    "desc": "Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization GitLab app token to unverified hosts. Project developers can set the dbt connection host_domain to an attacker-controlled server and capture the token when the AI agent reads the repository, gaining access to every reachable repository.",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-522"
+    ],
+    "affected": [
+      {
+        "vendor": "Lightdash",
+        "product": "Lightdash"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/lightdash/lightdash/pull/32389",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134832",
+    "title": "Vim 9.2.0405 before 9.2.1352 tagsecure Bypass via Escaped URL in Tags File",
+    "desc": "Vim 9.2.0405 before 9.2.1352 contains a security bypass vulnerability in expand_tag_fname() that allows attackers to evade 'tagsecure' URL checks by escaping URLs in tags file entries. Attackers can supply a crafted tags file in a cloned repository so that jumping to a tag makes netrw fetch an attacker-controlled URL leaking environment variable values.",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-180"
+    ],
+    "affected": [
+      {
+        "vendor": "Vim",
+        "product": "Vim"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-j6wv-2276-36jq",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134836",
+    "title": "Dashy 4.0.0 before 4.9.12 Credential Disclosure via isLocalRequest Prefix Check",
+    "desc": "Dashy 4.0.0 before 4.9.12 contains a credential disclosure vulnerability in isLocalRequest that attaches user credentials to lookalike hosts due to prefix-only origin checks. Attackers can lure logged-in users to a crafted ?config= link pointing to a lookalike host, capturing bearer tokens or HTTP auth headers to read configuration and stored API keys, or modify them when the victim is an admin.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-346"
+    ],
+    "affected": [
+      {
+        "vendor": "Lissy93",
+        "product": "Dashy"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/Lissy93/dashy/security/advisories/GHSA-rv37-gcpm-x55f",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134850",
+    "title": "aceberg WatchYourLAN Web API api-network.go getPortState server-side request forgery",
+    "desc": "A security vulnerability has been detected in aceberg WatchYourLAN up to 2.1.4. Affected by this issue is the function getPortState of the file backend/internal/api/api-network.go of the component Web API. The manipulation of the argument addr leads to server-side request forgery. The attack is possible to be carried out remotely. The vendor was contacted early about this disclosure but did not re",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "aceberg",
+        "product": "WatchYourLAN"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442158",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134854",
+    "title": "andreasgal node-wav WAV Decoder index.js decode memory allocation",
+    "desc": "A vulnerability was found in andreasgal node-wav up to 0.0.2. Impacted is the function decode of the file index.js of the component WAV Decoder. Performing a manipulation results in uncontrolled memory allocation. The attack can be initiated remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-789",
+      "CWE-770"
+    ],
+    "affected": [
+      {
+        "vendor": "andreasgal",
+        "product": "node-wav"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442162",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134859",
+    "title": "Assimp through 6.0.6 Out-of-Bounds Write via PLY Importer Face Indices",
+    "desc": "Assimp through 6.0.6 contains a heap out-of-bounds write vulnerability in PLYImporter::LoadFace and PLYImporter::createFromeTriStrip that fails to validate face vertex indices against the vertex count. Attackers can supply a crafted PLY file whose out-of-range indices cause GenVertexNormalsProcess::GenMeshVertexNormals to write normals outside the heap buffer, crashing the application or potential",
+    "cvss": 7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-787",
+      "CWE-129"
+    ],
+    "affected": [
+      {
+        "vendor": "assimp",
+        "product": "assimp"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/assimp/assimp/pull/7075",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134863",
+    "title": "Assimp through 6.0.6 Invalid Pointer Dereference via glTF 1.0 Embedded Image",
+    "desc": "Assimp through 6.0.6 contains an invalid pointer dereference vulnerability in glTFImporter::ImportEmbeddedTextures that derives the texture format hint without checking the strchr result. Attackers can supply a crafted glTF 1.0 file with an embedded image mime type lacking a slash to crash the importing application.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-476"
+    ],
+    "affected": [
+      {
+        "vendor": "assimp",
+        "product": "assimp"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/assimp/assimp/pull/7081",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134868",
+    "title": "Assimp through 6.0.6 Infinite Loop via Collada ReadPrimitives Index List",
+    "desc": "Assimp through 6.0.6 contains an infinite loop vulnerability in ColladaParser::ReadPrimitives that allows attackers to exhaust memory via non-numeric index values. Attackers can supply a crafted Collada file whose <p> index list contains a non-digit character, causing endless zero-index appends until the importing process crashes.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-835"
+    ],
+    "affected": [
+      {
+        "vendor": "assimp",
+        "product": "assimp"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-22",
+    "updated": "2026-11-28",
+    "url": "https://github.com/assimp/assimp/pull/7087",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134882",
+    "title": "TOTOLINK A7100RU CGI cstecgi.cgi exportOvpn os command injection",
+    "desc": "A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.",
+    "cvss": 10,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-78",
+      "CWE-77"
+    ],
+    "affected": [
+      {
+        "vendor": "TOTOLINK",
+        "product": "A7100RU"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442238",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134890",
+    "title": "osCommerce Order Placement OrderAbstract.php save_products sql injection",
+    "desc": "A security flaw has been discovered in osCommerce 4.14.63493. Affected by this issue is the function save_products of the file lib/common/classes/extended/OrderAbstract.php of the component Order Placement. Performing a manipulation of the argument ID results in sql injection. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-89",
+      "CWE-74"
+    ],
+    "affected": [
+      {
+        "vendor": "n/a",
+        "product": "osCommerce"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442246",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-134925",
+    "title": "yangzongzhuan RuoYi Role Management User-View view.html renderUserCards cross site scripting",
+    "desc": "A security flaw has been discovered in yangzongzhuan RuoYi up to 4.8.3. Affected is the function renderUserCards of the file ruoyi-admin/src/main/resources/templates/system/role/view.html of the component Role Management User-View. The manipulation of the argument Username results in cross site scripting. The attack may be launched remotely. The patch is identified as 04db82c3c85593921ab8be48a4b30",
+    "cvss": 3.5,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-79",
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "yangzongzhuan",
+        "product": "RuoYi"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442255",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135080",
+    "title": "vijaythapa333 django-student-management-system Take Attendance Staff Dashboard StaffViews.py get_students cross site scripting",
+    "desc": "A vulnerability was determined in vijaythapa333 django-student-management-system up to 0d96e62cc4e996e3e77bec1b8e3da3980edf8889. This affects the function get_students of the file StaffViews.py of the component Take Attendance Staff Dashboard. This manipulation of the argument first_name causes cross site scripting. It is possible to initiate the attack remotely. The exploit has been publicly disc",
+    "cvss": 3.5,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-79",
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "vijaythapa333",
+        "product": "django-student-management-system"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442280",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135089",
+    "title": "humhub questions QA Module answer.php cross site scripting",
+    "desc": "A vulnerability was found in humhub questions up to 1.1.5. Affected is an unknown function of the file widgets/views/answer.php of the component QA Module. Performing a manipulation of the argument displayName results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 1.1.6 is able to address this iss",
+    "cvss": 3.5,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-79",
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "humhub",
+        "product": "questions"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442288",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135126",
+    "title": "FredrikNoren ungit Remote Git API git-api.js credentialsOption os command injection",
+    "desc": "A weakness has been identified in FredrikNoren ungit 1.5.30. Affected by this issue is the function credentialsOption of the file source/git-api.js of the component Remote Git API. Executing a manipulation of the argument Remote can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The projec",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-78",
+      "CWE-77"
+    ],
+    "affected": [
+      {
+        "vendor": "FredrikNoren",
+        "product": "ungit"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442301",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135157",
+    "title": "Future AGI before 1.51.0 Cross-Tenant Account Takeover via SAML ACSView",
+    "desc": "Future AGI before 1.51.0 contains an authentication bypass vulnerability in ACSView.post that allows authenticated members of any organization to take over accounts in other organizations by asserting arbitrary e-mail addresses. Attackers can register a controlled identity provider through IDPUploadViews to obtain sessions as cross-tenant users, and can modify or delete other organizations' identi",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-287"
+    ],
+    "affected": [
+      {
+        "vendor": "future-agi",
+        "product": "future-agi"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/future-agi/future-agi/pull/3286",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135162",
+    "title": "Sim 0.5.61 before 0.9.41 Incorrect Authorization via Workflow MCP Server Visibility",
+    "desc": "Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP server visibility without admin permission. Attackers can set isPublic via POST or PATCH to /api/mcp/workflow-servers, exposing deployed workflows to unauthenticated invocation through /api/mcp/serve.",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "simstudioai",
+        "product": "sim"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/simstudioai/sim/pull/9576",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135166",
+    "title": "Umbraco CMS 17.4.0 before 17.8.2 and 18.x before 18.3.2 Sensitive Data Disclosure via Examine Index",
+    "desc": "Umbraco CMS 17.4.0 before 17.8.2 and 18.0.0 before 18.3.2 contains an information disclosure vulnerability because MemberValueSetBuilder.GetValueSets writes sensitive member properties into the Examine members index. Backoffice users with Settings and Members access but outside the Sensitive data group can search the index via the Examine Management dashboard or Management API to read hidden sensi",
+    "cvss": 4.9,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-212"
+    ],
+    "affected": [
+      {
+        "vendor": "Umbraco",
+        "product": "Umbraco CMS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/umbraco/Umbraco-CMS/security/advisories/GHSA-348f-9mg8-rhv4",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135171",
+    "title": "Wing FTP Server before 8.2.8 Predictable Administrator Session Identifier",
+    "desc": "Wing FTP Server before 8.2.8 contains a predictable session identifier vulnerability that allows unauthenticated attackers to hijack administrator sessions by deriving identifiers from process, time, ServerID, and client IP state. Attackers can enumerate candidate identifiers using the service_get_license.html endpoint as a validity oracle and replay live sessions to gain administrative control in",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-341"
+    ],
+    "affected": [
+      {
+        "vendor": "Wing FTP Software",
+        "product": "Wing FTP Server"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://www.wftpserver.com/serverhistory.htm",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135175",
+    "title": "ZITADEL 4.19.5 before 4.20.3 Account Takeover via x-zitadel-public-host Header",
+    "desc": "ZITADEL 4.19.5 before 4.20.3 contains a host header injection vulnerability that allows unauthenticated attackers to redirect notification links by placing a trusted host in the userinfo portion of the x-zitadel-public-host header. Attackers knowing a victim's login name can harvest single-use codes from password-reset links sent to their host, reset passwords, and take over accounts including adm",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-640"
+    ],
+    "affected": [
+      {
+        "vendor": "zitadel",
+        "product": "zitadel"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-qvxq-53gh-64f6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135208",
+    "title": "Kerberos Agent before 3.14.4 Authentication Bypass via Hard-coded JWT Signing Key",
+    "desc": "Kerberos Agent before 3.14.4 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge administrator tokens because JWTMiddleWare() falls back to the hard-coded key TOBECHANGED. Attackers can sign HS256 tokens with arbitrary username and role claims to access /api and /config routes, exposing RTSP, ONVIF, Hub and encryption keys, rewriting configuration, and st",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-1394"
+    ],
+    "affected": [
+      {
+        "vendor": "kerberos-io",
+        "product": "Kerberos Agent"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/kerberos-io/agent/security/advisories/GHSA-3c52-7fc8-c39j",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135212",
+    "title": "AiSOC before 23.6.1 Cross-Tenant Investigation Disclosure via Agents Service run_id",
+    "desc": "AiSOC before 23.6.1 contains a missing authorization vulnerability in the agents service that allows authenticated users to read other tenants' investigation runs by supplying their run_id. Attackers can query GET /api/v1/investigations/{run_id}, report variants, the WebSocket stream, or agent-runs routes to obtain audit logs, forensic output, and incident reports.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "beenuar",
+        "product": "AiSOC"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/beenuar/AiSOC/security/advisories/GHSA-mpxh-f6q6-6w8g",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135289",
+    "title": "ERPSaaS 3.7.9 through 3.47.0 Stored XSS via Client and Company Address Fields",
+    "desc": "ERPSaaS 3.7.9 through 3.47.0 contains a stored cross-site scripting vulnerability that allows authenticated company users to inject script markup through unescaped client and company address fields. Attackers can store script in address lines rendered by getFormattedAddressHtml() via unescaped Blade output, executing in browsers of users viewing, previewing or printing invoices and estimates.",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "andrewdwallo",
+        "product": "ERPSaaS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/andrewdwallo/erpsaas/pull/232",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135293",
+    "title": "Contiki-NG through 5.2 Infinite Loop via MPL Control Message in icmp_in()",
+    "desc": "Contiki-NG through 5.2 contains an infinite loop vulnerability in icmp_in() in os/net/ipv6/multicast/mpl.c that allows unauthenticated attackers to hang nodes via crafted MPL control messages. Attackers on the same link can send an MPL data message to create a seed entry, then an all-zero bit vector control message causing index wraparound and denial of service.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-835"
+    ],
+    "affected": [
+      {
+        "vendor": "Contiki-NG",
+        "product": "Contiki-NG"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/contiki-ng/contiki-ng/pull/3310",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135298",
+    "title": "Convoy before 26.6.0 Cross-Tenant IDOR via Portal API By-ID Handlers",
+    "desc": "Convoy before 26.6.0 contains an insecure direct object reference vulnerability in /portal-api single-resource handlers that allows portal link token holders to access other tenants' resources by ID. Attackers with another tenant's resource IDs in the same project can read endpoint signing secrets and webhook payloads, rotate secrets, pause or delete endpoints, and force event re-delivery.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "frain-dev",
+        "product": "convoy"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/frain-dev/convoy/pull/2681",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135389",
+    "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+    "desc": "Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a server with a SessionStore saved the session ID and master secret after ClientKeyExchange, before receiving a valid Finished message and before enforcing the configured client-authentication checks. A remote client can omit its Certificate message, send ClientKeyExchange, leave the first handshake unf",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-287"
+    ],
+    "affected": [
+      {
+        "vendor": "pion",
+        "product": "dtls"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/pion/dtls/security/advisories/GHSA-hhpj-h56m-9f2p",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135432",
+    "title": "sdcb Chats 1.10.0 before 1.17.1 Credential Disclosure via assigned-user-details Endpoint",
+    "desc": "sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin users to read other users' per-user MCP headers. Attackers can request the assigned-user-details endpoint to obtain bearer tokens in CustomHeaders and impersonate other users against the downstream MCP server.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "sdcb",
+        "product": "Chats"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/sdcb/chats/issues/148",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135436",
+    "title": "KindleEar 3.0.0 through 3.5.3 Authenticated RCE via Recipe Upload",
+    "desc": "KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "cdhigh",
+        "product": "KindleEar"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/cdhigh/KindleEar/issues/753",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135441",
+    "title": "MediaInfoLib before 26.10 Uninitialized Pointer Dereference via File_Usac Conformance Profile",
+    "desc": "MediaInfoLib before 26.10 contains an uninitialized pointer dereference vulnerability because the File_Mpeg4_Descriptors constructor leaves the IsCmaf pointer holding stale heap contents. Attackers can supply a crafted MP4 file with an AAC/USAC decoder specific descriptor so File_Usac::Streams_Finish_Conformance_Profile dereferences an invalid address, crashing the application.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-824"
+    ],
+    "affected": [
+      {
+        "vendor": "MediaArea",
+        "product": "MediaInfoLib"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/MediaArea/MediaInfoLib/issues/2607",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135445",
+    "title": "MediaInfoLib before 26.10 Divide-by-Zero via TimeCode::FromString",
+    "desc": "MediaInfoLib before 26.10 contains a divide-by-zero vulnerability in TimeCode::FromString() that allows attackers to crash applications by supplying hour-unit timestamps with fewer than three fractional digits. Attackers can craft a TTML file whose begin or end attribute contains such a timestamp, causing MediaInfo or embedding applications to crash with SIGFPE when opened.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-369"
+    ],
+    "affected": [
+      {
+        "vendor": "MediaArea",
+        "product": "MediaInfoLib"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/MediaArea/MediaInfoLib/issues/2605",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135451",
+    "title": "amirhamza05 Student-Management-System User Profile user_profile.php authorization",
+    "desc": "A flaw has been found in amirhamza05 Student-Management-System up to 449397e35d42e3779f14f0bfc654ab307103f7e3. This issue affects some unknown processing of the file page_action/user/user_profile.php of the component User Profile Handler. This manipulation causes authorization bypass. The attack can be initiated remotely. The exploit has been published and may be used. Continious delivery with rol",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-639",
+      "CWE-285"
+    ],
+    "affected": [
+      {
+        "vendor": "amirhamza05",
+        "product": "Student-Management-System"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442502",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135456",
+    "title": "amirhamza05 Student-Management-System user_profile.php cross-site request forgery",
+    "desc": "A vulnerability was identified in amirhamza05 Student-Management-System up to 449397e35d42e3779f14f0bfc654ab307103f7e3. This affects an unknown function of the file page_action/user/user_profile.php. The manipulation of the argument update_profile_info leads to cross-site request forgery. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. This produ",
+    "cvss": 4.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-352",
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "amirhamza05",
+        "product": "Student-Management-System"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442506",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135471",
+    "title": "Dynamic Product Gallery for WooCommerce before 3.6.2 Stored XSS via Shortcode",
+    "desc": "Dynamic Product Gallery for WooCommerce before 3.6.2 contains a stored cross-site scripting vulnerability that allows authenticated attackers with Contributor-level access or above to inject arbitrary JavaScript via the product_id attribute of the [wc_product_dgallery] and [wc_product_dynamic_gallery] shortcodes. The parse_shortcode_product_dynamic_gallery() function passes product_id only through",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Steve Truman",
+        "product": "Dynamic Product Gallery for WooCommerce"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://wordpress.org/plugins/woocommerce-dynamic-gallery/#developers",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135479",
+    "title": "Merchant for WooCommerce before 2.3.3 Missing Authorization via Quick View AJAX",
+    "desc": "Merchant for WooCommerce before 2.3.3 contains a missing authorization vulnerability in the Quick View module that allows unauthenticated attackers to read draft, pending, private, and scheduled WooCommerce products. The modal_content_ajax_callback() handler for the merchant_quick_view_content AJAX action is registered for unauthenticated users, is gated only by the merchant-nonce value exposed to",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "Syed Balkhi",
+        "product": "Product Labels, Quick View, Buy Now, Pre-Orders, Frequently Bought Together & More for WooCommerce – Merchant"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://wordpress.org/plugins/merchant/#developers",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135481",
+    "title": "Listdom by Webilia WordPress Plugin before 6.5.0 Missing Authorization via lsd_autosuggest",
+    "desc": "Listdom by Webilia plugin for WordPress before 6.5.0 contains a missing authorization vulnerability that allows authenticated attackers with Contributor-level access or above to retrieve the email address and user ID of every registered user. Attackers can exploit the LSD_Ajax::autosuggest() handler by setting the source parameter to users and repeating requests with different term values to enume",
+    "cvss": 4.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "Webilia Inc.",
+        "product": "Listdom"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://wordpress.org/plugins/listdom/#developers",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135686",
+    "title": "Trilium through 0.107.0 SQL Injection via Sync Update Entity Name",
+    "desc": "Trilium through 0.107.0 contains an sql injection vulnerability in updateNormalEntity() that allows malicious sync partners to inject SQL by supplying crafted entity names and column keys. Attackers can abuse /api/sync/changed or PUT /api/sync/update data to copy sessions, etapi_tokens and user_data into synced rows and write arbitrary database rows.",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "TriliumNext",
+        "product": "Trilium"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/TriliumNext/Trilium/commit/4ec30088fce936f2e87c0af6af3f89c47d331176",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135691",
+    "title": "Open5GS WebUI through 2.8.0 Privilege Escalation via /api/db/Account",
+    "desc": "Open5GS WebUI through 2.8.0 contains an incorrect authorization vulnerability in webui/server/routes/db.js that allows authenticated user-role accounts to modify the Account model. Attackers can send PATCH /api/db/Account/<username> setting roles to admin, overwrite password hashes, delete accounts, and read hashes to gain full administrative control.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "open5gs",
+        "product": "open5gs"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/open5gs/open5gs/pull/5034",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135695",
+    "title": "rConfig Core 8.0.0 before 8.2.13 and Pro before 8.4.0 Authorization Bypass via Users API",
+    "desc": "rConfig Core 8.0.0 before 8.2.13 and rConfig Pro before 8.4.0 contain an authorization bypass vulnerability in the users API that allows authenticated users to modify other accounts. Attackers can send a UserController::update request with an administrator's user id and new password, then log in as that administrator to take full control.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "rConfig",
+        "product": "rConfig Core"
+      },
+      {
+        "vendor": "rConfig",
+        "product": "rConfig Pro"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/rconfig/rconfig/security/advisories/GHSA-5j22-4wg3-pxvh",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135704",
+    "title": "FFmpeg before 9.1 Uninitialized Heap Memory Disclosure via MXG Demuxer",
+    "desc": "FFmpeg before 9.1 contains an information disclosure vulnerability in the MXG demuxer's mxg_read_packet() that allows attackers to leak uninitialized heap memory through truncated marker segments. Attackers can supply a crafted MXG file ending in a truncated APP13 segment with a large declared length, causing uninitialized heap contents to be emitted as audio packet payload, for example into remux",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-908"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24914",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135708",
+    "title": "FFmpeg 8.0 before 9.1 Arbitrary File Truncation via WHIP Muxer Location Header",
+    "desc": "FFmpeg 8.0 before 9.1 contains an improper URL scheme validation vulnerability in the WHIP muxer that allows malicious WHIP servers to create or truncate local files via the Location header. Attackers can return a file: URL that dispose_session() opens read-write with truncation on teardown, destroying arbitrary user-writable files or redirecting requests to other protocols.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-73"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135713",
+    "title": "FFmpeg before 9.1 NULL Pointer Dereference via MMS-over-TCP ASF Header Handling",
+    "desc": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in libavformat/mmst.c that allows malicious MMS servers to crash clients by sending malformed ASF headers. Attackers can send an ASF header lacking a packet size or stream properties, causing mms_open() to return success after freeing state and crash on first read.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-476"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135717",
+    "title": "FFmpeg 8.0 before 9.1 Uninitialized Memory Use via Opus RTP Depacketizer",
+    "desc": "FFmpeg 8.0 before 9.1 contains a use of uninitialized memory vulnerability in opus_parse_packet() in libavformat/rtpdec_opus.c that reads the Opus TOC byte from stale buffer memory when parsing empty RTP payloads. A malicious RTSP server or RTP sender can deliver an empty Opus payload to cause incorrect packet durations and leak bits of stale memory through pkt->duration.",
+    "cvss": 2.5,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-908"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135722",
+    "title": "FFmpeg before 9.1 Heap Buffer Overflow via WAV Muxer Peak Envelope Writer",
+    "desc": "FFmpeg before 9.1 contains a heap-based buffer overflow vulnerability in peak_init_writer() and wav_write_packet() in libavformat/wavenc.c that allows attackers to corrupt heap memory by supplying audio with zero channels. Attackers can provide a crafted PCM stream declaring no channels for WAV output with peak envelope enabled, causing out-of-bounds writes past peak_maxpos and peak_maxneg arrays,",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-122"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24932",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135726",
+    "title": "FFmpeg before 9.1 NULL Pointer Dereference via rdt_parse_packet()",
+    "desc": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in rdt_parse_packet() in libavformat/rdt.c that allows remote attackers to crash applications by omitting the ASMRuleBook SDP attribute. Attackers can serve an RTSP session selecting RDT transport without ASMRuleBook, then send an RDT data packet to crash ffmpeg or ffprobe.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-476"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135731",
+    "title": "FFmpeg before 9.1 NULL Pointer Dereference via VC-2 HQ RTP Packetizer",
+    "desc": "FFmpeg before 9.1 contains an integer overflow in send_picture() of libavformat/rtpenc_vc2hq.c that leaves the bit reader without a buffer, causing a NULL pointer dereference. Attackers can supply a Dirac/VC-2 stream with a picture data unit of about 256 MiB or more to crash applications packetizing it to RTP.",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-190"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135735",
+    "title": "FFmpeg before 9.1 Heap Out-of-Bounds Read via colorchannelmixer filter_slice_rgba_planar()",
+    "desc": "FFmpeg before 9.1 contains a heap out-of-bounds read vulnerability in filter_slice_rgba_planar() that allows attackers to read beyond lookup tables using unmasked high bit depth planar samples. Attackers can supply crafted video with samples exceeding the nominal depth, passed unchanged by rawvideo, to crash the application or leak heap contents into output video.",
+    "cvss": 6.1,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-125"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135740",
+    "title": "FFmpeg before 9.1 Heap Out-of-Bounds Write via readeia608 Filter Histogram",
+    "desc": "FFmpeg before 9.1 contains a heap out-of-bounds write vulnerability in libavfilter/vf_readeia608.c because build_histogram() does not clamp high bit depth luma samples to the nominal maximum. Attackers can supply crafted 9, 10, 12 or 14 bit gray or YUV video to corrupt heap memory, causing crashes or possibly code execution.",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-787"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135744",
+    "title": "FFmpeg before 9.1 Out-of-Bounds Read via lut1d Filter Interpolation",
+    "desc": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in the lut1d filter in libavfilter/vf_lut3d.c that allows attackers to read heap memory by supplying planar high bit depth samples above the nominal depth. Attackers can craft 9, 10, 12 or 14 bit planar RGB video processed with a large 1D LUT to crash applications or disclose heap contents in output pixels.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-125"
+    ],
+    "affected": [
+      {
+        "vendor": "FFmpeg",
+        "product": "FFmpeg"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135788",
+    "title": "D-Link DIR-X1860 anweb os command injection",
+    "desc": "A weakness has been identified in D-Link DIR-X1860 4.5.2. Affected by this vulnerability is an unknown functionality of the file /usr/sbin/anweb. Executing a manipulation can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-78",
+      "CWE-77"
+    ],
+    "affected": [
+      {
+        "vendor": "D-Link",
+        "product": "DIR-X1860"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442751",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135792",
+    "title": "Panabit Smart Application Gateway Email Auth Code Sender user.cgi send_email_authcode os command injection",
+    "desc": "A vulnerability has been found in Panabit Smart Application Gateway TANGr7p10. This issue affects the function send_email_authcode of the file user.cgi of the component Email Auth Code Sender. Such manipulation of the argument Username leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early abo",
+    "cvss": 10,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-78",
+      "CWE-77"
+    ],
+    "affected": [
+      {
+        "vendor": "Panabit",
+        "product": "Smart Application Gateway"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://vuldb.com/vuln/442755",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136126",
+    "title": "c-icap-server through 0.5.15 and 0.6.5 Double Free via process_encapsulated()",
+    "desc": "c-icap-server through 0.5.15 and 0.6.5 contains an out-of-bounds write in process_encapsulated() that allows unauthenticated attackers to corrupt heap memory by sending six Encapsulated entities. Attackers can send a single ICAP request whose sixth entity overwrites trash_entities[0], triggering use-after-free and double free in ci_request_destroy() during teardown.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-415"
+    ],
+    "affected": [
+      {
+        "vendor": "c-icap",
+        "product": "c-icap-server"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/c-icap/c-icap-server/commit/05dcead8dc838cce2f403fca447791a1676faea3",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136132",
+    "title": "Pangolin before 1.21.0 Authentication Bypass via URL-Encoded Slashes in Path Rules",
+    "desc": "Pangolin before 1.21.0 contains an authentication bypass vulnerability in isPathAllowed() in server/lib/pathMatch.ts that splits paths on literal slashes without percent-decoding or resolving dot segments. Unauthenticated remote attackers can send paths with encoded slashes and dot segments to match public bypass rules while backends serve protected paths.",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-647"
+    ],
+    "affected": [
+      {
+        "vendor": "fosrl",
+        "product": "pangolin"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/fosrl/pangolin/security/advisories/GHSA-5h3v-3645-78xj",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136159",
+    "title": "TypiCMS Core before 17.0.46 API Token Disclosure via /api/users",
+    "desc": "TypiCMS Core before 17.0.46 contains an insufficiently protected credentials vulnerability that allows authenticated users with \"read users\" permission to view plaintext api_token values for all users, including superusers, via the GET /api/users endpoint. Attackers can steal a superuser's non-expiring, non-rotatable api_token from the JSON response and use it to gain full superuser API access, en",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-522"
+    ],
+    "affected": [
+      {
+        "vendor": "typicms",
+        "product": "core"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/typicms/core/releases/tag/17.0.46",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136168",
+    "title": "RedVector before 8.1.0 Hard-Coded API Token RCE via REST Backend",
+    "desc": "RedVector before 8.1.0 contains a hard-coded credentials vulnerability that allows unauthenticated attackers to execute commands by supplying the default redvector-dev-token bearer token. Attackers can call /api/python/execute or /api/process/execute-async to run Python scripts and commands as the server user, even via malicious web pages abusing permissive CORS against loopback instances.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1392"
+    ],
+    "affected": [
+      {
+        "vendor": "0x7AK7",
+        "product": "RedVector"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/0x7AK7/RedVector/issues/3",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136181",
+    "title": "cnpmcore 3.46.0 before 3.84.3 and 4.0.0 before 4.37.3 Registry authToken Disclosure",
+    "desc": "cnpmcore 3.46.0 before 3.84.3 and 4.0.0 before 4.37.3 contains an information disclosure vulnerability that allows unauthenticated attackers to obtain upstream registry authTokens via the GET /-/registry endpoints lacking AdminAccess middleware. Attackers can request /-/registry or /-/registry/:id and replay the leaked authToken as a Bearer credential to enumerate, download, or publish packages up",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-306"
+    ],
+    "affected": [
+      {
+        "vendor": "cnpm",
+        "product": "cnpmcore"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/cnpm/cnpmcore/security/advisories/GHSA-9rww-324g-xwph",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136185",
+    "title": "Prismor before 1.57.0 Cross-Site Policy Overwrite via Wildcard CORS Local API",
+    "desc": "Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests. Attackers can lure a developer to a malicious page that sends PUT requests to /api/policy/global or /api/policy/project, disabling AI agent guardrails and reading session and event data.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-942"
+    ],
+    "affected": [
+      {
+        "vendor": "PrismorSec",
+        "product": "prismor"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/PrismorSec/prismor/security/advisories/GHSA-9xjv-g2ch-rfhc",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136190",
+    "title": "RayLabsHQ gitea-mirror before 3.38.1 Authorization Bypass via SSO Provider API",
+    "desc": "RayLabsHQ gitea-mirror before 3.38.1 contains an authorization bypass vulnerability in the /api/sso/providers handlers that allows any authenticated user to access other users' SSO providers without ownership checks. Attackers can read every OIDC client secret in clear text and overwrite or delete providers, redirecting authorization and token endpoints to attacker-controlled servers.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "RayLabsHQ",
+        "product": "gitea-mirror"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-24",
+    "updated": "2026-11-28",
+    "url": "https://github.com/RayLabsHQ/gitea-mirror/security/advisories/GHSA-2hpx-83vg-gm45",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136716",
+    "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
+    "desc": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-754"
+    ],
+    "affected": [
+      {
+        "vendor": "Drupal",
+        "product": "Drupal core"
+      }
+    ],
+    "exploitation": "active",
+    "isKev": true,
+    "published": "2026-11-26",
+    "updated": "2026-11-28",
+    "url": "https://www.drupal.org/sa-core-2026-019",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137058",
+    "title": "cron-parser before 5.10.1 Unbounded Memory Allocation via CronExpressionParser.parse()",
+    "desc": "Cron-parser before 5.10.1 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-770"
+    ],
+    "affected": [
+      {
+        "vendor": "harrisiirak",
+        "product": "cron-parser"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-28",
+    "url": "https://github.com/harrisiirak/cron-parser/security/advisories/GHSA-r9w7-75q6-r884",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137089",
+    "title": "merge-deep-composed before 0.1.6 Prototype Pollution via _mergeDeepOne()",
+    "desc": "merge-deep-composed before 0.1.6 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1321"
+    ],
+    "affected": [
+      {
+        "vendor": "shanewholloway",
+        "product": "merge-deep-composed"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-28",
+    "url": "https://github.com/shanewholloway/node-merge-deep-composed/security/advisories/GHSA-g838-x865-33cw",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-49963",
+    "title": "DreameHome before 2.6.4.0 Code Integrity Bypass via RnPluginDownloadManager",
+    "desc": "DreameHome for Android (com.dreame.smartlife) before 2.6.4.0 contains a download of code without integrity check vulnerability in RnPluginDownloadManager.java that allows network-positioned attackers to execute arbitrary JavaScript within the application by replacing React Native feature bundles that are only validated against a client-stored MD5 checksum without publisher authentication. Attacker",
+    "cvss": 6.8,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-494"
+    ],
+    "affected": [
+      {
+        "vendor": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+        "product": "DreameHome"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-23",
+    "updated": "2026-11-28",
+    "url": "https://github.com/je-lv/dreame-security-research",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-69697",
+    "title": "Faveo Helpdesk through 2.0.3 and 2.0.4.RC.1 Unauthenticated SSRF via checkUrl API Endpoint",
+    "desc": "Faveo Helpdesk (Community) through 2.0.3 and 2.0.4.RC.1 contains a server-side request forgery vulnerability in ApiExceptAuthController::checkUrl(), reachable through the unauthenticated and unthrottled GET /api/v1/helpdesk/url route, which validates the url parameter only as a well-formed URL, appends the fixed path api/v1/helpdesk/check-url and fetches it with curl with TLS certificate verificat",
+    "cvss": 5.8,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "Ladybird Web Solution",
+        "product": "Faveo Helpdesk"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-25",
+    "updated": "2026-11-28",
+    "url": "https://github.com/faveosuite/faveo-helpdesk/commit/2aa2c249a50cb321795b5dc727bb6a612c484815",
     "source": "CISA Vulnrichment"
   },
   {
@@ -704,50 +2740,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-123342",
-    "title": "Adobe Campaign Classic (ACC) | Improper Control of Generation of Code ('Code Injection') (CWE-94)",
-    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
-    "cvss": 9.9,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "Adobe",
-        "product": "Adobe Campaign Classic"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://www.adobe.com/trust/security/products/campaign/apsb26-194.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-125718",
-    "title": "Adobe Campaign Classic (ACC) | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') (CWE-89)",
-    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to bypass security measures and gain unauthorized read and limited write access. Exploitation of this issue does not require user interaction. Sco",
-    "cvss": 9.1,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "Adobe",
-        "product": "Adobe Campaign Classic"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://www.adobe.com/trust/security/products/campaign/apsb26-194.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-135393",
     "title": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
     "desc": "Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 1.2.2 until 3.1.13, the server state machine did not distinguish successful processing of the client certificate flight from completion of the handshake, so later traffic could revisit the same cached Certificate, ClientKeyExchange, and CertificateVerify messages. A malicious client can withhold Finished and send additiona",
@@ -767,95 +2759,6 @@
     "published": "2026-11-24",
     "updated": "2026-11-28",
     "url": "https://github.com/pion/dtls/security/advisories/GHSA-qpgj-64qg-5m4r",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135792",
-    "title": "Panabit Smart Application Gateway Email Auth Code Sender user.cgi send_email_authcode os command injection",
-    "desc": "A vulnerability has been found in Panabit Smart Application Gateway TANGr7p10. This issue affects the function send_email_authcode of the file user.cgi of the component Email Auth Code Sender. Such manipulation of the argument Username leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early abo",
-    "cvss": 10,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-78",
-      "CWE-77"
-    ],
-    "affected": [
-      {
-        "vendor": "Panabit",
-        "product": "Smart Application Gateway"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442755",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136181",
-    "title": "cnpmcore 3.46.0 before 3.84.3 and 4.0.0 before 4.37.3 Registry authToken Disclosure",
-    "desc": "cnpmcore 3.46.0 before 3.84.3 and 4.0.0 before 4.37.3 contains an information disclosure vulnerability that allows unauthenticated attackers to obtain upstream registry authTokens via the GET /-/registry endpoints lacking AdminAccess middleware. Attackers can request /-/registry or /-/registry/:id and replay the leaked authToken as a Bearer credential to enumerate, download, or publish packages up",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-306"
-    ],
-    "affected": [
-      {
-        "vendor": "cnpm",
-        "product": "cnpmcore"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/cnpm/cnpmcore/security/advisories/GHSA-9rww-324g-xwph",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136185",
-    "title": "Prismor before 1.57.0 Cross-Site Policy Overwrite via Wildcard CORS Local API",
-    "desc": "Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests. Attackers can lure a developer to a malicious page that sends PUT requests to /api/policy/global or /api/policy/project, disabling AI agent guardrails and reading session and event data.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-942"
-    ],
-    "affected": [
-      {
-        "vendor": "PrismorSec",
-        "product": "prismor"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/PrismorSec/prismor/security/advisories/GHSA-9xjv-g2ch-rfhc",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136190",
-    "title": "RayLabsHQ gitea-mirror before 3.38.1 Authorization Bypass via SSO Provider API",
-    "desc": "RayLabsHQ gitea-mirror before 3.38.1 contains an authorization bypass vulnerability in the /api/sso/providers handlers that allows any authenticated user to access other users' SSO providers without ownership checks. Attackers can read every OIDC client secret in clear text and overwrite or delete providers, redirecting authorization and token endpoints to attacker-controlled servers.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "RayLabsHQ",
-        "product": "gitea-mirror"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/RayLabsHQ/gitea-mirror/security/advisories/GHSA-2hpx-83vg-gm45",
     "source": "CISA Vulnrichment"
   },
   {
@@ -903,28 +2806,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-101866",
-    "title": "EUSurvey 1.6 Authorization Bypass via /runner/draft/runner",
-    "desc": "EUSurvey through 1.6, prior to commit 118facd, contains an authorization bypass vulnerability in the public POST /runner/draft/runner endpoint that allows unauthenticated attackers to overwrite another participant's saved draft and obtain its private invitation token. The draft save handler in RunnerController and AnswerService loads an existing draft by invitation alone without checking that the ",
-    "cvss": 8.2,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "EUSurvey",
-        "product": "EUSURVEY"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/je-lv/eusurvey-security-research",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-101876",
     "title": "EUSurvey 1.6 Blind SSRF via PDF Export",
     "desc": "EUSurvey through 1.6, prior to commit 03cc974, contains a blind server-side request forgery vulnerability in PDF export that allows authenticated attackers with the Form Manager role to make the server send HTTP or HTTPS requests to internal services. Question titles saved through POST /{shortname}/management/edit are rendered as raw markup in runnercontentinnerpdf.jsp, and the PDFRenderer resourc",
@@ -944,189 +2825,6 @@
     "published": "2026-11-23",
     "updated": "2026-11-28",
     "url": "https://github.com/je-lv/eusurvey-security-research",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-121016",
-    "title": "Incorrect Resource Transfer Between Spheres in CODESYS Visualization",
-    "desc": "The affected products insufficiently restrict runtime-supplied visualization data, allowing local program execution on the engineering workstation, if a user is both logged in to a CODESYS Control runtime and operates a visualization. An unauthenticated remote attacker controlling a malicious runtime and tricking a user to trust it, or performing a man-in-the-middle attack on the communication bet",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-669"
-    ],
-    "affected": [
-      {
-        "vendor": "CODESYS",
-        "product": "Visualization"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://www.certvde.com/en/advisories/VDE-2026-154/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130164",
-    "title": "Hermes Agent: Missing key validation for Bot Desktop screen environment file in non-local terminal backends",
-    "desc": "Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From 0.21.6 to 0.23.1, when Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment file without validating keys or values and merges its entries into the environment of processes s",
-    "cvss": 7.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-15",
-      "CWE-426"
-    ],
-    "affected": [
-      {
-        "vendor": "NousResearch",
-        "product": "hermes-agent"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130178",
-    "title": "AutoGPT: The unspecified address :: bypasses the request blocklist and reaches loopback services (SSRF)",
-    "desc": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, an incomplete IPv6 blocklist in AutoGPT's outbound SSRF protection allows authenticated users to reach local or private network services. Specifically, _is_ip_blocked and BLOCKED_IP_NETWORKS in autogpt_platform/backend/backend/util/request.py f",
-    "cvss": 7.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "Significant-Gravitas",
-        "product": "AutoGPT"
-      },
-      {
-        "vendor": "Significant-Gravitas",
-        "product": "autogpt-platform-beta"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-3c7g-v5hv-wwv4",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134020",
-    "title": "OpenEMR: Missing authorization on the portal OnsiteActivityView API discloses every patient's demographics and Social Security number",
-    "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to 8.5.0, the staff-facing portal endpoints GET api/onsiteactivityviews and GET api/onsiteactivityview/{id}, mapped to OnsiteActivityView.Query and OnsiteActivityView.Read with p_acl = p_none in portal/patient/_app_config.php, are handled without an authorization check for an authenticate",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "openemr",
-        "product": "openemr"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/openemr/openemr/security/advisories/GHSA-9f97-gqgj-wr6g",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134022",
-    "title": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
-    "desc": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.2.0, the User extension’s onRequestResetPassword() handler in src/Http/Controllers/Login.php calls resetPassword() and mailSendResetPasswordRequest() only when an account matches. The resulting database write and reset-email send take longer than the nonexistent-account path despite the ",
-    "cvss": 3.7,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-204"
-    ],
-    "affected": [
-      {
-        "vendor": "tastyigniter",
-        "product": "ti-ext-user"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-w5x6-r6v9-m8mg",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135089",
-    "title": "humhub questions QA Module answer.php cross site scripting",
-    "desc": "A vulnerability was found in humhub questions up to 1.1.5. Affected is an unknown function of the file widgets/views/answer.php of the component QA Module. Performing a manipulation of the argument displayName results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 1.1.6 is able to address this iss",
-    "cvss": 3.5,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-79",
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "humhub",
-        "product": "questions"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442288",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135126",
-    "title": "FredrikNoren ungit Remote Git API git-api.js credentialsOption os command injection",
-    "desc": "A weakness has been identified in FredrikNoren ungit 1.5.30. Affected by this issue is the function credentialsOption of the file source/git-api.js of the component Remote Git API. Executing a manipulation of the argument Remote can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The projec",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-78",
-      "CWE-77"
-    ],
-    "affected": [
-      {
-        "vendor": "FredrikNoren",
-        "product": "ungit"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442301",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135389",
-    "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
-    "desc": "Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a server with a SessionStore saved the session ID and master secret after ClientKeyExchange, before receiving a valid Finished message and before enforcing the configured client-authentication checks. A remote client can omit its Certificate message, send ClientKeyExchange, leave the first handshake unf",
-    "cvss": 9.1,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-287"
-    ],
-    "affected": [
-      {
-        "vendor": "pion",
-        "product": "dtls"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/pion/dtls/security/advisories/GHSA-hhpj-h56m-9f2p",
     "source": "CISA Vulnrichment"
   },
   {
@@ -1150,607 +2848,6 @@
     "published": "2026-11-23",
     "updated": "2026-11-28",
     "url": "https://vuldb.com/vuln/442476",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135432",
-    "title": "sdcb Chats 1.10.0 before 1.17.1 Credential Disclosure via assigned-user-details Endpoint",
-    "desc": "sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin users to read other users' per-user MCP headers. Attackers can request the assigned-user-details endpoint to obtain bearer tokens in CustomHeaders and impersonate other users against the downstream MCP server.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-863"
-    ],
-    "affected": [
-      {
-        "vendor": "sdcb",
-        "product": "Chats"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/sdcb/chats/issues/148",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135436",
-    "title": "KindleEar 3.0.0 through 3.5.3 Authenticated RCE via Recipe Upload",
-    "desc": "KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "cdhigh",
-        "product": "KindleEar"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/cdhigh/KindleEar/issues/753",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135441",
-    "title": "MediaInfoLib before 26.10 Uninitialized Pointer Dereference via File_Usac Conformance Profile",
-    "desc": "MediaInfoLib before 26.10 contains an uninitialized pointer dereference vulnerability because the File_Mpeg4_Descriptors constructor leaves the IsCmaf pointer holding stale heap contents. Attackers can supply a crafted MP4 file with an AAC/USAC decoder specific descriptor so File_Usac::Streams_Finish_Conformance_Profile dereferences an invalid address, crashing the application.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-824"
-    ],
-    "affected": [
-      {
-        "vendor": "MediaArea",
-        "product": "MediaInfoLib"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/MediaArea/MediaInfoLib/issues/2607",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135451",
-    "title": "amirhamza05 Student-Management-System User Profile user_profile.php authorization",
-    "desc": "A flaw has been found in amirhamza05 Student-Management-System up to 449397e35d42e3779f14f0bfc654ab307103f7e3. This issue affects some unknown processing of the file page_action/user/user_profile.php of the component User Profile Handler. This manipulation causes authorization bypass. The attack can be initiated remotely. The exploit has been published and may be used. Continious delivery with rol",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639",
-      "CWE-285"
-    ],
-    "affected": [
-      {
-        "vendor": "amirhamza05",
-        "product": "Student-Management-System"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442502",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135456",
-    "title": "amirhamza05 Student-Management-System user_profile.php cross-site request forgery",
-    "desc": "A vulnerability was identified in amirhamza05 Student-Management-System up to 449397e35d42e3779f14f0bfc654ab307103f7e3. This affects an unknown function of the file page_action/user/user_profile.php. The manipulation of the argument update_profile_info leads to cross-site request forgery. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. This produ",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-352",
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "amirhamza05",
-        "product": "Student-Management-System"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442506",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135471",
-    "title": "Dynamic Product Gallery for WooCommerce before 3.6.2 Stored XSS via Shortcode",
-    "desc": "Dynamic Product Gallery for WooCommerce before 3.6.2 contains a stored cross-site scripting vulnerability that allows authenticated attackers with Contributor-level access or above to inject arbitrary JavaScript via the product_id attribute of the [wc_product_dgallery] and [wc_product_dynamic_gallery] shortcodes. The parse_shortcode_product_dynamic_gallery() function passes product_id only through",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Steve Truman",
-        "product": "Dynamic Product Gallery for WooCommerce"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://wordpress.org/plugins/woocommerce-dynamic-gallery/#developers",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135479",
-    "title": "Merchant for WooCommerce before 2.3.3 Missing Authorization via Quick View AJAX",
-    "desc": "Merchant for WooCommerce before 2.3.3 contains a missing authorization vulnerability in the Quick View module that allows unauthenticated attackers to read draft, pending, private, and scheduled WooCommerce products. The modal_content_ajax_callback() handler for the merchant_quick_view_content AJAX action is registered for unauthenticated users, is gated only by the merchant-nonce value exposed to",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Syed Balkhi",
-        "product": "Product Labels, Quick View, Buy Now, Pre-Orders, Frequently Bought Together & More for WooCommerce – Merchant"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://wordpress.org/plugins/merchant/#developers",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135481",
-    "title": "Listdom by Webilia WordPress Plugin before 6.5.0 Missing Authorization via lsd_autosuggest",
-    "desc": "Listdom by Webilia plugin for WordPress before 6.5.0 contains a missing authorization vulnerability that allows authenticated attackers with Contributor-level access or above to retrieve the email address and user ID of every registered user. Attackers can exploit the LSD_Ajax::autosuggest() handler by setting the source parameter to users and repeating requests with different term values to enume",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Webilia Inc.",
-        "product": "Listdom"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://wordpress.org/plugins/listdom/#developers",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135686",
-    "title": "Trilium through 0.107.0 SQL Injection via Sync Update Entity Name",
-    "desc": "Trilium through 0.107.0 contains an sql injection vulnerability in updateNormalEntity() that allows malicious sync partners to inject SQL by supplying crafted entity names and column keys. Attackers can abuse /api/sync/changed or PUT /api/sync/update data to copy sessions, etapi_tokens and user_data into synced rows and write arbitrary database rows.",
-    "cvss": 7.4,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "TriliumNext",
-        "product": "Trilium"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/TriliumNext/Trilium/commit/4ec30088fce936f2e87c0af6af3f89c47d331176",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135691",
-    "title": "Open5GS WebUI through 2.8.0 Privilege Escalation via /api/db/Account",
-    "desc": "Open5GS WebUI through 2.8.0 contains an incorrect authorization vulnerability in webui/server/routes/db.js that allows authenticated user-role accounts to modify the Account model. Attackers can send PATCH /api/db/Account/<username> setting roles to admin, overwrite password hashes, delete accounts, and read hashes to gain full administrative control.",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "open5gs",
-        "product": "open5gs"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/open5gs/open5gs/pull/5034",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135695",
-    "title": "rConfig Core 8.0.0 before 8.2.13 and Pro before 8.4.0 Authorization Bypass via Users API",
-    "desc": "rConfig Core 8.0.0 before 8.2.13 and rConfig Pro before 8.4.0 contain an authorization bypass vulnerability in the users API that allows authenticated users to modify other accounts. Attackers can send a UserController::update request with an administrator's user id and new password, then log in as that administrator to take full control.",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "rConfig",
-        "product": "rConfig Core"
-      },
-      {
-        "vendor": "rConfig",
-        "product": "rConfig Pro"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/rconfig/rconfig/security/advisories/GHSA-5j22-4wg3-pxvh",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135704",
-    "title": "FFmpeg before 9.1 Uninitialized Heap Memory Disclosure via MXG Demuxer",
-    "desc": "FFmpeg before 9.1 contains an information disclosure vulnerability in the MXG demuxer's mxg_read_packet() that allows attackers to leak uninitialized heap memory through truncated marker segments. Attackers can supply a crafted MXG file ending in a truncated APP13 segment with a large declared length, causing uninitialized heap contents to be emitted as audio packet payload, for example into remux",
-    "cvss": 3.3,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-908"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24914",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135708",
-    "title": "FFmpeg 8.0 before 9.1 Arbitrary File Truncation via WHIP Muxer Location Header",
-    "desc": "FFmpeg 8.0 before 9.1 contains an improper URL scheme validation vulnerability in the WHIP muxer that allows malicious WHIP servers to create or truncate local files via the Location header. Attackers can return a file: URL that dispose_session() opens read-write with truncation on teardown, destroying arbitrary user-writable files or redirecting requests to other protocols.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-73"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135713",
-    "title": "FFmpeg before 9.1 NULL Pointer Dereference via MMS-over-TCP ASF Header Handling",
-    "desc": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in libavformat/mmst.c that allows malicious MMS servers to crash clients by sending malformed ASF headers. Attackers can send an ASF header lacking a packet size or stream properties, causing mms_open() to return success after freeing state and crash on first read.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-476"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135717",
-    "title": "FFmpeg 8.0 before 9.1 Uninitialized Memory Use via Opus RTP Depacketizer",
-    "desc": "FFmpeg 8.0 before 9.1 contains a use of uninitialized memory vulnerability in opus_parse_packet() in libavformat/rtpdec_opus.c that reads the Opus TOC byte from stale buffer memory when parsing empty RTP payloads. A malicious RTSP server or RTP sender can deliver an empty Opus payload to cause incorrect packet durations and leak bits of stale memory through pkt->duration.",
-    "cvss": 2.5,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-908"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135722",
-    "title": "FFmpeg before 9.1 Heap Buffer Overflow via WAV Muxer Peak Envelope Writer",
-    "desc": "FFmpeg before 9.1 contains a heap-based buffer overflow vulnerability in peak_init_writer() and wav_write_packet() in libavformat/wavenc.c that allows attackers to corrupt heap memory by supplying audio with zero channels. Attackers can provide a crafted PCM stream declaring no channels for WAV output with peak envelope enabled, causing out-of-bounds writes past peak_maxpos and peak_maxneg arrays,",
-    "cvss": 7.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24932",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135726",
-    "title": "FFmpeg before 9.1 NULL Pointer Dereference via rdt_parse_packet()",
-    "desc": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in rdt_parse_packet() in libavformat/rdt.c that allows remote attackers to crash applications by omitting the ASMRuleBook SDP attribute. Attackers can serve an RTSP session selecting RDT transport without ASMRuleBook, then send an RDT data packet to crash ffmpeg or ffprobe.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-476"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135731",
-    "title": "FFmpeg before 9.1 NULL Pointer Dereference via VC-2 HQ RTP Packetizer",
-    "desc": "FFmpeg before 9.1 contains an integer overflow in send_picture() of libavformat/rtpenc_vc2hq.c that leaves the bit reader without a buffer, causing a NULL pointer dereference. Attackers can supply a Dirac/VC-2 stream with a picture data unit of about 256 MiB or more to crash applications packetizing it to RTP.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-190"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24916",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135735",
-    "title": "FFmpeg before 9.1 Heap Out-of-Bounds Read via colorchannelmixer filter_slice_rgba_planar()",
-    "desc": "FFmpeg before 9.1 contains a heap out-of-bounds read vulnerability in filter_slice_rgba_planar() that allows attackers to read beyond lookup tables using unmasked high bit depth planar samples. Attackers can supply crafted video with samples exceeding the nominal depth, passed unchanged by rawvideo, to crash the application or leak heap contents into output video.",
-    "cvss": 6.1,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135740",
-    "title": "FFmpeg before 9.1 Heap Out-of-Bounds Write via readeia608 Filter Histogram",
-    "desc": "FFmpeg before 9.1 contains a heap out-of-bounds write vulnerability in libavfilter/vf_readeia608.c because build_histogram() does not clamp high bit depth luma samples to the nominal maximum. Attackers can supply crafted 9, 10, 12 or 14 bit gray or YUV video to corrupt heap memory, causing crashes or possibly code execution.",
-    "cvss": 7.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-787"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135744",
-    "title": "FFmpeg before 9.1 Out-of-Bounds Read via lut1d Filter Interpolation",
-    "desc": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in the lut1d filter in libavfilter/vf_lut3d.c that allows attackers to read heap memory by supplying planar high bit depth samples above the nominal depth. Attackers can craft 9, 10, 12 or 14 bit planar RGB video processed with a large 1D LUT to crash applications or disclose heap contents in output pixels.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "FFmpeg",
-        "product": "FFmpeg"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26121",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135788",
-    "title": "D-Link DIR-X1860 anweb os command injection",
-    "desc": "A weakness has been identified in D-Link DIR-X1860 4.5.2. Affected by this vulnerability is an unknown functionality of the file /usr/sbin/anweb. Executing a manipulation can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
-    "cvss": 9.9,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-78",
-      "CWE-77"
-    ],
-    "affected": [
-      {
-        "vendor": "D-Link",
-        "product": "DIR-X1860"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442751",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136126",
-    "title": "c-icap-server through 0.5.15 and 0.6.5 Double Free via process_encapsulated()",
-    "desc": "c-icap-server through 0.5.15 and 0.6.5 contains an out-of-bounds write in process_encapsulated() that allows unauthenticated attackers to corrupt heap memory by sending six Encapsulated entities. Attackers can send a single ICAP request whose sixth entity overwrites trash_entities[0], triggering use-after-free and double free in ci_request_destroy() during teardown.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-415"
-    ],
-    "affected": [
-      {
-        "vendor": "c-icap",
-        "product": "c-icap-server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/c-icap/c-icap-server/commit/05dcead8dc838cce2f403fca447791a1676faea3",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136132",
-    "title": "Pangolin before 1.21.0 Authentication Bypass via URL-Encoded Slashes in Path Rules",
-    "desc": "Pangolin before 1.21.0 contains an authentication bypass vulnerability in isPathAllowed() in server/lib/pathMatch.ts that splits paths on literal slashes without percent-decoding or resolving dot segments. Unauthenticated remote attackers can send paths with encoded slashes and dot segments to match public bypass rules while backends serve protected paths.",
-    "cvss": 8.6,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-647"
-    ],
-    "affected": [
-      {
-        "vendor": "fosrl",
-        "product": "pangolin"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/fosrl/pangolin/security/advisories/GHSA-5h3v-3645-78xj",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136159",
-    "title": "TypiCMS Core before 17.0.46 API Token Disclosure via /api/users",
-    "desc": "TypiCMS Core before 17.0.46 contains an insufficiently protected credentials vulnerability that allows authenticated users with \"read users\" permission to view plaintext api_token values for all users, including superusers, via the GET /api/users endpoint. Attackers can steal a superuser's non-expiring, non-rotatable api_token from the JSON response and use it to gain full superuser API access, en",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-522"
-    ],
-    "affected": [
-      {
-        "vendor": "typicms",
-        "product": "core"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/typicms/core/releases/tag/17.0.46",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136168",
-    "title": "RedVector before 8.1.0 Hard-Coded API Token RCE via REST Backend",
-    "desc": "RedVector before 8.1.0 contains a hard-coded credentials vulnerability that allows unauthenticated attackers to execute commands by supplying the default redvector-dev-token bearer token. Attackers can call /api/python/execute or /api/process/execute-async to run Python scripts and commands as the server user, even via malicious web pages abusing permissive CORS against loopback instances.",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-1392"
-    ],
-    "affected": [
-      {
-        "vendor": "0x7AK7",
-        "product": "RedVector"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-24",
-    "updated": "2026-11-28",
-    "url": "https://github.com/0x7AK7/RedVector/issues/3",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-49963",
-    "title": "DreameHome before 2.6.4.0 Code Integrity Bypass via RnPluginDownloadManager",
-    "desc": "DreameHome for Android (com.dreame.smartlife) before 2.6.4.0 contains a download of code without integrity check vulnerability in RnPluginDownloadManager.java that allows network-positioned attackers to execute arbitrary JavaScript within the application by replacing React Native feature bundles that are only validated against a client-stored MD5 checksum without publisher authentication. Attacker",
-    "cvss": 6.8,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-494"
-    ],
-    "affected": [
-      {
-        "vendor": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
-        "product": "DreameHome"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/je-lv/dreame-security-research",
     "source": "CISA Vulnrichment"
   },
   {
@@ -1880,66 +2977,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-127224",
-    "title": "GFI HelpDesk before 4.99.13 SQL Injection via Archiver ExportAll",
-    "desc": "GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates t",
-    "cvss": 7.2,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "GFI USA, LLC",
-        "product": "HelpDesk"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://gfi.ai/resource/helpdesk-product-releases/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-129830",
-    "title": "Rsyslog: out-of-bounds read in tag parsing on imuxsock",
-    "desc": "When the rsyslog's `imuxsock` is parsing the TAG field from a message with a accepted shorter timestamp, the cursor used to read the message fields and the remaining message length to be read are left in a inconsistent state in relation to the content in the raw message, leading the module to read one byte past the end of the buffer holding the message.",
-    "cvss": 4.7,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 10"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 6"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 6"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 7"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://access.redhat.com/security/cve/CVE-2026-129830",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-129863",
     "title": "GitBucket through 4.48.0 Incorrect Authorization via Pull Request API Endpoints",
     "desc": "GitBucket through 4.48.0 contains an incorrect authorization vulnerability that allows authenticated users to edit and merge other users' pull requests because the PATCH pulls and PUT pulls merge REST API endpoints only check read access. Attackers can close, reopen, retitle, retarget, or merge pull requests into the base branch without write permission on public repositories or as private-reposit",
@@ -1959,44 +2996,6 @@
     "published": "2026-11-16",
     "updated": "2026-11-28",
     "url": "https://github.com/gitbucket/gitbucket/issues/4179",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-129975",
-    "title": "Gpgme: gpgme: double free in read_status() via crafted signature",
-    "desc": "A flaw was found in gpgme. When processing crafted input, an early return following memory reallocation can leave internal buffer pointers referencing previously freed memory, resulting in a double-free condition during cleanup. A remote attacker could exploit this vulnerability to corrupt process memory, potentially leading to arbitrary code execution or a Denial of Service (DoS) crash.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-415"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Hardened Images"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 10"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 6"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 7"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://access.redhat.com/errata/RHSA-2026:102781",
     "source": "CISA Vulnrichment"
   },
   {
@@ -2044,273 +3043,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-134731",
-    "title": "itsourcecode Insurance Management System insertClient.php sql injection",
-    "desc": "A vulnerability was detected in itsourcecode Insurance Management System 1.0. The impacted element is an unknown function of the file /insertClient.php. The manipulation of the argument client_id results in sql injection. The attack can be executed remotely. The exploit is now public and may be used.",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-89",
-      "CWE-74"
-    ],
-    "affected": [
-      {
-        "vendor": "itsourcecode",
-        "product": "Insurance Management System"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442087",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134735",
-    "title": "Webkul Bagisto Payu Payment Gateway PayUController.php success data authenticity",
-    "desc": "A vulnerability was determined in Webkul Bagisto up to 2.4.12. Affected by this vulnerability is the function Success of the file packages/Webkul/PayU/src/Http/Controllers/PayUController.php of the component Payu Payment Gateway. Executing a manipulation of the argument Status can lead to insufficient verification of data authenticity. It is possible to launch the attack remotely. Upgrading to ver",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-345"
-    ],
-    "affected": [
-      {
-        "vendor": "Webkul",
-        "product": "Bagisto"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442091",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134749",
-    "title": "Members WordPress Plugin before 3.3.1 Denial of Service via Block Permissions Message Attribute",
-    "desc": "MemberPress Members before 3.3.1, with the Block Permissions add-on enabled, contains a denial of service vulnerability that allows authenticated Author-level users to crash pages by saving a non-string blockPermissionsMessage block attribute. Attackers can store a JSON array in the attribute so wpautop() in get_block_replacement_content() throws a PHP 8 TypeError, causing fatal errors on post, ho",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-1287"
-    ],
-    "affected": [
-      {
-        "vendor": "MemberPress",
-        "product": "Members"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/caseproof/members/security/advisories/GHSA-3x7x-q94j-c2mq",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134764",
-    "title": "Ground Station before 0.8.25 Path Traversal via SatDump post_process_pipeline",
-    "desc": "Ground Station before 0.8.25 contains a path traversal vulnerability that allows authenticated non-administrator operators to write files outside data/decoded via the post_process_pipeline value. Attackers can insert ../ sequences into a scheduled observation's IQ task configuration so SatDump creates directories, overwrites same-named files, and recursively deletes created trees on failure.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "sgoudelis",
-        "product": "ground-station"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/sgoudelis/ground-station/security/advisories/GHSA-cp73-7mxf-xj5j",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134782",
-    "title": "Open Asset Import Library Assimp ColladaLoader.cpp CreateMesh out-of-bounds",
-    "desc": "A flaw has been found in Open Asset Import Library Assimp up to 6.0.6. This impacts the function Assimp::ColladaLoader::CreateMesh of the file code/AssetLib/Collada/ColladaLoader.cpp. Executing a manipulation can lead to out-of-bounds read. The attack can be launched remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-125",
-      "CWE-119"
-    ],
-    "affected": [
-      {
-        "vendor": "Open Asset Import Library",
-        "product": "Assimp"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442133",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134786",
-    "title": "Xuxueli xxl-job Job Termination Endpoint JobLogController.java authorization",
-    "desc": "A vulnerability has been found in Xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT. The affected element is an unknown function of the file JobLogController.java of the component Job Termination Endpoint. The manipulation leads to incorrect authorization. The attack can be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-863",
-      "CWE-285"
-    ],
-    "affected": [
-      {
-        "vendor": "Xuxueli",
-        "product": "xxl-job"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442152",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134796",
-    "title": "Donetick before 0.1.86 Path Traversal via AssetHandler",
-    "desc": "Donetick before 0.1.86 contains a path traversal vulnerability in the GET /api/v1/assets/*filepath route that allows unauthenticated attackers to bypass URL signature checks by prefixing paths with profiles/. Attackers who know a private upload's storage key can request profiles/../users/<id>/<uuid>.<ext> to retrieve private attachments without a signature or login.",
-    "cvss": 3.7,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "donetick",
-        "product": "Donetick"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/donetick/donetick/commit/12d8159783b1cc937ac50e00d5c4b6273b51dc9a",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134800",
-    "title": "VoidAuth before 1.19.2 Insufficient Session Expiration via Passkey Account Recovery",
-    "desc": "VoidAuth before 1.19.2 contains an insufficient session expiration vulnerability that allows attackers to retain account access because the POST /reset_password/passkey/end handler never calls endUserSessions(). Attackers holding a stolen session cookie keep authenticated access to the victim's account even after the victim recovers it by registering a new passkey.",
-    "cvss": 4.2,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-613"
-    ],
-    "affected": [
-      {
-        "vendor": "voidauth",
-        "product": "VoidAuth"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/voidauth/voidauth/commit/4aad1a25623aa11489f81a55cadda8e2a9afc76c",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134805",
-    "title": "Zipline before 4.8.3 Server-Side Request Forgery via OIDC Avatar URL",
-    "desc": "Zipline before 4.8.3 contains a server-side request forgery vulnerability that allows authenticated OIDC users to make the server fetch arbitrary URLs via the userinfo picture claim. Attackers who control their picture claim at the identity provider can force fetchToDataURL() to request internal or cloud-metadata URLs and read responses from their stored avatar.",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "diced",
-        "product": "Zipline"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/diced/zipline/commit/ca431b9c63f68308daa9b8255f30d601e0196af3",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134809",
-    "title": "OpenOLAT 20.2.2 before 20.3.12, 21.0.7, and 21.1.2 Missing Authentication via notifyResult",
-    "desc": "OpenOLAT 20.2.2 before 20.3.12, 21.0.0 before 21.0.7, and 21.1.0 before 21.1.2 contains a missing authentication vulnerability in the TranscodingDeliveryDispatcher notifyResult callback endpoint. Unauthenticated attackers can POST crafted TranscoderJobResult JSON with attacker-supplied URLs to overwrite transcoded video and audio files and force server-side requests.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-306"
-    ],
-    "affected": [
-      {
-        "vendor": "frentix",
-        "product": "OpenOLAT"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/OpenOLAT/OpenOLAT/commit/5ac8d361389a8ef63911fbe524b6d5638705327a",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134814",
-    "title": "binary-parser before 2.3.1 Code Injection via String-Typed Parser Options",
-    "desc": "binary-parser before 2.3.1 contains a code injection vulnerability that allows attackers controlling parser definitions to inject JavaScript through string-typed options passed unvalidated by Context.generateOption(). Attackers can supply crafted length, lengthInBytes, key, tag, offset, or namely() alias values to execute arbitrary JavaScript in the Node.js process when the parser is compiled.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "keichi",
-        "product": "binary-parser"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/keichi/binary-parser/security/advisories/GHSA-xmxc-6c22-m377",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134818",
-    "title": "oasdiff 1.24.0 before 1.34.1 External Reference Policy Bypass via --open",
-    "desc": "oasdiff 1.24.0 before 1.34.1 fails to enforce --allow-external-refs=false when --open is used, because the recordingReader() capture reader in load/capture.go never applies the external-reference policy. Attackers supplying an untrusted OpenAPI spec can use external $ref values to read local files or trigger HTTP requests, with contents uploaded in the review bundle.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-610"
-    ],
-    "affected": [
-      {
-        "vendor": "oasdiff",
-        "product": "oasdiff"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/oasdiff/oasdiff/security/advisories/GHSA-6h5x-f3qr-cp23",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-134823",
     "title": "Kitty 0.43.0 before 0.51.0 Terminal Escape Injection via choose-files Preview",
     "desc": "Kitty 0.43.0 before 0.51.0 contains a terminal escape sequence injection vulnerability that allows attackers to emit escape sequences by crafting malicious file or archive member names. When a victim highlights such an entry in the choose-files kitten preview panel, unsanitized names are written raw, enabling OSC 52 clipboard overwrites, OSC 8 links, window title changes, or screen spoofing.",
@@ -2333,207 +3065,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-134827",
-    "title": "Lightdash before 3.212.0 Credential Exposure via AI Writeback GitLab Read Access",
-    "desc": "Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization GitLab app token to unverified hosts. Project developers can set the dbt connection host_domain to an attacker-controlled server and capture the token when the AI agent reads the repository, gaining access to every reachable repository.",
-    "cvss": 7.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-522"
-    ],
-    "affected": [
-      {
-        "vendor": "Lightdash",
-        "product": "Lightdash"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/lightdash/lightdash/pull/32389",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134832",
-    "title": "Vim 9.2.0405 before 9.2.1352 tagsecure Bypass via Escaped URL in Tags File",
-    "desc": "Vim 9.2.0405 before 9.2.1352 contains a security bypass vulnerability in expand_tag_fname() that allows attackers to evade 'tagsecure' URL checks by escaping URLs in tags file entries. Attackers can supply a crafted tags file in a cloned repository so that jumping to a tag makes netrw fetch an attacker-controlled URL leaking environment variable values.",
-    "cvss": 3.3,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-180"
-    ],
-    "affected": [
-      {
-        "vendor": "Vim",
-        "product": "Vim"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/vim/vim/security/advisories/GHSA-j6wv-2276-36jq",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134836",
-    "title": "Dashy 4.0.0 before 4.9.12 Credential Disclosure via isLocalRequest Prefix Check",
-    "desc": "Dashy 4.0.0 before 4.9.12 contains a credential disclosure vulnerability in isLocalRequest that attaches user credentials to lookalike hosts due to prefix-only origin checks. Attackers can lure logged-in users to a crafted ?config= link pointing to a lookalike host, capturing bearer tokens or HTTP auth headers to read configuration and stored API keys, or modify them when the victim is an admin.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-346"
-    ],
-    "affected": [
-      {
-        "vendor": "Lissy93",
-        "product": "Dashy"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/Lissy93/dashy/security/advisories/GHSA-rv37-gcpm-x55f",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134850",
-    "title": "aceberg WatchYourLAN Web API api-network.go getPortState server-side request forgery",
-    "desc": "A security vulnerability has been detected in aceberg WatchYourLAN up to 2.1.4. Affected by this issue is the function getPortState of the file backend/internal/api/api-network.go of the component Web API. The manipulation of the argument addr leads to server-side request forgery. The attack is possible to be carried out remotely. The vendor was contacted early about this disclosure but did not re",
-    "cvss": 7.3,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "aceberg",
-        "product": "WatchYourLAN"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442158",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134854",
-    "title": "andreasgal node-wav WAV Decoder index.js decode memory allocation",
-    "desc": "A vulnerability was found in andreasgal node-wav up to 0.0.2. Impacted is the function decode of the file index.js of the component WAV Decoder. Performing a manipulation results in uncontrolled memory allocation. The attack can be initiated remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-789",
-      "CWE-770"
-    ],
-    "affected": [
-      {
-        "vendor": "andreasgal",
-        "product": "node-wav"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442162",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134859",
-    "title": "Assimp through 6.0.6 Out-of-Bounds Write via PLY Importer Face Indices",
-    "desc": "Assimp through 6.0.6 contains a heap out-of-bounds write vulnerability in PLYImporter::LoadFace and PLYImporter::createFromeTriStrip that fails to validate face vertex indices against the vertex count. Attackers can supply a crafted PLY file whose out-of-range indices cause GenVertexNormalsProcess::GenMeshVertexNormals to write normals outside the heap buffer, crashing the application or potential",
-    "cvss": 7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-787",
-      "CWE-129"
-    ],
-    "affected": [
-      {
-        "vendor": "assimp",
-        "product": "assimp"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/assimp/assimp/pull/7075",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134863",
-    "title": "Assimp through 6.0.6 Invalid Pointer Dereference via glTF 1.0 Embedded Image",
-    "desc": "Assimp through 6.0.6 contains an invalid pointer dereference vulnerability in glTFImporter::ImportEmbeddedTextures that derives the texture format hint without checking the strchr result. Attackers can supply a crafted glTF 1.0 file with an embedded image mime type lacking a slash to crash the importing application.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-476"
-    ],
-    "affected": [
-      {
-        "vendor": "assimp",
-        "product": "assimp"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/assimp/assimp/pull/7081",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134868",
-    "title": "Assimp through 6.0.6 Infinite Loop via Collada ReadPrimitives Index List",
-    "desc": "Assimp through 6.0.6 contains an infinite loop vulnerability in ColladaParser::ReadPrimitives that allows attackers to exhaust memory via non-numeric index values. Attackers can supply a crafted Collada file whose <p> index list contains a non-digit character, causing endless zero-index appends until the importing process crashes.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-835"
-    ],
-    "affected": [
-      {
-        "vendor": "assimp",
-        "product": "assimp"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-28",
-    "url": "https://github.com/assimp/assimp/pull/7087",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134882",
-    "title": "TOTOLINK A7100RU CGI cstecgi.cgi exportOvpn os command injection",
-    "desc": "A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.",
-    "cvss": 10,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-78",
-      "CWE-77"
-    ],
-    "affected": [
-      {
-        "vendor": "TOTOLINK",
-        "product": "A7100RU"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442238",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-134886",
     "title": "osCommerce Cached Image ImageController.php actionCached path traversal",
     "desc": "A vulnerability has been found in osCommerce up to 4.14.63493. This affects the function actionCached of the file lib/frontend/controllers/ImageController.php of the component Cached Image Handler. The manipulation of the argument image leads to path traversal. The attack can be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
@@ -2553,317 +3084,6 @@
     "published": "2026-11-23",
     "updated": "2026-11-28",
     "url": "https://vuldb.com/vuln/442242",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134890",
-    "title": "osCommerce Order Placement OrderAbstract.php save_products sql injection",
-    "desc": "A security flaw has been discovered in osCommerce 4.14.63493. Affected by this issue is the function save_products of the file lib/common/classes/extended/OrderAbstract.php of the component Order Placement. Performing a manipulation of the argument ID results in sql injection. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-89",
-      "CWE-74"
-    ],
-    "affected": [
-      {
-        "vendor": "n/a",
-        "product": "osCommerce"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442246",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134925",
-    "title": "yangzongzhuan RuoYi Role Management User-View view.html renderUserCards cross site scripting",
-    "desc": "A security flaw has been discovered in yangzongzhuan RuoYi up to 4.8.3. Affected is the function renderUserCards of the file ruoyi-admin/src/main/resources/templates/system/role/view.html of the component Role Management User-View. The manipulation of the argument Username results in cross site scripting. The attack may be launched remotely. The patch is identified as 04db82c3c85593921ab8be48a4b30",
-    "cvss": 3.5,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-79",
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "yangzongzhuan",
-        "product": "RuoYi"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442255",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135080",
-    "title": "vijaythapa333 django-student-management-system Take Attendance Staff Dashboard StaffViews.py get_students cross site scripting",
-    "desc": "A vulnerability was determined in vijaythapa333 django-student-management-system up to 0d96e62cc4e996e3e77bec1b8e3da3980edf8889. This affects the function get_students of the file StaffViews.py of the component Take Attendance Staff Dashboard. This manipulation of the argument first_name causes cross site scripting. It is possible to initiate the attack remotely. The exploit has been publicly disc",
-    "cvss": 3.5,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-79",
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "vijaythapa333",
-        "product": "django-student-management-system"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://vuldb.com/vuln/442280",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135157",
-    "title": "Future AGI before 1.51.0 Cross-Tenant Account Takeover via SAML ACSView",
-    "desc": "Future AGI before 1.51.0 contains an authentication bypass vulnerability in ACSView.post that allows authenticated members of any organization to take over accounts in other organizations by asserting arbitrary e-mail addresses. Attackers can register a controlled identity provider through IDPUploadViews to obtain sessions as cross-tenant users, and can modify or delete other organizations' identi",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-287"
-    ],
-    "affected": [
-      {
-        "vendor": "future-agi",
-        "product": "future-agi"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/future-agi/future-agi/pull/3286",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135162",
-    "title": "Sim 0.5.61 before 0.9.41 Incorrect Authorization via Workflow MCP Server Visibility",
-    "desc": "Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP server visibility without admin permission. Attackers can set isPublic via POST or PATCH to /api/mcp/workflow-servers, exposing deployed workflows to unauthenticated invocation through /api/mcp/serve.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-863"
-    ],
-    "affected": [
-      {
-        "vendor": "simstudioai",
-        "product": "sim"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/simstudioai/sim/pull/9576",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135166",
-    "title": "Umbraco CMS 17.4.0 before 17.8.2 and 18.x before 18.3.2 Sensitive Data Disclosure via Examine Index",
-    "desc": "Umbraco CMS 17.4.0 before 17.8.2 and 18.0.0 before 18.3.2 contains an information disclosure vulnerability because MemberValueSetBuilder.GetValueSets writes sensitive member properties into the Examine members index. Backoffice users with Settings and Members access but outside the Sensitive data group can search the index via the Examine Management dashboard or Management API to read hidden sensi",
-    "cvss": 4.9,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-212"
-    ],
-    "affected": [
-      {
-        "vendor": "Umbraco",
-        "product": "Umbraco CMS"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/umbraco/Umbraco-CMS/security/advisories/GHSA-348f-9mg8-rhv4",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135171",
-    "title": "Wing FTP Server before 8.2.8 Predictable Administrator Session Identifier",
-    "desc": "Wing FTP Server before 8.2.8 contains a predictable session identifier vulnerability that allows unauthenticated attackers to hijack administrator sessions by deriving identifiers from process, time, ServerID, and client IP state. Attackers can enumerate candidate identifiers using the service_get_license.html endpoint as a validity oracle and replay live sessions to gain administrative control in",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-341"
-    ],
-    "affected": [
-      {
-        "vendor": "Wing FTP Software",
-        "product": "Wing FTP Server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://www.wftpserver.com/serverhistory.htm",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135175",
-    "title": "ZITADEL 4.19.5 before 4.20.3 Account Takeover via x-zitadel-public-host Header",
-    "desc": "ZITADEL 4.19.5 before 4.20.3 contains a host header injection vulnerability that allows unauthenticated attackers to redirect notification links by placing a trusted host in the userinfo portion of the x-zitadel-public-host header. Attackers knowing a victim's login name can harvest single-use codes from password-reset links sent to their host, reset passwords, and take over accounts including adm",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-640"
-    ],
-    "affected": [
-      {
-        "vendor": "zitadel",
-        "product": "zitadel"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-qvxq-53gh-64f6",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135208",
-    "title": "Kerberos Agent before 3.14.4 Authentication Bypass via Hard-coded JWT Signing Key",
-    "desc": "Kerberos Agent before 3.14.4 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge administrator tokens because JWTMiddleWare() falls back to the hard-coded key TOBECHANGED. Attackers can sign HS256 tokens with arbitrary username and role claims to access /api and /config routes, exposing RTSP, ONVIF, Hub and encryption keys, rewriting configuration, and st",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-1394"
-    ],
-    "affected": [
-      {
-        "vendor": "kerberos-io",
-        "product": "Kerberos Agent"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/kerberos-io/agent/security/advisories/GHSA-3c52-7fc8-c39j",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135212",
-    "title": "AiSOC before 23.6.1 Cross-Tenant Investigation Disclosure via Agents Service run_id",
-    "desc": "AiSOC before 23.6.1 contains a missing authorization vulnerability in the agents service that allows authenticated users to read other tenants' investigation runs by supplying their run_id. Attackers can query GET /api/v1/investigations/{run_id}, report variants, the WebSocket stream, or agent-runs routes to obtain audit logs, forensic output, and incident reports.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "beenuar",
-        "product": "AiSOC"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/beenuar/AiSOC/security/advisories/GHSA-mpxh-f6q6-6w8g",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135289",
-    "title": "ERPSaaS 3.7.9 through 3.47.0 Stored XSS via Client and Company Address Fields",
-    "desc": "ERPSaaS 3.7.9 through 3.47.0 contains a stored cross-site scripting vulnerability that allows authenticated company users to inject script markup through unescaped client and company address fields. Attackers can store script in address lines rendered by getFormattedAddressHtml() via unescaped Blade output, executing in browsers of users viewing, previewing or printing invoices and estimates.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "andrewdwallo",
-        "product": "ERPSaaS"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/andrewdwallo/erpsaas/pull/232",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135293",
-    "title": "Contiki-NG through 5.2 Infinite Loop via MPL Control Message in icmp_in()",
-    "desc": "Contiki-NG through 5.2 contains an infinite loop vulnerability in icmp_in() in os/net/ipv6/multicast/mpl.c that allows unauthenticated attackers to hang nodes via crafted MPL control messages. Attackers on the same link can send an MPL data message to create a seed entry, then an all-zero bit vector control message causing index wraparound and denial of service.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-835"
-    ],
-    "affected": [
-      {
-        "vendor": "Contiki-NG",
-        "product": "Contiki-NG"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/contiki-ng/contiki-ng/pull/3310",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135298",
-    "title": "Convoy before 26.6.0 Cross-Tenant IDOR via Portal API By-ID Handlers",
-    "desc": "Convoy before 26.6.0 contains an insecure direct object reference vulnerability in /portal-api single-resource handlers that allows portal link token holders to access other tenants' resources by ID. Attackers with another tenant's resource IDs in the same project can read endpoint signing secrets and webhook payloads, rotate secrets, pause or delete endpoints, and force event re-delivery.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "frain-dev",
-        "product": "convoy"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/frain-dev/convoy/pull/2681",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-135445",
-    "title": "MediaInfoLib before 26.10 Divide-by-Zero via TimeCode::FromString",
-    "desc": "MediaInfoLib before 26.10 contains a divide-by-zero vulnerability in TimeCode::FromString() that allows attackers to crash applications by supplying hour-unit timestamps with fewer than three fractional digits. Attackers can craft a TTML file whose begin or end attribute contains such a timestamp, causing MediaInfo or embedding applications to crash with SIGFPE when opened.",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-369"
-    ],
-    "affected": [
-      {
-        "vendor": "MediaArea",
-        "product": "MediaInfoLib"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-23",
-    "updated": "2026-11-28",
-    "url": "https://github.com/MediaArea/MediaInfoLib/issues/2605",
     "source": "CISA Vulnrichment"
   },
   {
@@ -2902,94 +3122,6 @@
     "published": "2026-10-22",
     "updated": "2026-11-28",
     "url": "https://access.redhat.com/errata/RHSA-2026:102252",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-132876",
-    "title": "Dreamweaver Desktop | Dependency on Vulnerable Third-Party Component (CWE-1395)",
-    "desc": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope is",
-    "cvss": 7.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-1395"
-    ],
-    "affected": [
-      {
-        "vendor": "Adobe",
-        "product": "Dreamweaver Desktop"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-27",
-    "updated": "2026-11-27",
-    "url": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-223.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-137058",
-    "title": "cron-parser through 5.10.0 Unbounded Memory Allocation via CronExpressionParser.parse()",
-    "desc": "Cron-parser through 5.10.0 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-770"
-    ],
-    "affected": [
-      {
-        "vendor": "harrisiirak",
-        "product": "cron-parser"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-27",
-    "url": "https://github.com/harrisiirak/cron-parser/security/advisories/GHSA-r9w7-75q6-r884",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-137089",
-    "title": "merge-deep-composed through 0.1.4 Prototype Pollution via _mergeDeepOne()",
-    "desc": "merge-deep-composed through 0.1.4 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
-    "cvss": 7.3,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-1321"
-    ],
-    "affected": [
-      {
-        "vendor": "shanewholloway",
-        "product": "merge-deep-composed"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-27",
-    "url": "https://github.com/shanewholloway/node-merge-deep-composed/security/advisories/GHSA-g838-x865-33cw",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-69697",
-    "title": "Faveo Helpdesk through 2.0.3 Unauthenticated SSRF via checkUrl API Endpoint",
-    "desc": "Faveo Helpdesk (Community) through 2.0.3 and 2.0.4.RC.1 contains a server-side request forgery vulnerability in ApiExceptAuthController::checkUrl(), reachable through the unauthenticated and unthrottled GET /api/v1/helpdesk/url route, which validates the url parameter only as a well-formed URL, appends the fixed path api/v1/helpdesk/check-url and fetches it with curl with TLS certificate verificat",
-    "cvss": 5.8,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "Ladybird Web Solution",
-        "product": "Faveo Helpdesk"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-25",
-    "updated": "2026-11-27",
-    "url": "https://github.com/faveosuite/faveo-helpdesk/commit/2aa2c249a50cb321795b5dc727bb6a612c484815",
     "source": "CISA Vulnrichment"
   },
   {
@@ -4739,50 +4871,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-134753",
-    "title": "dsniff through 2.5a2 Integer Underflow Out-of-Bounds Write via decode_sniffer()",
-    "desc": "dsniff through 2.5a2 contains an integer underflow in decode_sniffer() in decode_sniffer.c that allows unauthenticated remote attackers to write past the global obuf buffer. Attackers can send a UDP datagram to port 2001 on a monitored segment with a 4096-byte string, disabling base64_pton bounds checks to corrupt memory and crash dsniff.",
-    "cvss": 7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-191"
-    ],
-    "affected": [
-      {
-        "vendor": "hackerschoice",
-        "product": "dsniff"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-27",
-    "url": "https://github.com/hackerschoice/dsniff/issues/7",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134758",
-    "title": "wfuzz through 3.1.1 Stored XSS via HTML Report Printer",
-    "desc": "Wfuzz through 3.1.1 contains a stored cross-site scripting vulnerability that allows malicious target servers to inject script by returning crafted links written unescaped into HTML reports. When the links script and html printer are used, attacker-supplied href values close the unquoted anchor tag and execute JavaScript when the operator opens the report.",
-    "cvss": 4.7,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "xmendez",
-        "product": "wfuzz"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-11-27",
-    "url": "https://github.com/xmendez/wfuzz/issues/395",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-134872",
     "title": "WordPress Seraphinite Accelerator plugin <= 2.31.3 - Cross Site Scripting (XSS) vulnerability",
     "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Seraphinite Solutions Seraphinite Accelerator seraphinite-accelerator allows Reflected XSS.This issue affects Seraphinite Accelerator: from n/a through 2.31.3.",
@@ -5912,28 +6000,6 @@
     "published": "2026-11-25",
     "updated": "2026-11-27",
     "url": "https://vuldb.com/vuln/443654",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136716",
-    "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
-    "desc": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-754"
-    ],
-    "affected": [
-      {
-        "vendor": "Drupal",
-        "product": "Drupal core"
-      }
-    ],
-    "exploitation": "active",
-    "isKev": true,
-    "published": "2026-11-26",
-    "updated": "2026-11-27",
-    "url": "https://www.drupal.org/sa-core-2026-019",
     "source": "CISA Vulnrichment"
   },
   {
@@ -23763,72 +23829,6 @@
     "published": "2026-09-17",
     "updated": "2026-11-26",
     "url": "https://community.acer.com/en/kb/articles/19872",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50606",
-    "title": "Hard-coded Encryption Key Vulnerability in Acer System Monitoring for NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer System Monitoring component included with NitroSense and PredatorSense. The vulnerability is caused by the use of a hard-coded AES encryption key within the software. Under certain circumstances, a local attacker may be able to use the embedded key to access protected information or perform unauthorized actions.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-321"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "System Monitoring"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19873",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50607",
-    "title": "WebSocket Exposure Vulnerability in NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer System Monitoring component included with NitroSense and PredatorSense. A WebSocket service was configured to listen on all network interfaces, which may expose the service to unintended network access.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-668"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "System Monitoring"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19879",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50608",
-    "title": "Authentication Vulnerability in NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer System Monitoring component included with NitroSense and PredatorSense. The WebSocket handshake process does not properly require authentication before allowing connections to the service. Under certain circumstances, unauthorized access to service functionality may be possible.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-306"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "System Monitoring"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19875",
     "source": "CISA Vulnrichment"
   },
   {
