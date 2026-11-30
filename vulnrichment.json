@@ -1,5 +1,85 @@
 [
   {
+    "cve": "CVE-2026-110744",
+    "title": "Multicluster-global-hub-operator-bundle: operator serviceaccount granted unrestricted impersonation of users, groups and serviceaccounts cluster-wide",
+    "desc": "A flaw was found in multicluster-global-hub-operator-bundle. The operator is configured with overly broad role-based access control (RBAC) permissions that grant cluster-wide impersonation of arbitrary users, groups, and service accounts without restriction. An attacker who compromises the operator or obtains its service account credentials can exploit this flaw to achieve privilege escalation, ga",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-269"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-21",
+    "updated": "2026-11-30",
+    "url": "https://access.redhat.com/security/cve/CVE-2026-110744",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-96577",
+    "title": "Oc-mirror__release-4.21: embedded local cache registry listens on all interfaces without authentication, with delete enabled",
+    "desc": "A flaw was found in oc-mirror. During mirroring operations, the embedded local cache registry binds to all network interfaces without authentication or encryption instead of restricting access to the local system. An unauthenticated attacker on an adjacent network can connect to the exposed service to push tampered container images, delete cached images, or access mirrored content.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-306"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat OpenShift Container Platform 4.18"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat OpenShift Container Platform 4.19"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat OpenShift Container Platform 4.20"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat OpenShift Container Platform 4.21"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat OpenShift Container Platform 4.22"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-01",
+    "updated": "2026-11-30",
+    "url": "https://access.redhat.com/errata/RHSA-2026:74380",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-88373",
+    "title": "libde265 commit 4d45a6b contains a NULL pointer dereference vulnerability in the NAL parsing path. When de265_push_NAL()",
+    "desc": "libde265 commit 4d45a6b contains a NULL pointer dereference vulnerability in the NAL parsing path. When de265_push_NAL() is called with a zero-length NAL unit, the resulting NAL_unit may retain a NULL backing buffer, which is subsequently passed as the destination argument to memcpy() in NAL_unit::set_data(). Although the copy length is zero, this violates the nonnull requirement of memcpy() and r",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "n/a",
+        "product": "n/a"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-09-24",
+    "updated": "2026-11-29",
+    "url": "https://github.com/strukturag/libde265/issues/534",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-114066",
     "title": "Trigger.dev before 4.7.0 Missing Authorization via Batch parentRunId Waitpoints",
     "desc": "Trigger.dev before 4.7.0 contains a missing authorization vulnerability that allows holders of unrestricted environment API keys to block runs they do not own by supplying a foreign parentRunId to batch-creation endpoints. Attackers can send requests to POST /api/v3/batches or POST /api/v2/tasks/batch with resumeParentOnCompletion to suspend, indefinitely block, or inject errors into production or",
@@ -23763,72 +23843,6 @@
     "published": "2026-09-23",
     "updated": "2026-11-26",
     "url": "https://community.acer.com/en/kb/articles/20051",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50603",
-    "title": "Hard-coded encryption key vulnerability in Acer Agent Service for NitroSense and PredatorSense",
-    "desc": "A vulnerability has been identified in the Acer Agent Service component included with NitroSense and PredatorSense. The vulnerability is caused by the use of a hard-coded AES encryption key within the software. Under certain circumstances, a local attacker may be able to use the embedded key to access protected information or perform unauthorized actions.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-321"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "Agent Service"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19878",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50604",
-    "title": "Unauthenticated Access Vulnerability in NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer Agent Service component included with NitroSense and PredatorSense. The socket handshake process does not properly require authentication before granting access to the service. Under certain circumstances, an unauthorized connection may be established, potentially allowing access to functionality that should be restricted.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-306"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "Agent Service"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19871",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-50605",
-    "title": "Privilege Escalation Vulnerability in NitroSense and PredatorSense Software",
-    "desc": "A vulnerability has been identified in the Acer Agent Service component included with NitroSense and PredatorSense. Insufficient access controls within a privileged service may allow an authenticated local user to perform unauthorized registry operations. In certain situations, this could lead to privilege escalation or compromise of the affected system.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-284"
-    ],
-    "affected": [
-      {
-        "vendor": "Acer",
-        "product": "Agent Serivce"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-17",
-    "updated": "2026-11-26",
-    "url": "https://community.acer.com/en/kb/articles/19872",
     "source": "CISA Vulnrichment"
   },
   {
