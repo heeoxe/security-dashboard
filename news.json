@@ -50,9 +50,9 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens SIMATIC WinCC",
-    "desc": "View CSAF\nSummary\nGraphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+    "title": "Siemens RUGGEDCOM APE1808",
+    "desc": "View CSAF\nSummary\nFortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support t",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
     "date": "Tue, 17 Nov 26 12:00:00 +0000"
   },
   {
@@ -106,13 +106,6 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens RUGGEDCOM APE1808",
-    "desc": "View CSAF\nSummary\nFortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support t",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-    "date": "Tue, 17 Nov 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Siemens Industrial Automation Software Products",
     "desc": "View CSAF\nSummary\nOn October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
@@ -120,16 +113,16 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Simcenter Femap",
-    "desc": "View CSAF\nSummary\nSimcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and rec",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+    "title": "Siemens SIMATIC",
+    "desc": "View CSAF\nSummary\nThe products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigati",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
     "date": "Tue, 17 Nov 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Siemens ROS#",
-    "desc": "View CSAF\nSummary\nROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to updat",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+    "title": "Siemens Simcenter Femap",
+    "desc": "View CSAF\nSummary\nSimcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and rec",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
     "date": "Tue, 17 Nov 26 12:00:00 +0000"
   },
   {
@@ -155,16 +148,16 @@
   },
   {
     "source": "cisa",
-    "title": "Elecbrakes EB2, VM1, ELBC2000",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features.\nThe following versions of Elecbrakes EB2, VM1, ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+    "title": "libumqtt",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.\nThe following versions of libumqtt are affected:\n\nlibumqtt &lt;=1.1.1 (CVE-2026-125132)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.6\nlibu",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
     "date": "Thu, 19 Nov 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "libumqtt",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.\nThe following versions of libumqtt are affected:\n\nlibumqtt &lt;=1.1.1 (CVE-2026-125132)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.6\nlibu",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+    "title": "Elecbrakes EB2, VM1, ELBC2000",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features.\nThe following versions of Elecbrakes EB2, VM1, ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
     "date": "Thu, 19 Nov 26 12:00:00 +0000"
   },
   {
@@ -173,6 +166,13 @@
     "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created.\nThe following versions of Autonomy Logic OpenPLC Runtime are affected:\n\nOpenPLC Runtime &lt;=4.2.4 (CVE-2026-126088)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.1\nAutonomy Logic\n",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
     "date": "Thu, 19 Nov 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "desc": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses ",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "Thu, 03 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
@@ -208,6 +208,55 @@
     "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability\nCVE-2026-76466 Cisco Expressway Series Use of Hard-coded",
     "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 20 Nov 26 12:00:00 +0000"
+  },
+  {
+    "source": "thn",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user",
+    "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "date": "2026-12-03T23:53:43"
+  },
+  {
+    "source": "thn",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "desc": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding ma",
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "date": "2026-12-03T23:15:35"
+  },
+  {
+    "source": "thn",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "desc": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the i",
+    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "date": "2026-12-03T23:13:10"
+  },
+  {
+    "source": "thn",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "desc": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, ",
+    "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "date": "2026-12-03T22:54:41"
+  },
+  {
+    "source": "thn",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "desc": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poi",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "date": "2026-12-03T22:34:49"
+  },
+  {
+    "source": "thn",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives",
+    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "date": "2026-12-03T19:43:09"
+  },
+  {
+    "source": "thn",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is s",
+    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "date": "2026-12-03T18:04:55"
   },
   {
     "source": "thn",
@@ -649,54 +698,5 @@
     "desc": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise ",
     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
     "date": "2026-12-01T22:20:26"
-  },
-  {
-    "source": "thn",
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "desc": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine ",
-    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "date": "2026-12-01T22:01:45"
-  },
-  {
-    "source": "thn",
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "desc": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropi",
-    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "date": "2026-12-01T21:10:23"
-  },
-  {
-    "source": "thn",
-    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-    "desc": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today i",
-    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "date": "2026-12-01T18:06:27"
-  },
-  {
-    "source": "thn",
-    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "desc": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skil",
-    "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "date": "2026-12-01T17:03:30"
-  },
-  {
-    "source": "thn",
-    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "desc": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they",
-    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "date": "2026-12-01T15:53:27"
-  },
-  {
-    "source": "thn",
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "desc": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pr",
-    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "date": "2026-12-01T15:07:01"
-  },
-  {
-    "source": "thn",
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "desc": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment ",
-    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "date": "2026-12-01T13:08:25"
   }
 ]
