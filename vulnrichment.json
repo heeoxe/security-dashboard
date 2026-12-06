@@ -1,5 +1,1104 @@
 [
   {
+    "cve": "CVE-2024-26890",
+    "title": "Bluetooth: btrtl: fix out of bounds memory access",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: btrtl: fix out of bounds memory access\n\nThe problem is detected by KASAN.\nbtrtl driver uses private hci data to store 'struct btrealtek_data'.\nIf btrtl driver is used with btusb, then memory for private hci data\nis allocated in btusb. But no private data is allocated after hci_dev,\nwhen btrtl is used with hci_h5.\n\nThis",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2024-04-17",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/8b56fa3e86dfa6ed5d11da60006ae4845a6965b5",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2024-43888",
+    "title": "mm: list_lru: fix UAF for memory cgroup",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm: list_lru: fix UAF for memory cgroup\n\nThe mem_cgroup_from_slab_obj() is supposed to be called under rcu lock or\ncgroup_mutex or others which could prevent returned memcg from being\nfreed.  Fix it by adding missing rcu read lock.\n\nFound by code inspection.\n\n[songmuchun@bytedance.com: only grab rcu lock when necessary, per Vlast",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2024-08-26",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/bbaa666421652d8b04ebbcda5d2f53a88b52c152",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2024-50043",
+    "title": "nfsd: fix possible badness in FREE_STATEID",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: fix possible badness in FREE_STATEID\n\nWhen multiple FREE_STATEIDs are sent for the same delegation stateid,\nit can lead to a possible either use-after-free or counter refcount\nunderflow errors.\n\nIn nfsd4_free_stateid() under the client lock we find a delegation\nstateid, however the code drops the lock before calling nfs4_pu",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2024-10-21",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/9e9ae6210433895cca704ce76fb04056f07b85fa",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2024-50079",
+    "title": "io_uring/sqpoll: ensure task state is TASK_RUNNING when running task_work",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nio_uring/sqpoll: ensure task state is TASK_RUNNING when running task_work\n\nWhen the sqpoll is exiting and cancels pending work items, it may need\nto run task_work. If this happens from within io_uring_cancel_generic(),\nthen it may be under waiting for the io_uring_task waitqueue. This\nresults in the below splat from the scheduler",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2024-10-29",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/2219ef285c939e7d3351bf0dfad50f4012165a34",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2025-71117",
+    "title": "block: Remove queue freezing from several sysfs store callbacks",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: Remove queue freezing from several sysfs store callbacks\n\nFreezing the request queue from inside sysfs store callbacks may cause a\ndeadlock in combination with the dm-multipath driver and the\nqueue_if_no_path option. Additionally, freezing the request queue slows\ndown system boot on systems where sysfs attributes are set s",
+    "cvss": null,
+    "severity": "",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-01-14",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/abdad52fd8b1fae8eae94b297ebd5fe0add1b8b4",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-23461",
+    "title": "Bluetooth: L2CAP: Fix use-after-free in l2cap_unregister_user",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: Fix use-after-free in l2cap_unregister_user\n\nAfter commit ab4eedb790ca (\"Bluetooth: L2CAP: Fix corrupted list in\nhci_chan_del\"), l2cap_conn_del() uses conn->lock to protect access to\nconn->users. However, l2cap_register_user() and l2cap_unregister_user()\ndon't use conn->lock, creating a race condition where thes",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-04-03",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/2579fc4bff8a68033e7d387ea9e9f429be9d4a02",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-31448",
+    "title": "ext4: avoid infinite loops caused by residual data",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: avoid infinite loops caused by residual data\n\nOn the mkdir/mknod path, when mapping logical blocks to physical blocks,\nif inserting a new extent into the extent tree fails (in this example,\nbecause the file system disabled the huge file feature when marking the\ninode as dirty), ext4_ext_map_blocks() only calls ext4_free_blo",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-04-22",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/fb3356d72151b554e2b4bc92b368d4c648cce5d9",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-43042",
+    "title": "mpls: add seqcount to protect the platform_label{,s} pair",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nmpls: add seqcount to protect the platform_label{,s} pair\n\nThe RCU-protected codepaths (mpls_forward, mpls_dump_routes) can have\nan inconsistent view of platform_labels vs platform_label in case of a\nconcurrent resize (resize_platform_label_table, under\nplatform_mutex). This can lead to OOB accesses.\n\nThis patch adds a seqcount, ",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-05-01",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/6b9184ebc936f791631e51e783ab30320b3770e4",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-43500",
+    "title": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nrxrpc: Also unshare DATA/RESPONSE packets when paged frags are present\n\nThe DATA-packet handler in rxrpc_input_call_event() and the RESPONSE\nhandler in rxrpc_verify_response() copy the skb to a linear one before\ncalling into the security ops only when skb_cloned() is true.  An skb\nthat is not cloned but still carries externally-o",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-05-11",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/f385dd9eeaca32ec618f0b881e44dcecfb97c507",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-46153",
+    "title": "8021q: delete cleared egress QoS mappings",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\n8021q: delete cleared egress QoS mappings\n\nvlan_dev_set_egress_priority() currently keeps cleared egress\npriority mappings in the hash as tombstones. Repeated set/clear cycles\nwith distinct skb priorities therefore accumulate mapping nodes until\ndevice teardown and leak memory.\n\nDelete mappings when vlan_prio is cleared instead o",
+    "cvss": null,
+    "severity": "",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-05-28",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/a7b2798ad0f6bdbcdcc99d70bd3c931a62e2022b",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-53091",
+    "title": "net: pull headers in qdisc_pkt_len_segs_init()",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: pull headers in qdisc_pkt_len_segs_init()\n\nMost ndo_start_xmit() methods expects headers of gso packets\nto be already in skb->head.\n\nnet/core/tso.c users are particularly at risk, because tso_build_hdr()\ndoes a memcpy(hdr, skb->data, hdr_len);\n\nqdisc_pkt_len_segs_init() already does a dissection of gso packets.\n\nUse pskb_may",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-06-24",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/5895cfc76924a629c6eaa5e5f049de642860045f",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-64424",
+    "title": "netpoll: fix a use-after-free on shutdown path",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetpoll: fix a use-after-free on shutdown path\n\nThere is a use-after-free error on netpoll, which is clearly detected by\nKASAN.\n\n      BUG: KASAN: slab-use-after-free in _raw_spin_lock_irqsave+0x3b/0x80\n      Read of size 1 at addr ... by task kworker/9:1\n      Workqueue: events queue_process\n      Call Trace:\n       skb_dequeue+",
+    "cvss": null,
+    "severity": "",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-07-25",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/b67625b85c4b1a3725f4be9c6dd8ce3399d11732",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-68107",
+    "title": "drm/amdgpu/vcn4: avoid rereading IB param length",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu/vcn4: avoid rereading IB param length\n\nReuse the parameter length returned by\nvcn_v4_0_enc_find_ib_param() instead of rereading it from\nthe IB.\n\nThis avoids a potential TOCTOU issue if the IB contents\nchange between reads.\n\n(cherry picked from commit dbb02b4755f8c1f3773263f2d779872c1c0c073a)",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-10",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/b4e4e89df28572b1f1021838a115d08c4fcb7d1e",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-68290",
+    "title": "rds: tcp: unregister sysctl before tearing down listen socket",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nrds: tcp: unregister sysctl before tearing down listen socket\n\nrds_tcp_exit_net() frees the per-netns RDS TCP listen socket via\nrds_tcp_kill_sock() before unregistering the per-netns sysctl table.  Since\nrds_tcp_skbuf_handler() derives the netns from\nrtn->rds_tcp_listen_sock->sk, a concurrent sysctl write can race with\nnetns tear",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-10",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/66fd678eef1bc2862bde5e7a0f6106256de74f30",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-68470",
+    "title": "wifi: mac80211: validate extension-frame layout before RX",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: validate extension-frame layout before RX\n\nExtension frames only have the extension header at the regular 802.11\nheader offset. The generic RX path can still reach helpers and interface\ndispatch code that read regular header address fields before unsupported\nextension subtypes are dropped.\n\nmac80211 currently only",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-15",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/f09053527a05434f0f9d29d5c3e4ccf2f7f6daf3",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-71576",
+    "title": "Multicluster-global-hub: multicluster-global-hub: manager trusts self-asserted evt.source() for leaf-hub identity in all status handlers",
+    "desc": "A flaw was found in multicluster-global-hub. The manager component improperly validates the source identity of incoming CloudEvents on Kafka status topics. A remote attacker, after compromising a managed hub and obtaining its Kafka client certificate, can manipulate the self-asserted source identity. This allows the attacker to falsify or delete critical data, such as compliance, inventory, and cl",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-345"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.4.9"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.5.8"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.6.6"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.7.5"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.8.3"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-10",
+    "updated": "2026-12-06",
+    "url": "https://access.redhat.com/errata/RHSA-2026:67516",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-71577",
+    "title": "Multicluster-global-hub: multicluster-global-hub: spec-topic read acl leaks bootstrap kubeconfigs to all managed hubs during migration",
+    "desc": "A flaw was found in multicluster-global-hub. During a ManagedClusterMigration, the system incorrectly grants all managed hubs read access to a shared communication topic. This allows a compromised managed hub to intercept and collect sensitive bootstrap kubeconfigs, which contain API server tokens intended for other hubs. These tokens have an extended validity of approximately 9.86 years, signific",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-522"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.4.9"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.5.8"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.6.6"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.7.5"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Multicluster Global Hub 1.8.3"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-10",
+    "updated": "2026-12-06",
+    "url": "https://access.redhat.com/errata/RHSA-2026:67516",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-74752",
+    "title": "sctp: validate cookie AUTH state before use",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: validate cookie AUTH state before use\n\nWhen cookie authentication is disabled, COOKIE_ECHO restores fixed-size\nAUTH fields directly from peer-controlled cookie bytes.  A forged RANDOM\nlength, HMAC list, or CHUNKS list can then reach association consumers\nwith lengths or identifiers that were never validated against the loca",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-26",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/4a4410de8dc6903d859c9e1731fc6dcee28bd072",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-89550",
+    "title": "SUNRPC: svcauth_gss: enforce krb5 token minimum length",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nSUNRPC: svcauth_gss: enforce krb5 token minimum length\n\nsvcauth_gss_unwrap_priv() validates only an upper bound on the\nwire-supplied opaque length before handing the buffer to\ngss_unwrap():\n\n    if (len > xdr_stream_remaining(xdr))\n            goto unwrap_failed;\n    offset = xdr_stream_pos(xdr);\n    ...\n    maj_stat = gss_unwrap",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      },
+      {
+        "vendor": "Linux",
+        "product": "Linux"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-09-11",
+    "updated": "2026-12-06",
+    "url": "https://git.kernel.org/stable/c/1b5bc1149e5fdca3ba8e7f77d7f8a27cac609365",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-42504",
+    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "mime"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-06-02",
+    "updated": "2026-12-05",
+    "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-110471",
+    "title": "Apache Camel: Camel-PQC: shared secret confusion between concurrent exchanges - one KeyGenerator instance, and for the hybrid operations one KeyAgreement instance, was shared across concurrent key enc",
+    "desc": "Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability in Apache Camel PQC component.\n\n\n\nThis issue affects Apache Camel: from 4.12.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.\n\n\n\nThe key encapsulation operations of the camel-pqc component, including the hybrid ones, and the PQC data format used a single javax.crypto.KeyG",
+    "cvss": 4.8,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-362"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache Camel"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-05",
+    "url": "https://camel.apache.org/security/CVE-2026-110471.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-133731",
+    "title": "Apache OFBiz: External Control of File Name or Path in MimeTypeHtmlTemplate Enables Local File Read and Template Execution",
+    "desc": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Content Manager view access to read arbitrary local files, or with Content Manager create access to execute an uploaded FreeMarker template, via the HTML template location of a MIME type, which is used whenever any visitor, including a",
+    "cvss": 5.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-73",
+      "CWE-1336"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-05",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-135921",
+    "title": "WordPress HT Mega plugin < 3.2.10 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in HTMega HT Mega ht-mega-for-elementor allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects HT Mega: from n/a before 3.2.10.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "HTMega",
+        "product": "HT Mega"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/ht-mega-for-elementor/vulnerability/wordpress-ht-mega-plugin-3-2-10-broken-access-control-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136048",
+    "title": "WordPress The Events Calendar plugin < 6.18.5 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in Liquid Web / StellarWP The Events Calendar the-events-calendar allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects The Events Calendar: from n/a before 6.18.5.",
+    "cvss": 4.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "Liquid Web / StellarWP",
+        "product": "The Events Calendar"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/the-events-calendar/vulnerability/wordpress-the-events-calendar-plugin-6-18-5-broken-access-control-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136050",
+    "title": "WordPress W3 Total Cache plugin < 2.11.1 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid W3 Total Cache w3-total-cache allows Stored XSS.This issue affects W3 Total Cache: from n/a before 2.11.1.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Bold Grid",
+        "product": "W3 Total Cache"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/w3-total-cache/vulnerability/wordpress-w3-total-cache-plugin-2-11-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137989",
+    "title": "WordPress SpeedyCache plugin < 1.4.4 - Content Injection vulnerability",
+    "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-80"
+    ],
+    "affected": [
+      {
+        "vendor": "SpeedyCache",
+        "product": "SpeedyCache"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/speedycache/vulnerability/wordpress-speedycache-plugin-1-4-4-content-injection-vulnerability-2?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-141014",
+    "title": "WordPress EWWW Image Optimizer plugin < 8.9.3 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Exactly WWW LLC EWWW Image Optimizer ewww-image-optimizer allows Stored XSS.This issue affects EWWW Image Optimizer: from n/a before 8.9.3.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Exactly WWW LLC",
+        "product": "EWWW Image Optimizer"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/ewww-image-optimizer/vulnerability/wordpress-ewww-image-optimizer-plugin-8-9-3-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-141056",
+    "title": "WordPress Quiz And Survey Master plugin < 11.3.3 - PHP Object Injection vulnerability",
+    "desc": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-502"
+    ],
+    "affected": [
+      {
+        "vendor": "ExpressTech",
+        "product": "Quiz And Survey Master"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/quiz-master-next/vulnerability/wordpress-quiz-and-survey-master-plugin-11-3-3-php-object-injection-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-141061",
+    "title": "WordPress WPFunnels plugin < 3.13.10 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "WPFunnels Team",
+        "product": "WPFunnels"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/wpfunnels/vulnerability/wordpress-wpfunnels-plugin-3-13-10-broken-access-control-vulnerability-6?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-141087",
+    "title": "WordPress Mail Mint plugin < 1.32.2 - Cross Site Request Forgery (CSRF) vulnerability",
+    "desc": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-352"
+    ],
+    "affected": [
+      {
+        "vendor": "WPFunnels Team",
+        "product": "Mail Mint"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/mail-mint/vulnerability/wordpress-mail-mint-plugin-1-32-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-143982",
+    "title": "WordPress Polylang plugin < 3.9.2 - Content Injection vulnerability",
+    "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-80"
+    ],
+    "affected": [
+      {
+        "vendor": "WP SYNTEX",
+        "product": "Polylang"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://patchstack.com/database/wordpress/plugin/polylang/vulnerability/wordpress-polylang-plugin-3-9-2-content-injection-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-18764",
+    "title": "Authenticated command injection",
+    "desc": "Zohocorp ManageEngine ADManager Plus version below 8042 was affected by an authenticated command injection vulnerability, allowing users with Custom Functions privileges to execute arbitrary system commands.",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-77"
+    ],
+    "affected": [
+      {
+        "vendor": "Zohocorp",
+        "product": "ADManager Plus"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-05",
+    "url": "https://www.manageengine.com/products/ad-manager/admanager-kb/cve-2026-18764.html",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81084",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Validation of Certific",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Validation of Certificate with Host Mismatch vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-297"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81107",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spec",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81117",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Selection of Less-Secure Algorit",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-757"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81122",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spec",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81220",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Behavior Order vulner",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Behavior Order vulnerability. A high privileged local attacker could potentially exploit this vulnerability, leading to Session theft.",
+    "cvss": 1.9,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-696"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81221",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informat",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-532"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81222",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
+    "cvss": 3.6,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-295"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81223",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Execution with Unnecessary Priv",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Execution with Unnecessary Privileges vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-250"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81227",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Release of Memory after ",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Release of Memory after Effective Lifetime vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Session theft.",
+    "cvss": 4.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-401"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81228",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informat",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-532"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81229",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informat",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-532"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81230",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spec",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Script injection.",
+    "cvss": 4.4,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-74"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81231",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Form",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Formula Elements in a CSV File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
+    "cvss": 3.9,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-1236"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81232",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insecure Temporary File vulnera",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insecure Temporary File vulnerability. A high privileged local attacker could potentially exploit this vulnerability, leading to Filesystem access for attacker.",
+    "cvss": 3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-377"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81234",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Share",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service.",
+    "cvss": 3.3,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-362"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-119427",
     "title": "phpMyAdmin through 5.2.3 SQL Injection via Designer saveSetting",
     "desc": "phpMyAdmin through 5.2.3 contains an sql injection vulnerability in Designer saveSetting() that allows authenticated users to inject SQL via unescaped json_encode() output. Attackers can send crafted index or value parameters with operation=save_setting_value to /database/designer to overwrite other users' designer settings or run controluser subqueries.",
@@ -825,46 +1924,6 @@
     "published": "2026-12-03",
     "updated": "2026-12-05",
     "url": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-g73v-gcjq-2g4h",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2026-12-05",
-    "url": "https://go.dev/issue/80405",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-42504",
-    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "mime"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-06-02",
-    "updated": "2026-12-05",
-    "url": "https://go.dev/issue/79217",
     "source": "CISA Vulnrichment"
   },
   {
@@ -3794,94 +4853,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-141086",
-    "title": "WordPress Mail Mint plugin < 1.32.2 - Broken Access Control vulnerability",
-    "desc": "Missing Authorization vulnerability in WPFunnels Team Mail Mint mail-mint allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Mail Mint: from n/a before 1.32.2.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "WPFunnels Team",
-        "product": "Mail Mint"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/mail-mint/vulnerability/wordpress-mail-mint-plugin-1-32-2-broken-access-control-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-142123",
-    "title": "Joomla Extension - joodb.feenders.de - CSRF in datasource and menu item creation in JooDatabase extension 1.0.0-5.3.0",
-    "desc": "Joomla Extension - joodb.feenders.de - CSRF in datasource and menu item creation in JooDatabase extension 1.0.0-5.3.0 - The backend datasource wizard and the menu item creation view lack anti-CSRF token checks, allowing attackers to create datasources and publish public menu items on behalf of an authenticated administrator.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-352"
-    ],
-    "affected": [
-      {
-        "vendor": "joodb.feenders.de",
-        "product": "JooDatabase extension for Joomla"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-05",
-    "url": "https://joodb.feenders.de/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144022",
-    "title": "WordPress PowerPress Podcasting plugin < 11.18.7 - Broken Access Control vulnerability",
-    "desc": "Missing Authorization vulnerability in Blubrry Podcasting PowerPress Podcasting powerpress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects PowerPress Podcasting: from n/a before 11.18.7.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Blubrry Podcasting",
-        "product": "PowerPress Podcasting"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/powerpress/vulnerability/wordpress-powerpress-podcasting-plugin-11-18-7-broken-access-control-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144034",
-    "title": "WordPress Nexter Extension plugin < 4.9.4 - Broken Access Control vulnerability",
-    "desc": "Missing Authorization vulnerability in POSIMYTH Innovations Nexter Extension nexter-extension allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Nexter Extension: from n/a before 4.9.4.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "POSIMYTH Innovations",
-        "product": "Nexter Extension"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/nexter-extension/vulnerability/wordpress-nexter-extension-plugin-4-9-4-broken-access-control-vulnerability-2?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-144050",
     "title": "WordPress HivePress plugin < 1.8.4 - Broken Access Control vulnerability",
     "desc": "Missing Authorization vulnerability in HivePress HivePress hivepress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects HivePress: from n/a before 1.8.4.",
@@ -5336,28 +6307,6 @@
     "published": "2026-12-05",
     "updated": "2026-12-05",
     "url": "https://patchstack.com/database/wordpress/plugin/latepoint/vulnerability/wordpress-latepoint-plugin-5-7-10-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-136055",
-    "title": "WordPress Qode Essential Addons plugin < 1.6.10 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qode Essential Addons qode-essential-addons allows Stored XSS.This issue affects Qode Essential Addons: from n/a before 1.6.10.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Qode Interactive",
-        "product": "Qode Essential Addons"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/qode-essential-addons/vulnerability/wordpress-qode-essential-addons-plugin-1-6-10-cross-site-scripting-xss-vulnerability?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
@@ -7561,28 +8510,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-142122",
-    "title": "Joomla Extension - joodb.feenders.de - SQL injection in administrator table field lookup in JooDatabase extension 1.0.0-5.3.0",
-    "desc": "Joomla Extension - joodb.feenders.de - SQL injection in administrator table field lookup in JooDatabase extension 1.0.0-5.3.0 - The table name parameter of the backend getfieldlist task, as well as stored table names of datasources, are placed into backtick-quoted identifiers without proper validation, allowing users with access to the component's backend to read arbitrary database contents.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "joodb.feenders.de",
-        "product": "JooDatabase extension for Joomla"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-05",
-    "url": "https://joodb.feenders.de/",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-142132",
     "title": "BuddyX <= 5.3.0 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Comment Content",
     "desc": "The BuddyX theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page",
@@ -7602,28 +8529,6 @@
     "published": "2026-12-05",
     "updated": "2026-12-05",
     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d81b0b9e-67f8-4f02-a8a6-e4818300d10b?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-142141",
-    "title": "Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ordering in JooDatabase extension 1.0.0-5.2.0",
-    "desc": "Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ordering in JooDatabase extension 1.0.0-5.2.0 - The searchfield and orderby request parameters of the frontend catalog view are placed into backtick-quoted identifiers without validation against the datasource's column list, allowing unauthenticated attackers to read arbitrary database contents. Fixed in ver",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "joodb.feenders.de",
-        "product": "JooDatabase extension for Joomla"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-05",
-    "url": "https://joodb.feenders.de/",
     "source": "CISA Vulnrichment"
   },
   {
@@ -7668,50 +8573,6 @@
     "published": "2026-12-05",
     "updated": "2026-12-05",
     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/884c1bdc-6aa8-4c4c-b1ad-29eb1aa6d9c1?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-143995",
-    "title": "WordPress Product Feed Manager plugin < 7.16.2 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows DOM-Based XSS.This issue affects Product Feed Manager: from n/a before 7.16.2.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "WPFunnels Team",
-        "product": "Product Feed Manager"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/best-woocommerce-feed/vulnerability/wordpress-product-feed-manager-plugin-7-16-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144003",
-    "title": "WordPress Frontend Admin by DynamiApps plugin < 3.30.5 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Stored XSS.This issue affects Frontend Admin by DynamiApps: from n/a before 3.30.5.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "DynamiApps",
-        "product": "Frontend Admin by DynamiApps"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-05",
-    "url": "https://patchstack.com/database/wordpress/plugin/acf-frontend-form-element/vulnerability/wordpress-frontend-admin-by-dynamiapps-plugin-3-30-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
@@ -11081,6 +11942,964 @@
     "published": "2026-12-02",
     "updated": "2026-12-05",
     "url": "https://advcloudfiles.advantech.com/cms/71864ba6-3c80-4747-baae-c3120b666f7b/Security%20Advisory%20PDF%20File/SECURITY_ADVISORY_WISE-6610_v126.pdf",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-120601",
+    "title": "Langflow OSS is affected by multiple vulnerabilities",
+    "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "Langflow OSS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7297616",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-129841",
+    "title": "Apache OFBiz: Expression Language Injection in Portal Page Menus Enables Authenticated Remote Code Execution",
+    "desc": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in portal page menu rendering in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with access to an application that lists portal pages in its menu, such as the example or myportal plugins, to execute arbitrary code on the server via a crafted porta",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-917"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-133677",
+    "title": "Apache OFBiz: External Control of File Name or Path in ScreenFactory Enables Remote Code Execution",
+    "desc": "External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user who can upload a file, for example through the Content Manager, and who has view access to Order Manager or update access to Marketing, to execute arbitrary code on the server via a file: screen location passed to the order print, order email and ",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-73"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-133679",
+    "title": "Apache OFBiz: External Control of File Name or Path in SurveyWrapper Enables Server-Side Template Execution",
+    "desc": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog create and content upload permissions to execute an uploaded FreeMarker template on the server, with write access to the entity layer that allows escalation to full administrator, via a file: survey template location on a product stor",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-73",
+      "CWE-1336"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-133711",
+    "title": "Apache OFBiz: Eval Injection in Human Resources Training Approvals Enables Remote Code Execution",
+    "desc": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training approvals form in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Human Resources view and create access to execute arbitrary code on the server via a training request whose approval status is evaluated as a Groovy condition when",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-95"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-133732",
+    "title": "Apache OFBiz: Expression Language Injection in Product Feature Description Enables Remote Code Execution",
+    "desc": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in the product feature services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog view access to execute arbitrary code on the server via an expression stored in a product feature description, which is evaluated when a f",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-917"
+    ],
+    "affected": [
+      {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache OFBiz"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-141086",
+    "title": "WordPress Mail Mint plugin < 1.32.2 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in WPFunnels Team Mail Mint mail-mint allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Mail Mint: from n/a before 1.32.2.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "WPFunnels Team",
+        "product": "Mail Mint"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/mail-mint/vulnerability/wordpress-mail-mint-plugin-1-32-2-broken-access-control-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-142122",
+    "title": "Joomla Extension - joodb.feenders.de - SQL injection in administrator table field lookup in JooDatabase extension 1.0.0-5.3.0",
+    "desc": "Joomla Extension - joodb.feenders.de - SQL injection in administrator table field lookup in JooDatabase extension 1.0.0-5.3.0 - The table name parameter of the backend getfieldlist task, as well as stored table names of datasources, are placed into backtick-quoted identifiers without proper validation, allowing users with access to the component's backend to read arbitrary database contents.",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "joodb.feenders.de",
+        "product": "JooDatabase extension for Joomla"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://joodb.feenders.de/",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-142123",
+    "title": "Joomla Extension - joodb.feenders.de - CSRF in datasource and menu item creation in JooDatabase extension 1.0.0-5.3.0",
+    "desc": "Joomla Extension - joodb.feenders.de - CSRF in datasource and menu item creation in JooDatabase extension 1.0.0-5.3.0 - The backend datasource wizard and the menu item creation view lack anti-CSRF token checks, allowing attackers to create datasources and publish public menu items on behalf of an authenticated administrator.",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-352"
+    ],
+    "affected": [
+      {
+        "vendor": "joodb.feenders.de",
+        "product": "JooDatabase extension for Joomla"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://joodb.feenders.de/",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-144034",
+    "title": "WordPress Nexter Extension plugin < 4.9.4 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in POSIMYTH Innovations Nexter Extension nexter-extension allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Nexter Extension: from n/a before 4.9.4.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "POSIMYTH Innovations",
+        "product": "Nexter Extension"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/nexter-extension/vulnerability/wordpress-nexter-extension-plugin-4-9-4-broken-access-control-vulnerability-2?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47799",
+    "title": "Directory traversal in salt.utils.path.join",
+    "desc": "salt.utils.path.join normalized path components but did not verify that the joined path stayed within the intended root, so relative traversal sequences could escape the cache root. A compromised or malicious Salt master can supply a crafted destination in a file-serving response that causes a minion to write attacker-controlled content to arbitrary paths with the privileges of the salt-minion pro",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47808",
+    "title": "wheel.key.gen_keys writes outside pki_dir",
+    "desc": "wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting path stayed within the master's pki_dir. An authenticated eauth user with permission to call wheel.key.gen_keys can write RSA key files to arbitrary locations writable by the master process.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47810",
+    "title": "CORS origin reflection and OPTIONS session bypass in salt-api (CherryPy)",
+    "desc": "The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin while also allowing credentials, and the CORS preflight handler set a session token on unauthenticated OPTIONS requests. Any website can make credentialed cross-origin requests using an authenticated administrator's browser session, and the preflight handler can bypass the authentication check.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-942"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47815",
+    "title": "SSDP master discovery accepts an unverified master",
+    "desc": "When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion without any Salt credentials.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-306"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47854",
+    "title": "Symlink-following local privilege escalation in ssh.set_auth_key",
+    "desc": "ssh.set_auth_key followed symlinks when writing a user's authorized_keys file and then changed ownership of the target. An unprivileged local user on a managed minion can plant a symlink so that the root-running minion creates a file at an arbitrary location owned by that user, leading to local privilege escalation.",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-59"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-76768",
+    "title": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s",
+    "desc": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s) an Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
+    "cvss": 7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway 5.0 - Application"
+      },
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway 5.0 - Appliance"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000503426/dsa-2026-382-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-12-04",
+    "url": "https://go.dev/issue/80405",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-108183",
+    "title": "IBM i is affected by a RCE Vulnerability in IBM Advanced Job Scheduler for i",
+    "desc": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "i"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7298070",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-119106",
+    "title": "IBM AIX and PowerVM VIOS Buffer Overflow",
+    "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-122"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "AIX"
+      },
+      {
+        "vendor": "IBM",
+        "product": "VIOS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7298611",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-120068",
+    "title": "Langflow OSS is affected by multiple vulnerabilities",
+    "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "Langflow OSS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7297616",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-120078",
+    "title": "Langflow OSS is affected by multiple vulnerabilities",
+    "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass resulting from improper enforcement of administrator-only code execution policies on stored workflow definitions.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "Langflow OSS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7297616",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-121838",
+    "title": "IBM AIX and PowerVM VIOS Command Execution",
+    "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a local attacker to execute arbitrary code due to untrusted search path.",
+    "cvss": 6.7,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-428"
+    ],
+    "affected": [
+      {
+        "vendor": "IBM",
+        "product": "AIX"
+      },
+      {
+        "vendor": "IBM",
+        "product": "VIOS"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://www.ibm.com/support/pages/node/7298611",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-136055",
+    "title": "WordPress Qode Essential Addons plugin < 1.6.10 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qode Essential Addons qode-essential-addons allows Stored XSS.This issue affects Qode Essential Addons: from n/a before 1.6.10.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Qode Interactive",
+        "product": "Qode Essential Addons"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/qode-essential-addons/vulnerability/wordpress-qode-essential-addons-plugin-1-6-10-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-137330",
+    "title": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 Unauthenticated RCE via PHP Object Injection (vBulletin2Shell)",
+    "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-502"
+    ],
+    "affected": [
+      {
+        "vendor": "vBulletin",
+        "product": "vBulletin"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-12-02",
+    "updated": "2026-12-04",
+    "url": "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-142141",
+    "title": "Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ordering in JooDatabase extension 1.0.0-5.2.0",
+    "desc": "Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ordering in JooDatabase extension 1.0.0-5.2.0 - The searchfield and orderby request parameters of the frontend catalog view are placed into backtick-quoted identifiers without validation against the datasource's column list, allowing unauthenticated attackers to read arbitrary database contents. Fixed in ver",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "joodb.feenders.de",
+        "product": "JooDatabase extension for Joomla"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://joodb.feenders.de/",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-143995",
+    "title": "WordPress Product Feed Manager plugin < 7.16.2 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows DOM-Based XSS.This issue affects Product Feed Manager: from n/a before 7.16.2.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "WPFunnels Team",
+        "product": "Product Feed Manager"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/best-woocommerce-feed/vulnerability/wordpress-product-feed-manager-plugin-7-16-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-144003",
+    "title": "WordPress Frontend Admin by DynamiApps plugin < 3.30.5 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Stored XSS.This issue affects Frontend Admin by DynamiApps: from n/a before 3.30.5.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "DynamiApps",
+        "product": "Frontend Admin by DynamiApps"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/acf-frontend-form-element/vulnerability/wordpress-frontend-admin-by-dynamiapps-plugin-3-30-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-144022",
+    "title": "WordPress PowerPress Podcasting plugin < 11.18.7 - Broken Access Control vulnerability",
+    "desc": "Missing Authorization vulnerability in Blubrry Podcasting PowerPress Podcasting powerpress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects PowerPress Podcasting: from n/a before 11.18.7.",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-862"
+    ],
+    "affected": [
+      {
+        "vendor": "Blubrry Podcasting",
+        "product": "PowerPress Podcasting"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://patchstack.com/database/wordpress/plugin/powerpress/vulnerability/wordpress-powerpress-podcasting-plugin-11-18-7-broken-access-control-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-41866",
+    "title": "Zip Slip via symlinks in archive.unzip",
+    "desc": "Symlink entries in a ZIP archive were created by archive.unzip without validating that their targets stayed inside the extraction directory. An eauth user with permission to call archive.unzip or archive.extracted and who can supply a crafted ZIP file can create arbitrary symlinks on a minion, which can lead to file reads or writes outside the extraction directory.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-22",
+      "CWE-59"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-41867",
+    "title": "clean_path symlink bypass and virtualenv code injection",
+    "desc": "clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An authenticated eauth user with permission to call virtualenv functions can inject and execute arbitrary Python code as the salt-minion process user.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47796",
+    "title": "Command injection in network.get_route, get_bufsize, and mod_bufsize",
+    "desc": "network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by interpolating user-supplied arguments (ip, iface). An authenticated user with Salt master access or eauth permission for network.* functions can run arbitrary shell commands with the privileges of the salt-minion process.",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47797",
+    "title": "Command injection in rpm_lowpkg.diff",
+    "desc": "rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell command without sanitization. An authenticated user with Salt master access or eauth permission for rpm_lowpkg.diff can run arbitrary shell commands with the privileges of the salt-minion process.",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47798",
+    "title": "World-listable eauth token directory exposes bearer tokens",
+    "desc": "The eauth token directory was created world-listable (mode 0755). Each token file is named with the bearer token value, so the directory listing exposes valid tokens. Any local user on the Salt master can enumerate valid eauth tokens and use them to authenticate to the Salt API with the permissions of the token's original owner.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-732"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47804",
+    "title": "peer_run does not enforce argument-level ACLs",
+    "desc": "peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner with arbitrary arguments, which can lead to remote code execution on the master.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47805",
+    "title": "Path traversal in the cache runner",
+    "desc": "The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary directories as the master process.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47806",
+    "title": "Runner and wheel positional-argument ACLs not enforced",
+    "desc": "The runner_check and wheel_check call sites in the master passed only keyword arguments to the ACL check, so positional-argument constraints in external_auth were never evaluated. An authenticated eauth user subject to argument-level runner or wheel ACLs can bypass those restrictions.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47811",
+    "title": "salt-ssh ProxyCommand filter bypass",
+    "desc": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-88"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47817",
+    "title": "queue.process_runner runs queued jobs without re-checking permissions",
+    "desc": "queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester's permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs with the master's full privileges.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-47855",
+    "title": "Unauthenticated minion event bus on Windows allows local privilege escalation",
+    "desc": "On Windows the minion uses TCP loopback for its local event bus, and any local process could connect and inject events without authentication. The minion acted on manage_schedule events without verifying where they came from. A low-privileged local user on Windows can add and run scheduled jobs under the minion's service account, which is typically SYSTEM, leading to local privilege escalation.",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-306"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-59325",
+    "title": "GPG signature verification skipped for pkg.installed sources on RPM systems",
+    "desc": "pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through sources was never checked for a valid signature, so an unsigned or tampered RPM could be installed even though signature verification was expected.",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-347"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://github.com/saltstack/salt/issues/69905",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-59384",
+    "title": "Arbitrary code execution through __context__ pickling",
+    "desc": "During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects into __context__ through state files or custom modules can execute arbitrary code on a Salt master or minion.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-502"
+    ],
+    "affected": [
+      {
+        "vendor": "VMware",
+        "product": "SALT"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-03",
+    "updated": "2026-12-04",
+    "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81132",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spec",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-78"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81137",
+    "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSR",
+    "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Command execution.",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-918"
+    ],
+    "affected": [
+      {
+        "vendor": "Dell",
+        "product": "Secure Connect Gateway - Virtual Edition"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
     "source": "CISA Vulnrichment"
   },
   {
@@ -21356,1894 +23175,6 @@
     "published": "2026-11-30",
     "updated": "2026-12-04",
     "url": "https://github.com/briandfoy/net-publicsuffixlist/commit/4f79889956a93d6dabe26ec4ab2d4556f978af40.patch",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-77875",
-    "title": "Hide Photos - Secure vault 4.1.0 - Insecure storage of vault media and wallet records in shared external storage",
-    "desc": "Hide Photos - Secure vault 4.1.0 stores vault media and wallet/password records in a predictable shared external-storage directory. The calculator-style vault passcode restricts the application UI but does not protect the database or media files. A local actor with suitable shared-storage access can copy the SQLite database and media files without entering the vault passcode, then Base64-decode st",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-922"
-    ],
-    "affected": [
-      {
-        "vendor": "QUANTUMTECH LTD",
-        "product": "Hide Photos - Secure vault"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-09-18",
-    "updated": "2026-12-04",
-    "url": "https://fluidattacks.com/advisories/grin",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-89194",
-    "title": "Apache OpenMeetings, Apache OpenMeetings Docker: WebSession for password protected invitation is created without password check",
-    "desc": "Improper Authentication vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAn attacker can get authenticated WebSession by following password-protected invitation link without entering password. As a result room files and/or recordings can be accessed by \"guessing\"  their ID.\n\n\n\nUsers are",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-287"
-    ],
-    "affected": [
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings"
-      },
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings Docker"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-30",
-    "updated": "2026-12-04",
-    "url": "https://lists.apache.org/thread.html/k4kwtjgbq0910wfc9qm0o6kpr3rojt5w",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-92089",
-    "title": "Apache OpenMeetings, Apache OpenMeetings Docker: Room file upload places files into arbitrary storage",
-    "desc": "External control of Assumed-Immutable web parameter vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 5.0.1 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAuthenticated attacker with PRESENTER right in any room can upload file to the \n\n\n\n\n\n  *  private room files of any user\n  *  room private files of any room\n  *  group specific files of ",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-472"
-    ],
-    "affected": [
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings"
-      },
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings Docker"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-30",
-    "updated": "2026-12-04",
-    "url": "https://lists.apache.org/thread.html/zrqtf7nqngnf47ktdzq8ydk19d2h6k8h",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-92840",
-    "title": "Apache OpenMeetings, Apache OpenMeetings Docker: Whiteboard File References Allow Cross-User File Reads",
-    "desc": "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nA room participant with WHITEBOARD or PRESENTER rights can plant a whiteboard object that references another user's file id. The download endpoint fetches the file by unscoped id and only c",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings"
-      },
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings Docker"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-30",
-    "updated": "2026-12-04",
-    "url": "https://lists.apache.org/thread.html/hg82k5thhsn7qcw25bt8c8jkwcn43p46",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-115520",
-    "title": "Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
-    "desc": "A flaw was found in crun. This vulnerability allows an attacker to achieve privilege escalation by supplying a malicious container image. During container checkpoint and restore operations, crun fails to properly sanitize mount destination paths when registering them with CRIU (Checkpoint/Restore In Userspace). By placing specific delimiter characters within a symbolic link inside the container fi",
-    "cvss": 7.9,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-140"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 10"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Hardened Images"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat OpenShift Container Platform 4"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://access.redhat.com/security/cve/CVE-2026-115520",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-119001",
-    "title": "OOB write vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect",
-    "desc": "OOB write vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect availability.",
-    "cvss": 8.4,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Huawei",
-        "product": "HarmonyOS"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-01",
-    "updated": "2026-12-04",
-    "url": "https://consumer.huawei.com/en/support/bulletin/2026/11/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145083",
-    "title": "MONAI through 1.5.2 Path Traversal via download_large_files",
-    "desc": "MONAI through 1.5.2 contains a path traversal vulnerability in download_large_files that allows attackers to write files outside the bundle directory via unvalidated large_files paths. Attackers can distribute a malicious bundle whose large_files.yml uses absolute or ../ paths with attacker-controlled hashes to overwrite files like SSH authorized_keys or cron entries.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "Project-MONAI",
-        "product": "MONAI"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-x4pc-gj5h-3pq7",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145092",
-    "title": "Nezha before 2.6.2 Memory Exhaustion DoS via Unbounded JSON in AfterFind",
-    "desc": "Nezha before 2.6.2 contains an uncontrolled resource allocation vulnerability in the dashboard that persists unbounded ddns_profiles and skip_servers JSON values and re-parses them without size limits in GORM AfterFind hooks. Authenticated members with server or service write scopes can submit oversized arrays or maps via PATCH /server/:id, POST /service, or PATCH /service/:id, exhausting memory o",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-770"
-    ],
-    "affected": [
-      {
-        "vendor": "nezhahq",
-        "product": "nezha"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-8fgr-wx8p-v6q7",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-77432",
-    "title": "activity_notification: SQL Injection via custom_filter in Bulk Notification Endpoints",
-    "desc": "activity_notification provides integrated user activity notifications for Ruby on Rails. Prior to version 2.7.0, the notifications_api_controller.rb bulk endpoints (open_all and destroy_all) pass unfiltered request parameters to filtered_by_options, which passes a custom_filter value directly to ActiveRecord's where() as a raw SQL string. An unauthenticated attacker can inject arbitrary SQL condit",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "simukappu",
-        "product": "activity_notification"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/simukappu/activity_notification/security/advisories/GHSA-h5xx-m7vj-5vg2",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-77530",
-    "title": "FacturaScripts: ListCuenta restore-special account mapping lacks authorization re-check and CSRF token",
-    "desc": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.5, the FacturaScripts ListCuenta restore-special action overwrites the special-accounts mapping (cuentasesp) that drives accounting-entry generation, with no authorization re-check inside the handler and no anti-CSRF token. It is exploitable two ways: (a) broken access control — any non-admin with ListCuenta ",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-352",
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "NeoRazorX",
-        "product": "facturascripts"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/NeoRazorX/facturascripts/security/advisories/GHSA-f9xh-7rcj-jc8j",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134747",
-    "title": "Apache OpenMeetings, Apache OpenMeetings Docker: Any room can be modified by any authenticated user",
-    "desc": "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings, Apache OpenMeetings Docker.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0; Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAny OM user can modify any Room in a system via crafted webservice call.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
-    "cvss": 9.1,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings"
-      },
-      {
-        "vendor": "Apache Software Foundation",
-        "product": "Apache OpenMeetings Docker"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-30",
-    "updated": "2026-12-04",
-    "url": "https://lists.apache.org/thread.html/8wh5h0vxo68skz669n969o6k81q84sjw",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144594",
-    "title": "Mealie 3.22.0 through 3.32.0 SSRF via FlareSolverr Escalation",
-    "desc": "Mealie 3.22.0 through 3.32.0 contains a server-side request forgery vulnerability that allows authenticated users to bypass safehttp address validation by triggering FlareSolverr escalation during recipe URL import. Attackers can serve a bot challenge or non-recipe page that redirects, navigates, or DNS-rebinds the FlareSolverr browser to internal addresses, reading responses back through imported",
-    "cvss": 5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "mealie-recipes",
-        "product": "Mealie"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/mealie-recipes/mealie/blob/v3.32.0/mealie/pkgs/safehttp/fetch.py#L347-L354",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144603",
-    "title": "PostGIS before 3.7.0 Integer Overflow via rt_raster_generate_new_band",
-    "desc": "PostGIS before 3.7.0 contains an integer overflow vulnerability in rt_raster_generate_new_band that allows authenticated database roles to access out-of-bounds memory by creating oversized raster bands. Attackers can call ST_MakeEmptyRaster and ST_AddBand with large dimensions, then ST_Value or ST_SetValue to read or write backend heap memory, crashing the cluster.",
-    "cvss": 7.6,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-190"
-    ],
-    "affected": [
-      {
-        "vendor": "postgis",
-        "product": "PostGIS"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/postgis/postgis/blob/3.6.4/raster/rt_core/rt_raster.c#L489-L524",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144671",
-    "title": "OrchardCore 3.0.0 through 3.0.1 Incorrect Authorization via Attached Media Field Cloning",
-    "desc": "OrchardCore 3.0.0 through 3.0.1 contains an incorrect authorization vulnerability in AttachedMediaFieldHandler.ClonedAsync that allows authenticated users to read protected media by cloning content items with attacker-controlled Paths. Attackers with content API access and create and clone rights can set arbitrary media store paths via POST api/content, then clone the item to copy Secure Media pro",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-863"
-    ],
-    "affected": [
-      {
-        "vendor": "OrchardCMS",
-        "product": "OrchardCore"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/OrchardCMS/OrchardCore/blob/v3.0.1/src/OrchardCore.Modules/OrchardCore.Media/Services/AttachedMediaFieldFileService.cs#L42-L75",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144771",
-    "title": "SGLang Unified Radix Cache streaming_session.py try_match_prefix use after free",
-    "desc": "A flaw has been found in SGLang up to 0.5.23. The affected element is the function try_match_prefix of the file session/streaming_session.py of the component Unified Radix Cache. Executing a manipulation can lead to use after free. It is possible to launch the attack remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-416",
-      "CWE-119"
-    ],
-    "affected": [
-      {
-        "vendor": "n/a",
-        "product": "SGLang"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://vuldb.com/vuln/449621",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145025",
-    "title": "Grav API Plugin before 1.1.21 Password Reset Poisoning via admin_base_url",
-    "desc": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who knows a user's email address can request a reset via /api/v1/auth/forgot-password, and when the victim cl",
-    "cvss": 9.6,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-436"
-    ],
-    "affected": [
-      {
-        "vendor": "getgrav",
-        "product": "grav"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/getgrav/grav/security/advisories/GHSA-fqv4-9pm4-v2q2",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145048",
-    "title": "Frappe HRMS 15.0.0 before 15.64.1 Cross-Site Request Forgery via GET Endpoints",
-    "desc": "Frappe HRMS 15.0.0 before 15.64.1 and 16.0.0 before 16.18.1 contains a cross-site request forgery vulnerability because certain endpoints that create, update, submit, or delete records accept GET requests, which are not checked for a CSRF token. Unauthenticated attackers can lure a logged-in user into opening a crafted link to modify HR data with that user's permissions.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-352"
-    ],
-    "affected": [
-      {
-        "vendor": "frappe",
-        "product": "hrms"
-      },
-      {
-        "vendor": "frappe",
-        "product": "hrms"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/frappe/hrms/security/advisories/GHSA-87qf-jr25-rm33",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145084",
-    "title": "FreeRDP before 3.33.1 Global Buffer Overflow via location_send in Location Channel",
-    "desc": "FreeRDP before 3.33.1 contains a global buffer overflow in location_send() in the client location dynamic channel, which casts the static location_callbacks table to LOCATION_CALLBACK and reads clientVersion 28 bytes past its end, and location_on_close frees the channel callback without clearing references to it. Sending location updates reads out-of-bounds global memory, so PDUs go out with a ran",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "FreeRDP",
-        "product": "FreeRDP"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-x863-43r4-f7c2",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145086",
-    "title": "Parse Server before 9.12.0-alpha.4 LiveQuery Discloses MFA Secrets and Auth Data",
-    "desc": "Parse Server before 9.12.0-alpha.4 contains an information disclosure vulnerability in LiveQuery that sends a user's unfiltered auth data to that user's own subscription. Attackers holding a user's session token can subscribe to the user class to obtain MFA secrets, recovery codes, and provider access tokens without an MFA token.",
-    "cvss": 4.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-200"
-    ],
-    "affected": [
-      {
-        "vendor": "parse-community",
-        "product": "parse-server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/parse-community/parse-server/security/advisories/GHSA-f92h-3w9f-hg55",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145090",
-    "title": "FreeRDP before 3.33.1 FUSE Clipboard Denial of Service via File Size Assertion",
-    "desc": "FreeRDP before 3.33.1 contains a denial of service vulnerability in the Linux FUSE clipboard that allows malicious RDP servers to abort the client via an oversized file size response. Attackers can return a FILECONTENTS_SIZE value of 2^63, triggering a signed off_t assertion in write_file_attributes() that terminates the client process.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-617"
-    ],
-    "affected": [
-      {
-        "vendor": "FreeRDP",
-        "product": "FreeRDP"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-9c9j-2r7q-5gx2",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145095",
-    "title": "Zebra zebrad from 6.0.0 before 7.1.0 Mempool Sigop Limit Denial of Service",
-    "desc": "Zebra zebrad from 6.0.0 before 7.1.0 contains a resource exhaustion vulnerability that allows unauthenticated peers to consume verification CPU by sending transactions exceeding the standard sigop limit. Attackers can relay transactions with about 225,000 P2SH signature operations, verified before the 4,000-sigop check, to repeatedly occupy the Rayon pool and slow block verification.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-400"
-    ],
-    "affected": [
-      {
-        "vendor": "ZcashFoundation",
-        "product": "zebrad"
-      },
-      {
-        "vendor": "ZcashFoundation",
-        "product": "zebra-consensus"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-423j-2vj4-j5x4",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145160",
-    "title": "Janus WebRTC Server before 0.16.5 and 1.4.5 protected_folders Bypass on musl",
-    "desc": "Janus WebRTC Server before 0.16.5 and 1.4.5 contains a protected_folders check bypass in janus_is_folder_protected() that allows API clients to create recording files in protected directories on musl-based builds. Attackers can supply a recording filename or rec_dir to the VideoRoom or AudioBridge plugin to write recordings under directories like /etc or /var with Janus process privileges.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "Meetecho",
-        "product": "Janus WebRTC Server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/meetecho/janus-gateway/blob/v1.4.4/src/utils.c#L587-L617",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145188",
-    "title": "Internxt drive-server-wip before commit 6b47c44 Sensitive Information Logging in UserController",
-    "desc": "Internxt drive-server-wip before commit 6b47c44 logs full request bodies from failed password-change, signup and recovery requests, exposing encrypted passwords and key material. Attackers with log access can replay a logged currentPassword ciphertext at POST /auth/login/access to authenticate as accounts lacking two-factor authentication.",
-    "cvss": 5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-532"
-    ],
-    "affected": [
-      {
-        "vendor": "Internxt",
-        "product": "drive-server-wip"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/internxt/drive-server-wip/security/advisories/GHSA-53hh-3m58-rc2r",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-45262",
-    "title": "FacturaScripts: Authenticated SQL injection in the REST API filter parameter via parenthesis bypass in `Where::sqlColumn`",
-    "desc": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and ApiAttachedFiles::getWhereValues) feed the raw request key ($_GET['filter'][$key]) straight into new DataBaseWhere($key, $value, '=', ...). When ",
-    "cvss": 9.9,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-89",
-      "CWE-918"
-    ],
-    "affected": [
-      {
-        "vendor": "NeoRazorX",
-        "product": "facturascripts"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/NeoRazorX/facturascripts/security/advisories/GHSA-5qmh-x653-g8qj",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144412",
-    "title": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-    "desc": "GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSG",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-755"
-    ],
-    "affected": [
-      {
-        "vendor": "mullvad",
-        "product": "gotatun"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/mullvad/gotatun/security/advisories/GHSA-fc57-wfhg-7c2w",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144811",
-    "title": "imamhs OpenOBJ3D OBJ MTL Loader openobj3d.c ooj_loadmesh heap-based overflow",
-    "desc": "A vulnerability was identified in imamhs OpenOBJ3D up to f5a522c409428de7bf68844cf8951522e3d09485. This affects the function ooj_loadmesh of the file src/openobj3d.c of the component OBJ MTL Loader. The manipulation leads to heap-based buffer overflow. The attack must be carried out locally. The exploit is publicly available and might be used. This product uses a rolling release model to deliver c",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-122",
-      "CWE-119"
-    ],
-    "affected": [
-      {
-        "vendor": "imamhs",
-        "product": "OpenOBJ3D"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://vuldb.com/vuln/449634",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145030",
-    "title": "WWBN AVideo 29.0 before 29.9.0 XSS via YPTSocket selfURI Broadcast",
-    "desc": "WWBN AVideo 29.0 before 29.9.0 contains a cross-site scripting vulnerability in the YPTSocket plugin because the WebSocket handler copies selfURI from the connection token without validation. Unauthenticated attackers can mint a token from getWebSocket.json.php with a malicious webSocketSelfURI and connect, injecting HTML rendered unescaped in administrators' client-presence panels.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "WWBN",
-        "product": "AVideo"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-87w3-h5xx-x49x",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145041",
-    "title": "Trigger.dev before 4.8.2 Authorization Bypass via Stored Payload Pointer Injection",
-    "desc": "Trigger.dev before 4.8.2 contains an authorization bypass vulnerability that allows restricted additional API keys to read out-of-scope stored packets by injecting payload pointers. Attackers can trigger a task with payloadType application/store referencing another run's payload or output path, then fetch their own run's packets to read victim data.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "triggerdotdev",
-        "product": "trigger.dev"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-99hv-gfpx-m2jj",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145043",
-    "title": "Stoatchat through 0.16.1 Missing Authorization in Member Edit Endpoint",
-    "desc": "Stoatchat through 0.16.1 contains a missing authorization vulnerability in the PATCH /servers/:server/members/:member endpoint that allows any logged-in user to edit members of servers they do not belong to. Attackers can remove CanPublish, CanReceive, or JoinedAt fields to undo mutes and deafens or corrupt member documents, locking members out of servers.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "stoatchat",
-        "product": "stoatchat"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/stoatchat/stoatchat/security/advisories/GHSA-42gm-pq54-3cvv",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145045",
-    "title": "phpMyFAQ before 4.2.0-RC.2 Stored XSS via SvgSanitizer Non-ASCII Namespace Prefix",
-    "desc": "phpMyFAQ before 4.2.0-RC.2 contains a stored cross-site scripting vulnerability that allows users with FAQ_EDIT rights to bypass SvgSanitizer using non-ASCII namespace prefixes. Attackers can upload SVG files containing prefixed script elements through the admin image upload endpoint, executing script in victims' sessions, including administrators, when served without a sandbox CSP.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-176"
-    ],
-    "affected": [
-      {
-        "vendor": "thorsten",
-        "product": "phpMyFAQ"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-982p-ffjg-8646",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145050",
-    "title": "FreeRDP from 3.31.1 before 3.33.1 Windows CLIPRDR Invalid Free via Format-Map Growth",
-    "desc": "FreeRDP from 3.31.1 before 3.33.1 contains an uninitialized pointer vulnerability in the Windows client's wf_cliprdr.c that allows malicious RDP servers to trigger an invalid free by growing the clipboard format-map array. Attackers can send a 32-format CLIPRDR list followed by another list, causing clear_format_map() to free uninitialized slots and crash the client.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-763"
-    ],
-    "affected": [
-      {
-        "vendor": "FreeRDP",
-        "product": "FreeRDP"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-ch3p-5r9r-w86p",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145072",
-    "title": "LaraDashboard through 1.5.2 Registration Limit Bypass via OAuth Self-Registration",
-    "desc": "LaraDashboard through 1.5.2 contains a protection bypass vulnerability that allows remote attackers to evade per-IP daily registration limits, honeypot, and spam-name checks by registering through the OAuth callback flow. Attackers can repeatedly complete social login with distinct provider-verified emails via SocialAuthService::createUser() to mass-create accounts for spam or resource exhaustion.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-307"
-    ],
-    "affected": [
-      {
-        "vendor": "laradashboard",
-        "product": "laradashboard"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/laradashboard/laradashboard/security/advisories/GHSA-w29c-wmgq-hfrc",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145075",
-    "title": "Trigger.dev before 4.7.4 Missing Authorization via Background-Worker Source Endpoint",
-    "desc": "Trigger.dev before 4.7.4 contains a missing authorization vulnerability in the background-worker source endpoint that skips the deployment-read permission check. Project members using personal access tokens with custom roles denying deployment reads can request a worker version to retrieve deployed worker source code and task configuration.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "triggerdotdev",
-        "product": "trigger.dev"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-mwg9-7v56-c49h",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145079",
-    "title": "pypdf before 7.1.1 Excessive Memory Usage via ASCIIHexDecode Filter",
-    "desc": "pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying a crafted PDF. Attackers can embed a malicious stream using the /ASCIIHexDecode filter that, when accessed, exhausts memory and causes denial of service.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-407"
-    ],
-    "affected": [
-      {
-        "vendor": "py-pdf",
-        "product": "pypdf"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/py-pdf/pypdf/security/advisories/GHSA-cqpq-3wwr-f5p2",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145192",
-    "title": "Wiki.js 3.0.0 before 3.3.0 Authorization Bypass via Non-Canonical Page Creation Path",
-    "desc": "Wiki.js 3.0.0 before 3.3.0 contains an authorization bypass vulnerability that allows authenticated users to create pages in denied branches by submitting non-canonical paths. Attackers can send case-varied paths to POST /_api/sites/:siteId/pages, which are normalized after the case-sensitive write:pages check, publishing pages in protected branches and disclosing existing page paths.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-647"
-    ],
-    "affected": [
-      {
-        "vendor": "requarks",
-        "product": "Wiki.js"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/requarks/wiki/security/advisories/GHSA-87m5-mch4-5f2q",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-77526",
-    "title": "FacturaScripts: Path traversal in UploadedFile::move() via getClientOriginalName() — arbitrary file write outside MyFiles/ leading to   RCE",
-    "desc": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an auth",
-    "cvss": 9.9,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-22",
-      "CWE-434"
-    ],
-    "affected": [
-      {
-        "vendor": "NeoRazorX",
-        "product": "facturascripts"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/NeoRazorX/facturascripts/security/advisories/GHSA-hgjx-r89m-m7v4",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-2843",
-    "title": "Observability-operator: observability operator privilege escalation",
-    "desc": "A flaw was found in the Observability Operator. The Operator creates a ServiceAccount with *ClusterRole* upon deployment of the *Namespace-Scoped* Custom Resource MonitorStack. This issue allows an adversarial Kubernetes Account with only namespaced-level roles, for example, a tenant controlling a namespace, to create a MonitorStack in the authorized namespace and then elevate permission to the cl",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-266"
-    ],
-    "affected": [
-      {
-        "vendor": "rhobs",
-        "product": "observability-operator"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Cluster Observability Operator 1.3.1"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Advanced Cluster Management for Kubernetes 2"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-11-12",
-    "updated": "2026-12-04",
-    "url": "https://access.redhat.com/errata/RHSA-2025:21146",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-110247",
-    "title": "Integer overflow in libmime buffer growth could lead to heap corruption",
-    "desc": "Several buffer-growth sites in libmime performed size arithmetic in 32-bit types without overflow checks. On a sufficiently large message the growth guard could fail open, or the buffer could be reallocated smaller than required, and a subsequent memcpy would then write attacker-controlled data across adjacent heap allocations. This vulnerability was fixed in Thunderbird 158 and Thunderbird 153.6.",
-    "cvss": 8.4,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Thunderbird"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-13",
-    "updated": "2026-12-04",
-    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2071621",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-117888",
-    "title": "Uninitialized memory in the Graphics: Canvas2D component",
-    "desc": "Uninitialized memory in the Graphics: Canvas2D component. This vulnerability was fixed in Firefox 159, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Firefox"
-      },
-      {
-        "vendor": "Mozilla",
-        "product": "Thunderbird"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-27",
-    "updated": "2026-12-04",
-    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2078649",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-117928",
-    "title": "Same-origin policy bypass in the CSS Parsing and Computation component",
-    "desc": "Same-origin policy bypass in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 159, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Firefox"
-      },
-      {
-        "vendor": "Mozilla",
-        "product": "Thunderbird"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-27",
-    "updated": "2026-12-04",
-    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2081280",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-117977",
-    "title": "Other issue in the Console component",
-    "desc": "Other issue in the Console component. This vulnerability was fixed in Firefox 159, Firefox ESR 153.6, Thunderbird 159, and Thunderbird 153.6.",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Firefox"
-      },
-      {
-        "vendor": "Mozilla",
-        "product": "Thunderbird"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-27",
-    "updated": "2026-12-04",
-    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2077418",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-124874",
-    "title": "Same-origin policy bypass in the Networking: HTTP component",
-    "desc": "Same-origin policy bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 160, Firefox ESR 115.45, Firefox ESR 153.7, Thunderbird 160, and Thunderbird 153.7.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Firefox"
-      },
-      {
-        "vendor": "Mozilla",
-        "product": "Thunderbird"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-10",
-    "updated": "2026-12-04",
-    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2080420",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-134748",
-    "title": "Members WordPress Plugin 3.2.28 before 3.3.2 Private Site Authentication Bypass",
-    "desc": "Members WordPress plugin by MemberPress 3.2.28 before 3.3.2 contains an authentication bypass vulnerability that allows unauthenticated visitors to evade Private Site mode via login page exemption. Attackers can request the front-end login path with a pagename query variable to make WordPress render hidden published pages or the full blog index.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-288"
-    ],
-    "affected": [
-      {
-        "vendor": "MemberPress",
-        "product": "Members"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-11-22",
-    "updated": "2026-12-04",
-    "url": "https://github.com/caseproof/members/security/advisories/GHSA-4jhr-qq5j-w7qg",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144512",
-    "title": "Discourse Page Publishing topic_converter.rb TopicConverter#convert_to_private_message access control",
-    "desc": "A flaw has been found in Discourse up to 2026.9.0. Affected is the function TopicConverter#convert_to_private_message of the file app/models/topic_converter.rb of the component Page Publishing. This manipulation causes improper access controls. The attack may be initiated remotely. The exploit has been published and may be used. Upgrading to version 2026.10.0 is able to address this issue. Patch n",
-    "cvss": 2.7,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-284",
-      "CWE-266"
-    ],
-    "affected": [
-      {
-        "vendor": "n/a",
-        "product": "Discourse"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://vuldb.com/vuln/449504",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144669",
-    "title": "Combodo iTop through 3.3.0-1 SQL Injection via aggregation_function in refreshDashletList",
-    "desc": "Combodo iTop through 3.3.0-1 contains an SQL injection vulnerability that allows authenticated back-office users to inject SQL via the aggregation_function parameter in refreshDashletList. Attackers including low-privilege Support Agents can send crafted extra_params values to pages/ajax.render.php to extract other users' records and credential data.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-89"
-    ],
-    "affected": [
-      {
-        "vendor": "Combodo",
-        "product": "iTop"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/Combodo/iTop/blob/3.3.0-1/sources/Controller/AjaxRenderController.php#L618-L623",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145036",
-    "title": "Parse Server before 9.12.0-alpha.5 Auth Data and Session Token Disclosure via Queries",
-    "desc": "Parse Server before 9.12.0-alpha.5 contains an information disclosure vulnerability that allows clients without the master key to infer user auth data and session tokens through query and LiveQuery constraints. Attackers can repeatedly use these fields as conditions, sort orders, or watched fields to recover login provider tokens, anonymous ids, or session tokens and take over accounts.",
-    "cvss": 5.9,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-203"
-    ],
-    "affected": [
-      {
-        "vendor": "parse-community",
-        "product": "parse-server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/parse-community/parse-server/security/advisories/GHSA-9v83-v857-2xf8",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145159",
-    "title": "Decap CMS before 3.19.0 Login CSRF via OAuth Null State Nonce",
-    "desc": "Decap CMS before 3.19.0 contains a login cross-site request forgery vulnerability in validateNonce() that allows remote unauthenticated attackers to bypass the OAuth state check using a null nonce. Attackers can lure editors to an admin link with an attacker access token and null state nonce, causing saved content to be written using the attacker's Git provider identity.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-352"
-    ],
-    "affected": [
-      {
-        "vendor": "decaporg",
-        "product": "Decap CMS"
-      },
-      {
-        "vendor": "decaporg",
-        "product": "decap-cms-app"
-      },
-      {
-        "vendor": "decaporg",
-        "product": "decap-cms-lib-auth"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/decaporg/decap-cms/security/advisories/GHSA-h6vp-4qr8-gvh5",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145181",
-    "title": "quinn-udp before 0.5.16 and 0.6.x before 0.6.3 Infinite Loop via Truncated UDP Datagram",
-    "desc": "quinn-udp before 0.5.16 and 0.6.x before 0.6.3 contains an infinite loop vulnerability in the Unix recv_single receive path that lets unauthenticated remote attackers cause denial of service with an oversized datagram. Because the MSG_TRUNC flag in msg_flags is checked before the recvmsg error, the loop retries on EAGAIN instead of returning WouldBlock, busy-spinning the receive task and consuming",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-835"
-    ],
-    "affected": [
-      {
-        "vendor": "quinn-rs",
-        "product": "quinn-udp"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/quinn-rs/quinn/security/advisories/GHSA-6pp4-4cxf-xf88",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-145194",
-    "title": "Mozilla Bleach through 6.4.0 URI Scheme Sanitization Bypass via Object Data Attribute",
-    "desc": "Bleach through 6.4.0 contains a cross-site scripting vulnerability because clean() omits URI protocol sanitization for the object data attribute and legacy codebase, classid, code, and archive attributes. When applications allow the object tag with data, attackers can supply javascript:, data:text/html, or file: URIs that bypass allowed protocols, loading attacker-controlled content for victims.",
-    "cvss": 4.7,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-184"
-    ],
-    "affected": [
-      {
-        "vendor": "Mozilla",
-        "product": "Bleach"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/mozilla/bleach/blob/v6.4.0/bleach/_vendor/html5lib/filters/sanitizer.py#L525-L540",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-61830",
-    "title": "RabbitMQ Cluster Operator: Shell Command Injection via `spec.rabbitmq.envConfig`",
-    "desc": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on RabbitmqCluster CRs — but no create pods or pods/exec permission — can inject arbitrary shell commands via spec.rabbitmq.envConfig. The operator writes this field verbatim into a ConfigMap, which is mounted at /etc/rabbitmq/rabbitmq-env.conf and sou",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-94"
-    ],
-    "affected": [
-      {
-        "vendor": "rabbitmq",
-        "product": "cluster-operator"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/rabbitmq/cluster-operator/security/advisories/GHSA-c7f3-92gv-rj3w",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-119614",
-    "title": "Criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
-    "desc": "A flaw was found in CRIU. This vulnerability allows an attacker to break container isolation by supplying a malicious container image. During checkpoint and restore, CRIU stores external mount mappings as a single unescaped mnt[KEY]:VAL string and matches by prefix. By placing delimiter characters in a mount key derived from container-controlled paths, an attacker can shift the key/value boundary ",
-    "cvss": 7.9,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-74"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 10"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 7"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 9"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://access.redhat.com/security/cve/CVE-2026-115520",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144037",
-    "title": "WordPress Nexter Blocks plugin < 5.0.14 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.14.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "POSIMYTH Innovations",
-        "product": "Nexter Blocks"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://patchstack.com/database/wordpress/plugin/the-plus-addons-for-block-editor/vulnerability/wordpress-nexter-blocks-plugin-5-0-14-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144583",
-    "title": "GROWI before 7.5.3 Authorization Bypass via Page Publish and Content-Width APIs",
-    "desc": "GROWI before 7.5.3 contains an authorization bypass vulnerability that allows authenticated users to modify restricted pages because the publish, unpublish and content-width apiv3 endpoints skip page grant checks. Attackers knowing a page ObjectId can toggle its work-in-progress state, change content-width, and read returned metadata such as path and grant settings.",
-    "cvss": 5.4,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "growilabs",
-        "product": "GROWI"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/growilabs/growi/blob/v7.5.2/apps/app/src/server/routes/apiv3/page/publish-page.ts#L39-L55",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-144585",
-    "title": "Veops CMDB through 2.6.2 Missing Authorization via id-less PUT /ci",
-    "desc": "Veops CMDB through 2.6.2 contains a missing authorization vulnerability that allows authenticated users to create or overwrite configuration items by sending PUT /api/v0.1/ci without a ci_id, skipping the has_perm_for_ci ACL check. Attackers lacking ADD or UPDATE grants can supply a chosen ci_type and unique key such as a hostname to overwrite owner, IP address, or credential attributes of existin",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Veops",
-        "product": "CMDB"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-04",
-    "updated": "2026-12-04",
-    "url": "https://github.com/veops/cmdb/blob/v2.6.2/cmdb-api/api/views/cmdb/ci.py#L97-L118",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2022-3180",
-    "title": "WPGateway <= 3.5 - Unauthenticated Privilege Escalation",
-    "desc": "The WPGateway Plugin for WordPress is vulnerable to privilege escalation in versions up to, and including, 3.5. This allows unauthenticated attackers to create arbitrary malicious administrator accounts.",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-288"
-    ],
-    "affected": [
-      {
-        "vendor": "Jack Hopman",
-        "product": "WPGateway"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-02-11",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0b75c681-ecd2-4603-8819-07b2e9b8d547?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2023-7063",
-    "title": "WPForms Pro 1.8.4 - 1.8.5.3 - Unauthenticated Stored Cross-Site Scripting via Form Submission",
-    "desc": "The WPForms Pro plugin for WordPress is vulnerable to Stored Cross-Site Scripting via form submission parameters in all versions from 1.8.4 up to, and including, 1.8.5.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
-    "cvss": 7.2,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "WPForms",
-        "product": "WPForms Pro"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2024-01-20",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/31c080b8-ba00-4e96-8961-2a1c3a017004?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2024-10574",
-    "title": "Quiz Maker Business, Developer, and Agency <= (Multiple Versions) - Missing Authorization to Google Sheets Integration Credentials Modification and Stored Cross-Site Scripting",
-    "desc": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to unauthorized modification of data due to a missing capability check on the 'ays_save_google_credentials' function in all versions up to, and including, 8.8.0 (Business), up to, and including, 21.8.0 (Developer), and up to, and including, 31.8.0 (Agency). This makes it possible for unauthenticated attackers to mod",
-    "cvss": 7.2,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "ays-pro",
-        "product": "Quiz Maker by AYS"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Developer"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Agency"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-01-26",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d8a4feb3-908f-4fff-84f2-099f56d46f5b?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2024-10633",
-    "title": "Quiz Maker Business, Developer, and Agency <= (Multiple Versions) - Unauthenticated Arbitrary Shortcode Execution via content",
-    "desc": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to arbitrary shortcode execution in all versions up to, and including, 8.8.0 (Business), up to, and including, 21.8.0 (Developer), and up to, and including, 31.8.0 (Agency). This is due to the software allowing users to execute an action that does not properly validate a value before running do_shortcode. This makes",
-    "cvss": 7.3,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-95"
-    ],
-    "affected": [
-      {
-        "vendor": "ays-pro",
-        "product": "Quiz Maker by AYS"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Developer"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Agency"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-01-26",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/eb81f83f-a0e7-46d9-b106-fe31f8ad3eb9?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2024-10636",
-    "title": "Quiz Maker Business, Developer, and Agency <= (Multiple Versions)  - Reflected DOM-Based Cross-Site Scripting via content",
-    "desc": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to Reflected Cross-Site Scripting via the ‘content’ parameter in all versions up to, and including, 8.8.0 (Business), up to, and including, 21.8.0 (Developer), and up to, and including, 31.8.0 (Agency) due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to",
-    "cvss": 6.1,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "ays-pro",
-        "product": "Quiz Maker by AYS"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Developer"
-      },
-      {
-        "vendor": "AYS Pro Plugins",
-        "product": "Quiz Maker Agency"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-01-26",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6e845eae-dae9-40bb-aca9-21afaa40576d?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-10579",
-    "title": "BackWPup 5 - 5.5.0 - Missing Authorization to Sensitive Information Exposure",
-    "desc": "The BackWPup – WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to unauthorized access of data due to a missing capability check on the 'backwpup_working' AJAX action in versions 5 through 5.5.0. This makes it possible for authenticated attackers, with Subscriber-level access and above, to retrieve access to a back-up's filename while a backup is running. This information has l",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "wp_media",
-        "product": "BackWPup – WordPress Backup & Restore Plugin"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-10-25",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1e9a1484-2000-47fa-9890-fa02eddabcd9?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-15041",
-    "title": "BackWPup 5.0.0 - 5.6.2 - Authenticated (BackWPup Helper+) Privilege Escalation via Arbitrary Options Update",
-    "desc": "The BackWPup – WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check on the save_site_option() function in all versions 5.0.0 to 5.6.2. This makes it possible for authenticated attackers, with level access and above, to update arbitrary options on the WordPress site. This can",
-    "cvss": 7.2,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "wp_media",
-        "product": "BackWPup – WordPress Backup & Restore Plugin"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-02-19",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2ab8f440-2910-41a3-8bbc-afb4cafd33b5?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-8489",
-    "title": "King Addons for Elementor – Free Elements, Widgets, Templates, and Features for Elementor 24.12.92 - 51.1.14 - Unauthenticated Privilege Escalation",
-    "desc": "The King Addons for Elementor – Free Elements, Widgets, Templates, and Features for Elementor plugin for WordPress is vulnerable to privilege escalation in versions 24.12.92 to 51.1.14 . This is due to the plugin not properly restricting the roles that users can register with. This makes it possible for unauthenticated attackers to register with administrator-level user accounts.",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-269"
-    ],
-    "affected": [
-      {
-        "vendor": "kingaddons",
-        "product": "King Addons for Elementor – 100+ Elementor Widgets, 4 000+ Elementor Templates, WooCommerce Builder, Mega Menu, Popup Builder"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-10-31",
-    "updated": "2026-12-04",
-    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a1bb2b06-9a3b-4428-8624-26a1202fe3b0?source=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-41016",
-    "title": "Multiple vulnerabilities in DFUSION by Davantis",
-    "desc": "Inadequate access control vulnerability in Davantis DFUSION 177.7, which allows unauthorised actors to extract images and videos related to alarm events through access to “/alarms/<ALARM_ID>/<MEDIA>”, where the “MEDIA” parameter can take the value of “snapshot” or “video.mp4”. These media files contain images recorded by security cameras in response to triggered alerts.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Davantis",
-        "product": "DFUSION"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-11-24",
-    "updated": "2026-12-04",
-    "url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-dfusion-davantis",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2025-41017",
-    "title": "Multiple vulnerabilities in DFUSION by Davantis",
-    "desc": "Inadequate access control vulnerability in Davantis DFUSION 177.7, which allows unauthorised actors to retrieve perspective parameters from security camera settings by accessing '/cameras//perspective'.",
-    "cvss": null,
-    "severity": "",
-    "cwes": [
-      "CWE-862"
-    ],
-    "affected": [
-      {
-        "vendor": "Davantis",
-        "product": "DFUSION"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2025-11-24",
-    "updated": "2026-12-04",
-    "url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-dfusion-davantis",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2021-21983",
-    "title": "Arbitrary file write vulnerability in vRealize Operations Manager API (CVE-2021-21983) prior to 8.4 may allow an authent",
-    "desc": "Arbitrary file write vulnerability in vRealize Operations Manager API (CVE-2021-21983) prior to 8.4 may allow an authenticated malicious actor with network access to the vRealize Operations Manager API can write files to arbitrary locations on the underlying photon operating system.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "n/a",
-        "product": "VMware vRealize Operations"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2021-03-31",
-    "updated": "2026-12-03",
-    "url": "https://www.vmware.com/security/advisories/VMSA-2021-0004.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2023-54425",
-    "title": "Kedacom Phoenix Surveillance Platform Unauthenticated Arbitrary File Upload via upload_fcgi",
-    "desc": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipart POST request with path traversal sequences in the uploadDir parameter and an arbitrary uploadName,",
-    "cvss": 9.8,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "Kedacom",
-        "product": "Phoenix Surveillance Platform"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-30",
-    "updated": "2026-12-03",
-    "url": "https://www.lsgx.com.cn/info/tzgg_info/8908.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-102498",
-    "title": "Freeipa: ipa: freeipa: anonymous vlv proxy aci and delegated cn=config add permission allow unauthenticated ldap client to assume the admin identity",
-    "desc": "A flaw was found in FreeIPA. The VLV feature entry's ACI grants the proxy right to unauthenticated clients. An unauthenticated LDAP client can exploit this, combined with how the directory server evaluates proxied authorization, to be authorized as the built-in administrator for operations within the ACI's scope, and to add configuration entries there via a separately delegated permission. This al",
-    "cvss": 8.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-284"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 10"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 6"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 7"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Enterprise Linux 8"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "url": "https://access.redhat.com/errata/RHSA-2026:105881",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-102961",
-    "title": "Race between IP fragment reassembly and its timeout handler causes use-after-free in the Zephyr IPv6, IPv4 and 6LoWPAN stacks",
-    "desc": "Zephyr's IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache that two threads modify with no synchronization. In the IPv6 code in subsys/net/ip/ipv6_fragment.c, the receive path runs net_ipv6_handle_fragment_hdr() and reassemble_packet(), and the reassembly_timeout() delayable-work handler runs on the system workqueue. When a datagram comp",
-    "cvss": 5.9,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-362"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-29",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/5c2cf0d57765550f12b61f712499af744e7bee0b",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-102963",
-    "title": "Use-after-return in getaddrinfo() when a DNS query that followed a CNAME cannot be cancelled",
-    "desc": "dns_resolve_cancel_with_name() in subsys/net/lib/dns/resolve.c looks up the pending query to cancel by DNS id plus a hash of the name the caller originally asked for. When a reply contains only a CNAME, the resolver sends a new query for the alias and overwrites the slot's query_hash with the hash of the alias name. After one or more CNAME hops, cancelling by the original name silently fails with ",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-416"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-27",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/50a1257c045af73bc3e00df92728ede68627ffe8",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-103326",
-    "title": "Netgiro Payment Gateway for WooCommerce <= 5.1.3 - Unauthenticated Arbitrary Order Status Manipulation via Unverified Webhook",
-    "desc": "The Netgíró Payment Gateway for WooCommerce WordPress plugin through 5.1.3 does not verify the authenticity of incoming payment notifications before updating order statuses, allowing unauthenticated attackers to force arbitrary orders into a failed state, and, on stores where the gateway secret is left at its empty default, to cancel orders or mark them as paid.",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Unknown",
-        "product": "Netgíró Payment Gateway for WooCommerce"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "url": "https://wpscan.com/vulnerability/ede24665-4fcb-478b-9f3e-83e063ee83ac/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-103516",
-    "title": "HuCommerce <= 2026.2.3 - Product Price History Deletion via CSRF",
-    "desc": "The HuCommerce | Magyar kiegészítések WooCommerce webáruházakhoz WordPress plugin through 2026.2.3 does not have CSRF checks in place when deleting a product's stored price history, allowing attackers to make a logged-in administrator erase that history via a CSRF attack.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Unknown",
-        "product": "HuCommerce | Magyar kiegészítések WooCommerce webáruházakhoz"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "url": "https://wpscan.com/vulnerability/7c75cd11-b5df-4568-95a8-a2b12816764c/",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-103868",
-    "title": "Pulp-container: registry credentials are reused across remotes in a worker",
-    "desc": "A flaw was found in pulp-container when it authenticates to an upstream registry. Basic and bearer credentials from one remote are reused for later downloads in the same worker. A user who can sync a container remote, and can point that remote at a server they control, receives the username, password, or bearer token stored for a different remote, and can reuse that credential at the upstream regi",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-488"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.17 for RHEL 9"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-07",
-    "updated": "2026-12-03",
-    "url": "https://access.redhat.com/errata/RHSA-2026:100120",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-103869",
-    "title": "Pulp-ansible: bearer tokens are reused across remotes in a worker",
-    "desc": "A flaw was found in pulp-ansible's bearer-token refresh for collection remotes. The access token is kept in one module-level variable and reused for every token download in that worker. A user who can sync an Ansible remote that uses token refresh, and can point that remote at a server they control, receives an access token obtained for a different remote, and can reuse it at the service that issu",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-488"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 8"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.16 for RHEL 9"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat Satellite 6.17 for RHEL 9"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-10-07",
-    "updated": "2026-12-03",
-    "url": "https://access.redhat.com/errata/RHSA-2026:92861",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-104377",
-    "title": "Out-of-bounds read via unterminated TFTP ERROR message in Zephyr TFTP client",
-    "desc": "The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application through a TFTP_EVT_ERROR event whose evt.param.error.msg field is a bare char * pointing at client->tftp_buf + TFTP_HEADER_SIZE, with no length. RFC 1350 requires the ERROR message to be NUL-terminated, but tftp_get(), tftp_put() and send_data() never checked or enforced this before i",
-    "cvss": 3.7,
-    "severity": "LOW",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-29",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/c6389cc2295be461cd9177090481a1d8a2bb5636",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-104378",
-    "title": "Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count",
-    "desc": "The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload->targets.num_targets in xfer->ncmds and filled xfer->cmds[i] for every target without checking the count against the size of the cmds[] array (DW_I3C_MAX_CMD_BUF_SIZE, 16 entries). A direct CCC with more than 16 targets wrote ",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-787"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-29",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/a7986d606ce0a78060abf1ac37f2dfc69568c7a5",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-104929",
-    "title": "Remote Bluetooth RX livelock in STM32WBA HCI driver when receive errors are reported as busy",
-    "desc": "The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST link-layer library through BLECB_Indication(). Returning 1 from this callback, together with setting ll_state_busy, tells the controller that the host has no buffers. The controller then holds the packet and indicates it again later. Before this fix, receive_data() turned every fa",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-835"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-29",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/d4039f369d1b03cb44416b57336cc689bed54228",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-104930",
-    "title": "STM32 Ethernet driver (HAL API v2) RX path stalls permanently after a dropped frame",
-    "desc": "The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame. eth_stm32_rx() in drivers/ethernet/eth_stm32_hal_v2.c drops a received frame when net_pkt_rx_alloc_with_buffer() or net_pkt_write() fails. It releases the frame's DMA buffers and returns NULL. rx_thread() reads that NULL as \"ring empty\" and blocks on rx_int_sem. The HAL only re",
-    "cvss": 5.9,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-400"
-    ],
-    "affected": [
-      {
-        "vendor": "zephyrproject",
-        "product": "zephyr"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-11-29",
-    "updated": "2026-12-03",
-    "url": "https://github.com/zephyrproject-rtos/zephyr/commit/51b320b1c2a89c36374593c77abc0d4c9dba6349",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-106479",
-    "title": "Unintended Splunk REST API access through the Splunk data source resource API",
-    "desc": "A user with query access to a Splunk data source can make the plugin send GET requests to arbitrary Splunk REST API paths with the data source's credentials and list the names of the objects there, such as the realm and username of stored credentials (unintended proxy). This is fixed in Splunk plugin 5.9.0.",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-441"
-    ],
-    "affected": [
-      {
-        "vendor": "Grafana",
-        "product": "Splunk Datasource"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "url": "https://grafana.com/security/security-advisories/cve-2026-106479",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-107182",
-    "title": "IBM Storage Virtualize Information Disclosure",
-    "desc": "IBM Storage Virtualize 9.1.3.0 through 9.1.3.2 could allow a remote authenticated attacker to obtain sensitive information due to improper restriction of pathname used to obtain a file.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-200"
-    ],
-    "affected": [
-      {
-        "vendor": "IBM",
-        "product": "Storage Virtualize"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "url": "https://www.ibm.com/support/pages/node/7295355",
     "source": "CISA Vulnrichment"
   }
 ]
