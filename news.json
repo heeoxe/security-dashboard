@@ -211,6 +211,181 @@
   },
   {
     "source": "thn",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, ",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "date": "2026-12-09T12:34:21"
+  },
+  {
+    "source": "thn",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesII",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "date": "2026-12-09T12:12:54"
+  },
+  {
+    "source": "thn",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 7",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "date": "2026-12-09T11:52:36"
+  },
+  {
+    "source": "thn",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "desc": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) ser",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "date": "2026-12-09T11:52:09"
+  },
+  {
+    "source": "thn",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "desc": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "date": "2026-12-09T10:22:38"
+  },
+  {
+    "source": "boannews",
+    "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+    "desc": "숲(SOOP)에서 SQL인젝션 공격으로 인한 해킹 탓에 개인정보가 유출되는 사고가 발생했다. 숲은 공지사항을 통해 “이달 6일 허가받지 않은 외부 공격자가 당사 시스템에 비정상적으로 접근해 일부 회원의 개인정보를 유출한 사실을 확인했다”고 밝혔다. 유출 경위를 보면 공격자는 6일 숲 공식 커머스 서비스 ‘숲토어’ 제휴 관리 기능의 보안 취약점(SQL 인젝션)을 악용해 데이터베이스에 비정상적으로 접근, 일부 회원의 개인정보를 외부로 유출했다. 숲이 사고 당시의 웹 접속 기록을 바탕으로 공격 요청을 재현해 확인한 결과에 따르면 유출 항",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147887",
+    "date": "2026-12-09 15:26:20"
+  },
+  {
+    "source": "boannews",
+    "title": "경찰청-KISA, 병원 노린 랜섬웨어 ‘나이트스파이어’ 주의보",
+    "desc": "경찰청, 한국인터넷진흥원(KISA), 한국사회보장정보원이 최근 국내 중소형 병·의원을 표적으로 삼은 신종 랜섬웨어 ‘나이트스파이어’(NightSpire) 확산에 대응해 위협 정보를 공개하고 보안 수칙 준수를 당부했다.조사 결과, 공격자들은 의료기관의 시스템 구축 및 IT 유지보수 업체를 먼저 해킹해 내부망에 침투한 뒤 원격제어프로그램을 심어 고객사인 병·의원으로 악성코드를 유포하는 수법을 썼다.파일 암호화뿐만 아니라 내부 데이터를 미리 빼돌려 외부 공개를 빌미로 매출액의 10%를 요구하는 ‘이중 협박’ 방식을 취해 일부 병·의원이",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147884",
+    "date": "2026-12-09 13:36:48"
+  },
+  {
+    "source": "boannews",
+    "title": "발전소 가동엔 영향 없다지만... 미국 전력 기업 NRG에너지 고객 정보 빠져나가",
+    "desc": "미국 전력 기업 NRG에너지(NRG Energy)에서 고객 정보가 외부로 빠져나갔다. 회사는 발전소 가동과 고객 서비스에는 영향이 없다고 밝혔다.NRG는 최근 미국 증권거래위원회(SEC)에 낸 공시에서 권한 없는 제3자가 일부 고객 정보를 포함한 회사 데이터를 손에 넣은 사실을 최근 알게 됐다고 밝혔다.회사는 사고를 파악한 뒤 사이버 대응 절차를 가동하고 외부 보안 전문가를 불러 조사에 나섰으며 시스템 보안을 강화했다. 지금까지 조사로는 빠져나간 정보가 주로 기존 고객과 잠재 고객의 제한된 정보로 보이며 이름과 주소, 생년월일이 들",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147843",
+    "date": "2026-12-09 12:55:04"
+  },
+  {
+    "source": "boannews",
+    "title": "카스퍼스키, ‘2026-2027 Global Security TOP 100’ 사이버 보안 리더 선정",
+    "desc": "글로벌 사이버 보안 리더 카스퍼스키(한국지사장 이효은)는 우수한 성과를 인정받아, 보안뉴스와 시큐리티월드가 선정하는 ‘2026-2027 Global Security TOP 100’의 사이버 보안 대표 기업에 올랐다고 9일 밝혔다.‘Global Security TOP 100’은 국내 보안 전문 미디어인 보안뉴스와 시큐리티월드가 매년 물리 보안 및 사이버 보안 분야에서 우수한 성과를 창출한 국내외 기업 100곳을 선정해 인증하는 프로그램이다. 이번 선정은 각 기업이 한 해 동안 해당 분야에서 거둔 성과를 인정하고, 보안 산업 발전에 기",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147880",
+    "date": "2026-12-09 11:14:10"
+  },
+  {
+    "source": "boannews",
+    "title": "국민대 연구팀, 20년간 못 찾았던 국제 오픈소스 VPN 취약점 찾았다",
+    "desc": "국민대학교 연구팀이 국제적으로 사용되는 오픈소스 가상사설망(VPN) 소프트웨어에서 20여년간 발견되지 않았던 취약점을 찾아냈다. 국민대학교 정보보안연구소(소장 이옥연) 위한샘 전임연구교수는 9일 오픈소스 VPN 솔루션 ‘스트롱스완’(strongSwan)에서 약 20년간 존재해 온 서비스 거부(DoS) 취약점(CVE-2026-132818)을 독립적으로 발견·보고했다고 밝혔다. 이와 관련 스트롱스완 프로젝트는 7일(현지시간) 보안 취약점 10건을 수정하고, ML-DSA 양자내성 전자서명 지원 등 신규 기능을 함께 담은 새 패치 버전을",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147881",
+    "date": "2026-12-09 11:13:42"
+  },
+  {
+    "source": "boannews",
+    "title": "민간 부문 양자내성암호 체계 전환 가이드라인 나왔다",
+    "desc": "기업 등 민간 분야 양자 보안 체계 전환을 위한 가이드라인이 나왔다.과학기술정보통신부와 한국인터넷진흥원(KISA)은 9일 서울 잠실 시그니엘에서 개최한 ‘2026년도 양자내성암호 전환 성과공유회’에서 ‘민간 양자내성암호 전환 가이드’ 초안을 배포했다. 민간 기업이 암호자산 식별과 분석, 전환 우선순위 선정, 실행계획 수립, 양자 암호 적용 및 검증 등 PQC 전환 전 과정을 체계적으로 추진할 수 있도록 단계별 수행 절차와 고려 사항을 제시했다. AI와 양자 기술 발전 등 급변하는 보안 환경에 대비해 정부가 PQC 전환 정책을 추진하",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147882",
+    "date": "2026-12-09 11:10:03"
+  },
+  {
+    "source": "boannews",
+    "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
+    "desc": "호주 울워스그룹(Woolworths Group)은 4일(현지시각) 사이버 범죄자가 고객 데이터베이스에 무단으로 접근했다고 밝혔다. 이 데이터베이스엔 호주 회원·고객 기록 약 1400만 건이 담겨 있다. 실제 피해를 본 회원·고객 수는 아직 파악 중이다.범죄자가 접근한 정보는 이름과 생년월일, 주소, 이메일 주소, 전화번호, 멤버십 프로그램 에브리데이리워즈(Everyday Rewards) 카드 번호다. 회사는 신용카드·은행 정보와 비밀번호는 무사하고 뉴질랜드 고객도 피해가 없다고 밝혔다.아만다 바드웰(Amanda Bardwell) 최",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147811",
+    "date": "2026-12-09 10:38:38"
+  },
+  {
+    "source": "boannews",
+    "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+    "desc": "산업 현장에 전례 없는 사이버 공포가 현실로 닥쳤다. 국내 배터리 업계 1위인 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 모든 생산시설의 가동을 전면 중단하는 초유의 사태가 발생한 것이다. 소셜 빅데이터 분석 플랫폼 썸트렌드(SomeTrend)가 사건 발생 직후인 2026년 12월 6일부터 7일까지 수집한 ‘LG엔솔’ 연관어 데이터를 살펴보면 이번 사태의 파장과 대중의 인식이 선명하게 드러난다. 연관어 지도의 중심에는 ‘LG엔솔’, ‘LG에너지솔루션’, ‘글로벌’, ‘랜섬웨어’, ‘사이버공격’, ‘해킹’, ‘네트워크’, ‘생",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
+    "date": "2026-12-09 10:29:59"
+  },
+  {
+    "source": "boannews",
+    "title": "오내피플, 가족친화인증 재인증 획득 및 2029년까지 자격 유지",
+    "desc": "개인정보보호 컴플라이언스 테크 기업 오내피플(대표 조아영)이 성평등가족부가 주관하는 가족친화인증 재인증 심사를 통과했다고 밝혔다. 2023년 최초 인증을 획득한 오내피플은 이번 재인증을 통해 2029년 11월 30일까지 가족친화기업 자격을 유지한다.가족친화인증은 ‘가족친화 사회환경의 조성 촉진에 관한 법률’에 따라 가족친화경영 체계를 구축하고 관련 제도를 모범적으로 운영하는 기업과 기관에 부여하는 제도다. 재인증은 근로기준 및 모성보호 관련 법규 준수 여부와 최고경영층 인터뷰, 제도 운영 실적에 대한 현장심사, 임직원 만족도 조사",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147878",
+    "date": "2026-12-09 10:25:52"
+  },
+  {
+    "source": "boannews",
+    "title": "비알인포텍-위트콘, AI 공공안전 기술제휴 “지역 맞춤형 자율관제로 국내외 시장 공략”",
+    "desc": "물리보안 분야 공공사업 선도기업 비알인포텍(대표 오상록)과 AI 공공안전 전문기업 위트콘(대표 이황기)이 1일 차세대 지능형 물리보안 및 AI 관제 솔루션 고도화와 국내외 시장 공동 진출을 위한 전략적 기술제휴 협약(MOU)을 체결했다.이번 협약은 비알인포텍의 공공 물리보안 인프라 구축 역량·조달 경쟁력에 위트콘의 국산 NPU 및 비전언어모델(VLM) 기반 AI 영상분석·고속검색 기술을 결합해 ‘보는 관제’에서 ‘찾아주고 대응을 지원하는 관제’로 전환하기 위해 추진됐다.양사는 기존 지자체 CCTV 관제가 지역별 특성을 반영하지 못한",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147862",
+    "date": "2026-12-09 10:25:09"
+  },
+  {
+    "source": "boannews",
+    "title": "조달청, 2027년 혁신제품 시범구매에 1130억원 투입",
+    "desc": "조달청(청장 백승보)이 인공지능(AI)과 로봇, 드론 등 첨단기술 제품의 공공시장 진입을 지원하기 위해 혁신제품 시범구매 및 실증사업을 확대한다.조달청은 2일 국회 본회의 의결을 거쳐 2027년도 예산이 올해보다 26.1% 증가한 3749억원으로 확정됐다고 밝혔다. 내년에는 혁신조달 강화와 공공조달 AI 전환, 공정한 조달시장 조성에 재정을 집중 투입한다.혁신제품 시범구매 예산은 올해보다 306억원 증가한 1130억원으로 확대됐다. 혁신조달은 정부가 기술혁신성이 뛰어난 제품의 첫 구매자가 돼 기업의 기술개발과 초기 판로 개척을 지원",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147865",
+    "date": "2026-12-09 10:24:13"
+  },
+  {
+    "source": "boannews",
+    "title": "시놀로지, 첫 온프레미스 오브젝트 스토리지 ‘GridStation GS3400’ 출시",
+    "desc": "시놀로지(Synology)가 AI 서비스의 본격 도입과 운영을 지원하는 차세대 스케일아웃 데이터 플랫폼 ‘GridStation GS3400’을 출시했다고 9일 밝혔다.시놀로지 최초의 온프레미스 오브젝트 스토리지 솔루션인 GS3400은 비정형 데이터를 파일과 오브젝트 방식으로 통합 관리해 AI 인프라의 데이터 처리 병목을 해소한다. 여러 시스템에 분산된 대용량 데이터를 단일 스토리지로 통합하고 하이브리드 클라우드 환경에서의 관리 부담을 줄여, 기업이 AI 서비스를 대규모로 운영하는 데 필요한 성능과 유연성, 안정성을 제공한다.GS34",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147866",
+    "date": "2026-12-09 10:23:19"
+  },
+  {
+    "source": "boannews",
+    "title": "중기부, 신안보 분야 혁신기업 100개사 선정해 최대 5년간 지원",
+    "desc": "중소벤처기업부(장관 이소영, 이하 중기부)가 신안보 분야 혁신 중소기업 100개사를 발굴해 최대 5년간 집중 육성한다. 중기부는 ‘2027년 신성장 분야 혁신기업 육성사업’을 공고하고 12월 7일부터 30일까지 참여기업을 모집한다고 밝혔다.이번 사업은 지난 8월 관계부처 합동으로 발표한 ‘신성장 분야 혁신기업 육성방안’의 후속 조치다. 분야별 선정 규모는 △신안보 100개사 △제약바이오 50개사 △기후테크 50개사 △K-소비재 100개사 등 총 300개사다.신안보 분야는 인공지능(AI)과 첨단로봇 등 혁신기술을 보유한 중소기업을 대",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147867",
+    "date": "2026-12-09 10:22:47"
+  },
+  {
+    "source": "boannews",
+    "title": "유니온바이오메트릭스, 학교 방문자 통합관리 솔루션 시범 운영",
+    "desc": "생체인식 AI 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 경기도 의왕시 소재 초등학교에 학교 방문자 통합관리 솔루션 ‘비짓 매니저’(Visit Manager)를 시범 공급해 운영 중이라고 9일 밝혔다.최근 학교 내 안전사고와 외부인 출입 관리 강화에 대한 관심이 높아지면서 관련 솔루션 도입 문의가 늘고 있다고 회사 측은 설명했다. 2025년 국회 교육위원회 소속 정을호 의원실이 전국 교육청으로부터 제출받은 자료에 따르면, 2021년부터 2025년 6월까지 전국 교내 외부인 침입은 1272건으로 집계됐다. 이에 따라 방문 예약",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147873",
+    "date": "2026-12-09 10:21:39"
+  },
+  {
+    "source": "boannews",
+    "title": "유니뷰, 한국 진출 10주년 맞아 AIoT 신사업 및 현지화 전략 발표",
+    "desc": "글로벌 AIoT 솔루션 전문기업 유니뷰(한국지사장 유키 공)가 7일 서울 여의도 페어몬트 앰배서더 서울 그랜드볼룸에서 ‘2026 유니뷰 코리아 서밋’(2026 UNIVIEW KOREA SUMMIT)을 개최했다.‘세상을 잇는 AI, 함께 여는 혁신’을 주제로 열린 이번 행사에는 유니뷰 본사 주요 경영진과 국내 고객 및 비즈니스 파트너들이 참석했다. 유니뷰는 한국 시장 진출 10주년을 맞아 그간의 사업 성과를 공유하고 최신 AI 영상보안 기술과 신규 사업 분야, 국내 시장 발전 전략을 발표했다.시먼 얜(Ximen Yan) 유니뷰 부사장",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147863",
+    "date": "2026-12-09 10:20:54"
+  },
+  {
+    "source": "boannews",
+    "title": " “에이전트 3개가 역할분담”... S2W, AI 모의해킹 플랫폼 ‘아트라’ 출시",
+    "desc": "에스투더블유(S2W, 대표 서상덕)가 16일 AI 기반 자율형 모의해킹 플랫폼 ‘아트라’를 정식 출시한다고 9일 밝혔다. AI 에이전트 3개가 각각 정찰, 공격, 검증 역할을 맡아 상시 점검한다. 아트라는 ‘공격의 기술을, 방어를 위해’(The Art of Hacking, Mastered for Defense)를 슬로건으로 내세운다. AI 에이전트를 활용해 고객사 외부 노출 자산 탐색부터 공격자 관점 침투 테스트와 결과 검증에 이르는 모의해킹 전 과정을 단일 플랫폼에서 수행한다.올 한 해 ‘아르텍스’(ARTEX), ‘사이버스트라이크",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147875",
+    "date": "2026-12-09 10:19:41"
+  },
+  {
+    "source": "boannews",
+    "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
+    "desc": "올리브영 개인정보 유출 인원 790명 중 실제 일반 고객은 45명(약 5.7%)이며, 나머지 745명(약 94.3%)은 시스템 권한 설정 오류로 노출된 협력사 직원 정보로 확인되었다. 외부 해킹이 아닌 내부 권한 관리 미흡에서 비롯된 사고로, 유출 규모가 작더라도 피해 당사자 개인에게는 이름·아이디·연락처 등이 노출된 심각한 위협이다. 기업은 엄격한 시스템 권한 통제로 유출을 막아야 하며, 개인은 유출된 연락처를 악용한 사칭 전화와 스미싱 문자의 출처 불명 링크를 클릭하지 않도록 각별한 경계심을 가져야 한다.",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147872",
+    "date": "2026-12-09 09:52:08"
+  },
+  {
+    "source": "boannews",
+    "title": "앤트로픽, 클로드 활용한 현행 암호 공격 연구 금지",
+    "desc": "앤트로픽이 AI 모델 클로드를 현행 암호 해독 연구에 쓰지 못하게 막았다. 앤트로픽은 8일(현지시각) 업데이트 기록에서 이용 정책을 고치고 사이버 보안 장치를 강화했다고 밝혔다. 최신 AI 모델의 수학 실력이 빠르게 좋아지는 데 따른 조치다. 지금 실제로 쓰는 암호를 깨는 기법 연구가 진척되지 않게 하겠다는 취지다.앤트로픽은 이날부터 클로드로 현행 암호를 깨는 기법을 새로 만들거나 고치는 일을 금지했다. 암호 안전성의 근거가 되는 수학 문제를 클로드로 푸는 일도 금지된다.앤트로픽은 보안 장치를 강화해 암호를 깨는 새 방법을 찾는 연",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147869",
+    "date": "2026-12-09 09:38:19"
+  },
+  {
+    "source": "boannews",
+    "title": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
+    "desc": "전자제품 및 반도체 3D 검사장비 전문기업 고영테크놀로지의 내부 데이터를 탈취했다는 랜섬웨어 그룹의 주장이 제기됐다. 공격자는 고영테크놀로지의 내부 기술자료 10.3GB, 총 828개 파일을 탈취했다며 회사를 협박하고 있다. 8일  취재를 종합하면 랜섬웨어 그룹 ‘에베레스트’(Everest)는 고영테크놀로지의 내부 기술자료 10.324GB 규모, 608개 하위 폴더에 걸쳐 828개 물리적 파일을 탈취했다고 주장했다. 이 가운데 실행 파일(EXE)은 54개로 약 5.803GB를 차지하며, PDF 문서는 186개다. 압축파일",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147859",
+    "date": "2026-12-09 08:20:00"
+  },
+  {
+    "source": "boannews",
+    "title": "조작 메일 열면 악성 코드 실행될 수도... 마이크로소프트 익스체인지 결함 악용 중",
+    "desc": "마이크로소프트의 기업용 이메일 서버 익스체인지 웹메일에서 공격에 쓰이는 결함이 나왔다. 정식 보안 업데이트가 아직 없어 관리자들은 완화 조치에 기대야 하는 상황이다.마이크로소프트는 6일(현지시각) 익스체인지 팀 블로그에서 웹메일인 아웃룩 웹 액세스(OWA)의 결함(CVE-2026-145693)을 공개하고 “악용이 탐지됐다”고 밝혔다. 더해커뉴스는 마이크로소프트가 피해 대상이나 업종, 지역을 밝히지 않았다고 짚었다.공격자는 조작한 이메일을 보낸다. 받는 사람이 OWA에서 이를 열고 특정 상호작용 조건이 맞으면 브라우저에서 임의의 자바",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147840",
+    "date": "2026-12-09 07:15:00"
+  },
+  {
+    "source": "thn",
     "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
     "desc": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git s",
     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
@@ -523,180 +698,5 @@
     "desc": "법원이 이상중 한국인터넷진흥원(KISA) 원장의 해임 처분 효력을 임시 정지했다. 해임 40일 만에 원장 지위를 회복하면서 내년 1월 만료되는 잔여 임기를 소화할 가능성이 커졌다.서울행정법원 행정13부는 7일 이상중 원장이 낸 해임처분 집행정지 신청을 인용했다. 이에 따라 지난 10월 28일 내려진 해임 효력은 본안소송 판결 선고일로부터 30일이 되는 날까지 멈춘다. 재판부는 해임이 집행되면 회복하기 어려운 손해가 우려되고 이를 막을 긴급한 필요성이 소명된다고 판단했다.이번 결정으로 류재철 충남대 교수의 원장 직무대행 체제도 조정이",
     "url": "https://www.boannews.com/news/articleView.html?idxno=147827",
     "date": "2026-12-07 17:59:01"
-  },
-  {
-    "source": "boannews",
-    "title": "개인정보보호법회 회장에 김도승 전북대 교수",
-    "desc": "김도승 전북대 법합적문대학원 교수가 개인정보보학회장을 연임한다. 개인정보보호법학회는 4일 서울 크레센도빌딩에서 개최된 2026년 정기총회에서 김도승 현 학회장을 제9대 회장으로 선출했다고 7일 밝혔다. 이에 따라 김 교수는 8-9대 개인정보보호법학회 회장을 연임하게 됐다. 임기는 2027년 2월 15일부터 2년 간이다.김 교수는 개인정보보호위원회 규제심사위원회 민간위원장, 개인정보분쟁조정위원회 위원, 국가인공지능전략위원회 공공AX분과 위원 및 법률TF 위원, 언론진흥기금관리위원회 위원으로 활동하고 있다. 전자정부추진위원회 위원, 대",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147826",
-    "date": "2026-12-07 17:47:58"
-  },
-  {
-    "source": "boannews",
-    "title": "‘화이트해커 총동문회’ 공식 출범... ‘화이트햇 송년의 밤’ 개최",
-    "desc": "차세대 보안을 책임질 화이트해커들이 모여 한 해를 돌아보는 행사를 가졌다. 인공지능(AI)을 악용한 침해 사고가 잇달아 발생하는 가운데, 해킹 징후를 사전 포착하고 조치할 수 있도록 지원하는 화이트해커들은 지속적으로 한국 보안의 미래를 지켜 나간다는 각오다. 한국인터넷진흥원(KISA)은 7일 서울 송파구 시그니엘 그랜드볼룸에서 ‘2026 화이트햇 송년의 밤’을 개최했다. 행사에선 ‘화이트해커 총동문회’의 공식 출범을 알리는 출범식이 열렸다. BoB 운영 기관이 이관된 만큼 기존 BoB 총동문회에서 화이트해커 총동문회로 새출발을 알리",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147824",
-    "date": "2026-12-07 17:22:25"
-  },
-  {
-    "source": "boannews",
-    "title": "LF몰, 외부 비인가 접근으로 개인정보 유출",
-    "desc": "온라인 쇼핑몰 LF몰에서 해킹으로 인한 회원 개인정보 유출 사고가 발생했다. LF몰은 4일 외부 비인가자가 개인정보 처리 시스템에 접근한 것을 확인했다고 7일 공지했다. 이에 따라 아이디와 암호화된 비밀번호, 이름, 생년월일, 휴대폰 번호, 성별, 이메일 주소 등 고객 개인정보가 유출됐다. 고객 약 15만3000명의 정보가 유출된 것으로 알려졌다. 사고는 4일 오후 2시경 발생했다. LF몰은 사고 인지 후 즉시 비인가 접근 경로를 차단하는 등 긴급 보안 조치를 하고, 개인정보보호위원회와 한국인터넷진흥원(KISA) 등 관계 당국에 신",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147825",
-    "date": "2026-12-07 17:03:12"
-  },
-  {
-    "source": "boannews",
-    "title": "파이오링크-망고부스트, ’AI 팩토리 보안’ 협력 나서",
-    "desc": "파이오링크(대표 조영철)와 망고부스트(대표 김장우)가 AI 인프라 보안 강화 및 공동 사업 확대에 나선다.양사는 고성능 AI 인프라와 네트워크·보안 기술 결합을 위한 업무협약(MOU)를 체결했다고 7일 밝혔다.최근 기업과 공공기관의 AI 도입이 확대되면서 고성능 인프라뿐만 아니라 이를 안전하고 안정적으로 운영하기 위한 네트워크·보안 기술의 중요성도 커지고 있다. 특히 데이터 보안과 데이터 주권, AI 운영 효율성 확보를 위해 온프레미스 및 프라이빗 클라우드 기반 AI 인프라에 대한 관심이 높아지고 있다. 이에 양사는 각자 기술과 사",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147823",
-    "date": "2026-12-07 16:41:22"
-  },
-  {
-    "source": "boannews",
-    "title": "9만명 유출 ‘굿닥’ 데이터, 다크웹 매물로?... 샘플 일부 실제로 확인 돼",
-    "desc": "최근 병원 예약 플랫폼 굿닥 이용자 9만여명의 개인정보가 유출된 가운데, 사고 6일 만에 다크웹 포럼에서 굿닥 데이터라고 주장하는 판매글이 게시됐다. 샘플 일부가 실제 데이터인 것으로 분석돼, 대량의 의료 데이터가 불법 유통되고 있을 가능성을 시사한다.7일 다크웹 포럼에는 ‘굿닥 데이터 580만 행’이라고 주장하는 판매 글이 게시돼 있다. 다만 이 데이터가 최근 있었던 굿닥 이용자 개인정보 유출 건과 관련된 것인지는 아직 확인되지 않았다.앞서 지난달 27일 오전 11시 17분 경 굿닥 예약관리 시스템에서 API 인증 취약점을 통한",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147822",
-    "date": "2026-12-07 16:17:03"
-  },
-  {
-    "source": "boannews",
-    "title": "KISIA, 전국 5개 권역 560개사에 보안 교육... 16개 보안기업 참여",
-    "desc": "한국정보보호산업협회(KISIA, 회장 김진수)는 국내 보안 기업 16개사와 협력해 전국 5개 권역(대구·서울·광주·부산·대전)을 순회하며 기업 정보보호최고책임자(CISO)를 대상으로 및 보안 교육을 제공했다. 560개 기업과 700명이 참여하고 기업상담회 686건의 성과를 냈다.KISIA는 5-9월 진행한 ‘2026년 지역 전략기업 및 대상 순회 보안교육’을 성황리에 마무리했다고 7일 밝혔다.과학기술정보통신부와 한국인터넷진흥원(KISA)이 주최하고 KISIA가 주관한 이번 사업은 급증하는 사이버 위협 속에서 지역 전략기업의 CISO",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147821",
-    "date": "2026-12-07 14:59:32"
-  },
-  {
-    "source": "boannews",
-    "title": "“중소중견기업 4개 중 1개 ‘보안 미흡’으로 계약상실”",
-    "desc": "중소중견기업 4개 중 하나가 IT 보안 요구사항을 충족하지 못해 고객사와 계약을 상실하는 불이익을 겪은 것으로 나타났다.7일 카스퍼스키(한국지사장 이효은)는 세계 중소중견기업의 ‘계약관련 보안요구사항 충족 현황 조사’ 결과를 발표했다.조사는 직원 수 50~499명 규모 기업의 IT 보안 전문가 및 사이버 보안 의사결정권자 2516명을 대상으로 이뤄졌다. 브라질, 멕시코, 콜롬비아, 아르헨티나, 칠레, 페루, 프랑스, 독일, 이탈리아, 스페인, 세르비아, 그리스, 러시아, 인도, 인도네시아, 말레이시아, 중국(홍콩 및 대만 제외),",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147820",
-    "date": "2026-12-07 14:37:44"
-  },
-  {
-    "source": "boannews",
-    "title": "엔텍디바이스코리아, 제63회 무역의 날 ‘300만불 수출의 탑’ 수상",
-    "desc": "반도체 솔루션 전문기업 엔텍디바이스코리아(대표 김현철)가 제63회 무역의 날을 맞아 ‘300만불 수출의 탑’을 수상했다고 밝혔다.수출의 탑은 정부와 한국무역협회가 해외시장 개척과 수출 증대에 기여한 기업에 매년 수여하는 포상이다. 엔텍디바이스코리아는 물리보안과 차량용 카메라 분야에서 축적한 반도체 공급 및 기술지원 역량을 기반으로 해외시장을 확대해 왔다.2009년 사업을 시작한 엔텍디바이스코리아는 이미지센서(CMOS Image Sensor)와 시스템반도체(SoC), 메모리반도체 등 영상처리 시스템 핵심 부품을 공급한다. 특히 CCT",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147819",
-    "date": "2026-12-07 14:28:06"
-  },
-  {
-    "source": "boannews",
-    "title": "인증 없이 비밀 정보 관리까지... CISA, 애저 API 관리 결함 악용 경고",
-    "desc": "미국 사이버보안·인프라보안청(CISA)이 마이크로소프트 클라우드 애저의 API 관리(Azure API Management) 서비스 결함 등 3건을 알려진 악용 취약점(KEV) 목록에 4일(현지시각) 추가했다. 연방기관은 7일까지 조치를 마쳐야 한다.더해커뉴스에 따르면 애저 API 관리 결함(CVE-2026-139934)은 권한 확인이 잘못된 문제다. 인증을 거치지 않은 원격 공격자가 조작한 요청을 클래식 등급 서비스에 보내면 비밀 정보 관리를 비롯한 관리자 작업을 마음대로 할 수 있다. 영향을 받는 것은 클래식 등급뿐이다. v2와",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147806",
-    "date": "2026-12-07 14:25:00"
-  },
-  {
-    "source": "boannews",
-    "title": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출",
-    "desc": "한국산업은행의 퇴직연금·뱅킹 사이트가 해킹돼 고객의 주민등록번호와 계좌번호 등 핵심 개인신용정보 13개 항목이 유출됐다. 산업은행은 불법접속 IP를 차단하고 피해 고객에게 개별 통지를 마쳤다. 금융당국에 보고된 유출 대상은 200여명 규모로 알려졌다한국산업은행은 7일 홈페이지 ‘개인신용정보 유출 안내문’을 통해 3일 오후 1시경 퇴직연금·뱅킹 사이트 해킹으로 고객 개인신용정보가 유출된 사실을 확인했다고 공지했다. 유출 대상 고객에겐 등록된 휴대전화번호로 개별 통지를 완료했다.이번 사고로 △성명 △나이 △주민등록번호 △은행고객번호 △",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147818",
-    "date": "2026-12-07 14:06:02"
-  },
-  {
-    "source": "boannews",
-    "title": "안랩, ‘2000만불 수출의 탑’·‘특별탑’ 동시 수상",
-    "desc": "인공지능(AI) 보안 플랫폼 기업 안랩(대표 강석균)이 ‘2000만불 수출의 탑’과 ‘특별탑’을 동시에 수상했다. 안랩은 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2000만불 수출의 탑’과 ‘ICT 부문 특별탑 서비스 탑’을 동시 수상했다고 7일 밝혔다. 무역의 날 기념식은 산업통상부가 주최하고 한국무역협회가 주관하는 행사로, 매년 해외 시장 개척과 수출 확대에 기여한 우수 기업을 선정해 포상한다. 올해는 2025년 7월 1일부터 2026년 6월 30일까지의 수출 실적을 기준으로 심사했다. 서비스 탑은 문화",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147817",
-    "date": "2026-12-07 13:58:35"
-  },
-  {
-    "source": "boannews",
-    "title": "포티넷, 미 NSA 권고 맞춰 PQC 8단계 전환 로드맵 공개",
-    "desc": "포티넷이 양자내성암호(PQC) 도입을 검토하는 기업을 위한 8단계 전환 로드맵을 제시했다.포티넷은 칼 윈저 최고정보보호책임자(CISO)가 기업 PQC 전환을 서둘러야 한다는 내용의 권고를 자사 공식 블로그에 공개했다고 7일 밝혔다. 앞서 미국 국가안보국(NSA)은 2일(현지시간) 국가안보시스템 소유자·운영자·공급업체에 PQC 즉시 전환을 권고했으며, 미국 사이버보안·인프라보안국(CISA)과 백악관 국가사이버국장실(ONCD)도 공동 성명에 동참했다.최근 앤트로픽이 키 교환과 전자서명을 위한 주요 PQC 표준인 ML-KEM과 ML-DS",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147816",
-    "date": "2026-12-07 13:48:20"
-  },
-  {
-    "source": "boannews",
-    "title": "LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건",
-    "desc": "LG CNS가 제공하는 가상 데스크톱 인프라(VDI)에 침해 의심 정황이 포착됐다. 추가 피해 확산 방지를 위해 시스템이 차단됐다. 7일 LG CNS는 자사가 운영하는 일부 LG 계열사 VDI 환경에서 사이버 침해 의심 정황이 확인됐다고 밝혔다. LG CNS는 추가 피해 가능성을 차단하기 위한 예방적 조치로 이들 시스템을 즉시 차단하고, 계열사 임직원들의 클라우드 PC 접속을 일시 중단했다. 보안업계 안팎에서는 LG그룹 계열사에서 VDI를 어떤 업무에 활용했는지에 따라 침해 범위가 달라질 수 있다고 보고 있다. 예컨대 VDI를 활용",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147815",
-    "date": "2026-12-07 13:38:40"
-  },
-  {
-    "source": "boannews",
-    "title": "설정 오류 엮어 순식간에 관리자 권한... FBI, AI 자동화 해킹 경보",
-    "desc": "미국 연방수사국(FBI)이 AI로 해킹 과정을 자동화한 공격을 경고하는 공익 경보(PSA)를 5일(현지시각) 냈다. FBI에 따르면 공격자들은 적어도 10월부터 이런 공격으로 정부와 법집행기관을 비롯해 세계 여러 기반시설 분야의 조직을 노렸다.FBI는 이런 AI를 ‘슈퍼 인텔리전스(SI)’라 부른다. 공격자들은 자율 침투 테스트 도구 아르텍스(ARTEX)를 비롯한 SI 도구를 무기로 삼아 정찰에서 데이터 유출에 이르는 침입 단계를 처리한다. FBI는 11월13일 아르텍스 개요를 담은 자료를 냈고 이번 경보를 이 자료와 함께 읽으라고",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147805",
-    "date": "2026-12-07 12:57:15"
-  },
-  {
-    "source": "boannews",
-    "title": "KISA, 민간 PQC 전환 가이드 공개한다... 암호자산 식별부터 지원",
-    "desc": "한국인터넷진흥원(KISA)이 양자컴퓨터 시대 암호 위협에 대비해 민간 기업의 ‘양자내성암호’(PQC) 전환 지원에 속도를 낸다. 위협이 현실화하기 전에 사내 암호자산을 식별하고 단계적 전환에 나설 자율 대응 기반을 넓힌다.김준섭 KISA 양자암호기술팀장은 “과학기술정보통신부와 함께 9일 ‘민간 양자내성암호 전환 가이드(초안)’와 ‘암호 알고리즘 및 키 길이 이용 안내서’ 개정본을 공개한다”고 말했다.지난해 3개에서 올해 5개 분야로 확대한 산업별 시범 전환 사업도 이어간다. 내년에도 5개 분야 안팎에서 시범 전환을 추진하고, 실무자",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147802",
-    "date": "2026-12-07 12:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "세이퍼존, MS ‘MIP’ 민감도 레이블 연동 문서보안 출시",
-    "desc": "세이퍼존이 마이크로소프트 ‘MIP’ 민감도 레이블을 연동한 문서보안 제품을 출시했다.세이퍼존은 자사 ‘세이퍼존(SaferZone) 올인원’에 마이크로소프트의 ‘MIP’(Microsoft Purview Information Protection)를 적용했다고 7일 밝혔다. MIP는 문서와 이메일에 보안 등급을 매겨 암호화하고 접근 권한을 통제하는 마이크로소프트 365 환경용 문서보안(DRM) 기술이다최근 팀즈·셰어포인트·원드라이브 등 원격 협업 환경이 넓어지면서 문서와 메일이 이동해도 권한과 암호화를 유지하는 보안 수요가 커졌다. 이에",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147813",
-    "date": "2026-12-07 11:44:53"
-  },
-  {
-    "source": "boannews",
-    "title": "LG엔솔, 해킹으로 전 생산 라인 ‘중지’... “개인정보 유출 가능성은 낮아”",
-    "desc": "LG에너지솔루션이 해킹 공격으로 인해 국내외 모든 생산 시설의 가동을 일시 중단했다. 추가 피해 확산을 막기 위한 조치다. LG에너지솔루션은 충북 오창 1·2공장을 비롯한 글로벌 전체 생산 사업장의 생산 활동을 중단했다고 7일 공시했다. 6일 새벽 외부 사이버 공격을 감지, 사고 발생 약 2시간30분 뒤 국내외 네트워크 시스템을 차단했다. 일각에선 이번 해킹 시도를 랜섬웨어 공격으로 보고 있다.네트워크 시스템 차단으로 임직원들 역시 내부 시스템에 접근할 수 없게 돼 세계 생산 시설도 멈춰섰다. 회사는 외부 사이버 공격 감지 후 2시",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147814",
-    "date": "2026-12-07 11:42:05"
-  },
-  {
-    "source": "boannews",
-    "title": "넥스텝, 육군 AI 기반 경계작전체계 라이다 기술 실증 완료",
-    "desc": "라이다(LiDAR) 기반 AI 기술 전문기업 넥스텝(대표 신현찬)은 육군본부 주도 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업을 완료했다고 밝혔다. 지난해 11월부터 수행한 이 사업에서 독자 3차원 공간 데이터 처리 기술과 군 특화 융합 AI 기술을 적용, 군이 요구한 기능과 성능을 충족하고 라이다 기술의 군 경계작전 적용 가능성을 입증했다.저출산에 따른 병역자원 감소로 우리 군은 병력 중심의 작전체계를 AI와 첨단기술을 활용한 유·무인 복합체계(MUM-T: Manned-Unmanned Teaming)로 전환하고 있다. 특히",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147812",
-    "date": "2026-12-07 11:15:09"
-  },
-  {
-    "source": "boannews",
-    "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
-    "desc": "NHN두레이에 이어 NHN클라우드에서 해킹에 따른 침해 사고가 발생했다. NHN클라우드는 7일 “당사가 운영 중인 클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생한 사실이 확인됐다”고 밝혔다. 지난달 29일 일부 엔비디아 그래픽 처리 장치(GPU) 드라이버 취약점을 통해 침입이 발생, 광주리전 컨테이너가 해킹 피해를 입었다. 현재까지 개인정보 유출은 확인되지 않았으나, 침해 대상 하이퍼바이저의 일부 고객 인스턴스가 외부 통신한 흔적이 확인됐다. NHN클라우드는 침해사실 인지 직후 침해 경로를",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147808",
-    "date": "2026-12-07 11:01:35"
-  },
-  {
-    "source": "boannews",
-    "title": "공소청 복지망 침해로 1만3927명 정보 유출... 검사 사칭 피싱 주의",
-    "desc": "공소청 직원용 외부 복지 사이트에서 비정상 접근이 발생해 전·현직 직원 1만3927명의 개인정보가 빠져나갔다. 내부 핵심 업무망과 분리된 영역에서 일어난 사고지만, 이름과 소속·직급 등이 노출되면서 검사 사칭 보이스피싱 같은 2차 범죄 악용 우려가 커졌다.공소청은 지난 4일 직원 전용 인터넷 포털 ‘복지징검다리’가 외부 침입을 받은 사실을 확인했다고 6일 밝혔다. 직원들의 연수시설이나 예식장 등 편의시설 예약 용도로 운영하는 이 사이트는 형사사법정보시스템(KICS) 등 내부 업무망과 분리돼 있다. 사건 처리 등 본연의 업무에는 지장",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147803",
-    "date": "2026-12-06 20:10:00"
-  },
-  {
-    "source": "boannews",
-    "title": "KISA, 내년 지역 중소기업 대상 ‘국산 AI-SECaaS’ 본격 보급",
-    "desc": "한국인터넷진흥원(KISA)이 인력과 예산이 부족한 지역 중소기업을 대상으로 내년부터 ‘국산 AI 보안서비스’(AI-SECaaS)를 본격 보급한다. 생성형 AI를 악용한 자동 침투 공격이 급증하자, 보안 전담 조직이 없는 중소기업의 방어 공백을 구독형 모델로 메운다는 구상이다.국산 AI-SECaaS는 기존 일반 구독형 보안서비스(SECaaS)를 대체해 국내 클라우드와 국산 보안 솔루션, 보안 특화 AI 모델을 결합한 체계다. 물리적 보안 장비를 지원해도 운영 인력과 지식이 없어 현장에서 방치되던 구조적 한계를 해소하기 위해 보안기업이",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147800",
-    "date": "2026-12-06 14:43:26"
-  },
-  {
-    "source": "thn",
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknes",
-    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "date": "2026-12-05T23:42:30"
-  },
-  {
-    "source": "thn",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools auto",
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "date": "2026-12-05T22:58:53"
-  },
-  {
-    "source": "thn",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will s",
-    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "date": "2026-12-05T16:47:01"
-  },
-  {
-    "source": "thn",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "desc": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods ",
-    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "date": "2026-12-05T16:46:48"
   }
 ]
