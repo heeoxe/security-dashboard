@@ -22,37 +22,51 @@
   },
   {
     "source": "cisa",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\n\n\nCVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp;\n\n\n\n\nCVE-2026-132165 Drupal Core Remote Code Execution Vulnerability&nbsp;\n",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "date": "Tue, 24 Nov 26 12:00:00 +0000"
+    "title": "Schneider Electric Oracle Java SE and OpenJDK",
+    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Danfoss AK-SM 8xxA Series",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges.\nThe following versions of Danfoss AK-SM 8xxA Series are affected:\n\nAK-SM8xxA &lt;=5.4.0 (CVE-2026-129713)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nDanfoss\nAK-SM8x",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-    "date": "Tue, 24 Nov 26 12:00:00 +0000"
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "AutomationDirect C-More EA9 Programming Software",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file.\nThe following versions of AutomationDirect C-More EA",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-    "date": "Tue, 24 Nov 26 12:00:00 +0000"
+    "title": "CISA Malcolm",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\n\nMalcolm &lt;=v26.10.0 (CVE-2026-11",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection item",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-    "date": "Tue, 24 Nov 26 12:00:00 +0000"
+    "title": "Siemens Industrial Edge",
+    "desc": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.\nTh",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
     "title": "Siemens Industrial Edge Management Pro/Virtual",
     "desc": "View CSAF\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Hitachi Energy RTU500 series CMU",
+    "desc": "View CSAF\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for informatio",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Mendix Runtime",
+    "desc": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
     "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
@@ -71,45 +85,17 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Mendix Runtime",
-    "desc": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+    "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.\nThe following versions of OFFIS DCMTK (DICOM Toolkit) (Update A) are affected:\n\nToolkit &gt;=3.5.4|&lt;=3.7.0 (CV",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "date": "Tue, 01 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Siemens Industrial Edge",
-    "desc": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.\nTh",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Schneider Electric Oracle Java SE and OpenJDK",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Desigo CC, Siveillance Control",
-    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Hitachi Energy RTU500 series CMU",
-    "desc": "View CSAF\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for informatio",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "CISA Malcolm",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\n\nMalcolm &lt;=v26.10.0 (CVE-2026-11",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+    "title": "Nextgen Healthcare Mirth Connect (Update A)",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.\nThe following versions of Nextgen Healthcare Mirth Connect (Update A) are affected:",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "date": "Tue, 01 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
@@ -120,38 +106,66 @@
   },
   {
     "source": "cisa",
-    "title": "Nextgen Healthcare Mirth Connect",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.\nThe following versions of Nextgen Healthcare Mirth Connect are affected:\n\nBridgeLin",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-    "date": "Tue, 01 Dec 26 12:00:00 +0000"
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;\nCVE-2026-105519 Microsoft Windows Improper Resolution of Path E",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.\nThe following versions of OFFIS DCMTK (DICOM Toolkit) are affected:\n\nToolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-1251",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-    "date": "Tue, 01 Dec 26 12:00:00 +0000"
+    "title": "Systerel S2OPC",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability may allow an attacker to forge a discovery entry.\nThe following versions of Systerel S2OPC are affected:\n\nS2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 6.5\nSysterel\nS2OPC\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nMissin",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "libumqtt",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.\nThe following versions of libumqtt are affected:\n\nlibumqtt &lt;=1.1.1 (CVE-2026-125132)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.6\nlibu",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-    "date": "Thu, 19 Nov 26 12:00:00 +0000"
+    "title": "Sunhillo Sureline",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.\nThe following versions of Sunhillo Sureline are affected:\n\nSureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Elecbrakes EB2, VM1, ELBC2000",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features.\nThe following versions of Elecbrakes EB2, VM1, ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-    "date": "Thu, 19 Nov 26 12:00:00 +0000"
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition.\nThe following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected:\n\nAWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Autonomy Logic OpenPLC Runtime",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created.\nThe following versions of Autonomy Logic OpenPLC Runtime are affected:\n\nOpenPLC Runtime &lt;=4.2.4 (CVE-2026-126088)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.1\nAutonomy Logic\n",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-    "date": "Thu, 19 Nov 26 12:00:00 +0000"
+    "title": "Dynon SkyView HDX EFIS",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product.\nThe following versions of Dynon SkyView HDX EFIS are affected:\n\nSkyView HDX SV-HDX1100 &lt;",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Sungrow Logger1000A",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.\nThe following versions of Sungrow Logger1000A are affected:\n\nLogger1000A\n\n\n\n\n\nCVSS\nVendor\nEquip",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.\nThe following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected:\n\nPowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004)\n\n\n\n\n\nCVSS\nVend",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials.\nThe following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected:\n\nTE7 Max &lt;=5.9.0,",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+    "desc": "Purpose\nCISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sen",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
@@ -162,13 +176,6 @@
   },
   {
     "source": "cisa",
-    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-    "desc": "Update December 8, 2026:\nCISA has updated this Alert to add additional resources on this activity.&nbsp;\nPurpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusio",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-    "date": "Mon, 30 Nov 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability\nCVE-2026-125160 TYPO3 CMS Informatio",
     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -176,10 +183,10 @@
   },
   {
     "source": "cisa",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability\n\n\n&nbsp;CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Request Forgery (SSRF) V",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "date": "Mon, 23 Nov 26 12:00:00 +0000"
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "desc": "Update December 8, 2026:\nCISA has updated this Alert to add additional resources on this activity.&nbsp;\nPurpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusio",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "date": "Mon, 30 Nov 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
@@ -197,17 +204,136 @@
   },
   {
     "source": "cisa",
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability\nCVE-2026-76466 Cisco Expressway Series Use of Hard-coded",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "date": "Fri, 20 Nov 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\n\n\n\nCVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability\n\n\n\n\nCVE-2026-80326 Ping Identity PingIDM Improper Pres",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 04 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "thn",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "desc": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authe",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "date": "2026-12-11T00:14:25"
+  },
+  {
+    "source": "boannews",
+    "title": "수원시, 보행자용 난간 287개소 안전감찰 실시",
+    "desc": "수원특례시(시장 이재준)가 보행자용 난간의 파손과 붕괴 등에 따른 안전사고를 예방하기 위해 12월 31일까지 관리 실태 안전감찰을 실시한다.수원시는 안전정책과장 등으로 구성된 감찰반을 통해 교량과 육교, 공원, 공공건축물 등에 설치된 보행자용 난간 287개소의 관리 실태를 점검한다.주요 감찰 사항은 △공원 난간 시설물 안전점검 시행 여부 △공공건축물 난간 규격 준수 여부 △도로 난간 파손 내용 기록관리 여부 등이다. 전체 감찰 대상에 대한 보행안전·편의증진 실태조사 시행 여부도 확인한다.관리부서별 난간 점검 및 보수 기록을 검토하고",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147942",
+    "date": "2026-12-11 13:01:40"
+  },
+  {
+    "source": "boannews",
+    "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+    "desc": "미국 국무부가 해외 근무 인력에게 돈을 보내는 시스템이 사이버 공격을 받았다고 확인했다. 각국 주재 미국 대사관이 주거비와 교통비, 급여를 지급할 때 쓰는 시스템이다.미국 방송 NBC는 최근 저녁 국무부 시스템 ‘시프츠(SHIFTS)’가 공격을 받아 2주 전 가동을 멈췄다고 처음 보도했다. 이어 국무부 대변인이 미국 보안 매체 더레코드(The Record)에 공격 사실을 확인했다. NBC는 시프츠에 국무부와 관계가 알려지지 않은 개인과 단체의 정보도 들어 있다고 짚었다. 해커가 노릴 만한 시스템이라는 설명이다.국무부 대변인은 시프츠",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147864",
+    "date": "2026-12-11 11:13:57"
+  },
+  {
+    "source": "boannews",
+    "title": "원주시, 생활폐기물 무단투기 단속용 CCTV 12곳 추가 설치",
+    "desc": "강원 원주시(시장 구자열)가 생활폐기물 무단투기를 예방하고 도시환경을 개선하기 위해 관내 12곳에 무단투기 단속용 CCTV를 추가 설치했다.시는 현장 조사를 통해 무단투기가 빈번하게 발생하는 지역을 파악하고 설치 대상지를 선정했다. 올해 상반기 두 차례에 걸쳐 CCTV 설치를 완료하면서 원주시가 운영하는 무단투기 단속용 CCTV 설치 장소는 총 149곳으로 늘었다.원주시는 확대된 CCTV 단속망을 활용해 무단투기 사각지대를 줄이는 한편 시민들이 지정된 장소와 시간에 폐기물을 배출할 수 있도록 지속적 계도와 단속을 병행할 계획이다.",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147932",
+    "date": "2026-12-11 11:03:00"
+  },
+  {
+    "source": "boannews",
+    "title": "넥스원소프트, KB국민카드에 통합인증 서비스 ‘넥스비싸인’ 공급",
+    "desc": "데이터플랫폼 서비스 전문기업 넥스원소프트(대표 최덕훈)가 KB국민카드에 통합인증 서비스 ‘넥스비싸인’을 공급했다고 10일 밝혔다.넥스비싸인은 간편인증과 전자서명, 본인확인, 재외국민 본인확인 등 다양한 인증 기능을 하나의 플랫폼에서 제공하는 통합인증 서비스다. 금융결제원 금융인증서와 네이버, 카카오, 토스, 신한은행 등 주요 민간인증서를 지원하며 인증서 관리와 정산 업무의 효율성을 높인다.KB국민카드는 넥스비싸인을 도입해 카드발급과 전자동의, 신용정보조회, 맞춤 카드서비스 등에 필요한 인증체계를 구축했다. 간편인증을 통한 고객 신원",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147936",
+    "date": "2026-12-11 11:02:09"
+  },
+  {
+    "source": "boannews",
+    "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+    "desc": "과학기술정보통신부(부총리 겸 장관 배경훈)는 LG CNS, LG 에너지솔루션, LG 전자 등 LG 계열사 침해사고 조사를 위한 민관합동조사단을 11일 구성했다.LG 계열사는 6일(LG CNS, LG에너지솔루션)에 이어 8일(LG전자) 침해사고를 신고했다. 과기정통부는 LG CNS 침해사고, LG에너지솔루션, LG전자에서 발생한 침해 사고가 관련성이 있는 것으로 파악하고 있다. 과기정통부와 한국인터넷진흥원(KISA, 원장 이상중)은 LG에 관련 자료 보전을 요구했다고 밝혔다. 이어 신속히 사고원인 및 피해 규모 등에 대한 조사를 진행",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147941",
+    "date": "2026-12-11 11:01:16"
+  },
+  {
+    "source": "boannews",
+    "title": "수원특례시, AI 기반 지능형 포트홀 탐지 플랫폼 구축... 데이터 중심 도로관리 전환",
+    "desc": "수원특례시(시장 이재준)가 인공지능(AI) 기술을 활용해 도로 위 노면 홈(포트홀)을 자동으로 탐지하고 보수 처리까지 통합 관리하는 지능형 도로관리 체계를 구축했다.수원시는 9일 시청 중회의실에서 ‘AI 기반 지능형 포트홀 탐지 플랫폼 구축 용역’ 완료 보고회를 열었다고 밝혔다. 과학기술정보통신부 ‘2026년 스마트빌리지 보급 및 확산사업’ 공모에 선정된 이번 사업은 무한정보기술과 이노뎁이 수행했으며, 기존 시민 신고와 현장 순찰 중심의 사후 관리에서 벗어나 선제적으로 위험을 발견하고 신속히 대응하기 위해 추진됐다.시는 고정형 CC",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147937",
+    "date": "2026-12-11 11:00:07"
+  },
+  {
+    "source": "boannews",
+    "title": "미국 사이버사령부 내부망 2곳 외국 세력에 뚫려... 국방부는 SW 개발 중단",
+    "desc": "외국 적대 세력이 미국 사이버사령부의 내부망 2곳에 침투한 것으로 드러났다. NBC뉴스는 10일(현지시각) 익명의 소식통 2명을 인용해 이같이 보도했다.사이버사령부는 국방부 전산망 방어와 사이버 작전을 맡는 군 조직이다. 배후 국가와 피해 내용은 아직 밝혀지지 않았다. 사이버사령부는 NBC 질의에 침입 여부를 직접 언급하지 않고 국방부 사이버방어사령부로 문의를 넘겼다. 사이버방어사령부는 다시 국방부에 문의하라고 답했다.국방부는 이와 별도로 소프트웨어 개발 업무도 중단했다. NBC는 전직 미국 관리와 사이버 보안 전문가를 인용해, 국",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147921",
+    "date": "2026-12-11 10:24:35"
+  },
+  {
+    "source": "boannews",
+    "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+    "desc": "북한 해킹 조직 ‘김수키(Kimsuky)’가 일본 기관을 노려 원격 제어 프로그램을 악용했다. 일본 컴퓨터긴급대응팀 조정센터(JPCERT/CC)는 10월 일본 기관을 노린 김수키의 공격을 관측하고 분석한 결과를 최근 공개했다.공격은 스피어피싱 이메일에서 시작됐다. 공격자는 발신자 정보를 위조한 이메일에 클라우드 저장 서비스의 압축 파일 링크를 넣었다. 압축 파일과 그 안의 바로가기(LNK) 파일엔 미중 정상회담이 들어간 일본어 파일명이 붙어 있었다. 공격자는 바로가기 파일에 PDF 아이콘을 달아 문서처럼 보이게 했다.감염은 여러 단",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
+    "date": "2026-12-11 09:53:07"
+  },
+  {
+    "source": "boannews",
+    "title": "여의시스템, ‘K-DEX 2026’서 국방 AI 컴퓨팅·네트워크 솔루션 공개",
+    "desc": "여의시스템(대표 성명기·성제현)이 8-11일 경기 고양 킨텍스 제2전시장에서 열린 ‘대한민국 국제 지상군 방산전시회’(K-DEX 2026)에 참가해 국방 분야에 특화된 AI 컴퓨팅 및 네트워크 솔루션을 선보였다.여의시스템은 ‘국방 현장을 연결하는 AI 하드웨어’를 주제로 엣지 AI 컴퓨터부터 관제 서버와 스토리지, 보안 기능을 갖춘 네트워크 스위치까지 국방 AI 인프라 구축에 필요한 장비를 전시했다.대표 제품으로는 현장에서 AI 연산을 수행할 수 있는 NPU·GPU 기반 ‘신코즈’(Cincoze) 러기드 컴퓨터 제품군을 소개했다.",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147931",
+    "date": "2026-12-11 09:49:36"
+  },
+  {
+    "source": "boannews",
+    "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
+    "desc": "영국 AI보안연구소(AISI)가 중국 베이징의 문샷AI(Moonshot AI)가 개발한 공개형 AI 모델 ‘키미 K3.1 프로’의 해킹 실력이 앤트로픽 ‘클로드 미토스 5’와 비슷하다는 시험 결과를 8일 발표했다. AISI는 이 수준에 이른 공개형 모델은 키미가 처음이라고 밝혔다. 공개형 모델은 누구나 받아 쓸 수 있어 직접 운영하거나 용도에 맞게 고치기 쉽다. 하지만 한번 풀리면 안전장치를 떼어 낼 수 있고 거둬들일 방법도 없다. AISI는 공개형 모델과 최첨단 비공개 모델의 격차가 얼마나 되는지 추적해 왔다. 7월엔 2025년",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
+    "date": "2026-12-11 08:25:19"
+  },
+  {
+    "source": "thn",
+    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "desc": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.\n\n\"An improper validation vulnerabi",
+    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "date": "2026-12-10T23:48:28"
+  },
+  {
+    "source": "thn",
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "desc": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s also a strange gap between what attackers are alr",
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "date": "2026-12-10T23:37:02"
+  },
+  {
+    "source": "thn",
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "desc": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses data that an attacker c",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+    "date": "2026-12-10T23:13:18"
+  },
+  {
+    "source": "thn",
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "desc": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.\n\nHis exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for ",
+    "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "date": "2026-12-10T21:53:21"
+  },
+  {
+    "source": "thn",
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "desc": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.\n\nThe vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "date": "2026-12-10T19:30:57"
+  },
+  {
+    "source": "thn",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.\n\nBut this time, it could be an attacker.\n\nHow would your team tell the difference?\n\nIn Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binar",
+    "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "date": "2026-12-10T16:49:29"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.\n\n\"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run d",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "date": "2026-12-10T16:15:54"
   },
   {
     "source": "thn",
@@ -236,6 +362,13 @@
     "desc": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS ",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
     "date": "2026-12-10T11:50:08"
+  },
+  {
+    "source": "boannews",
+    "title": "한국첨단안전산업협회, ‘2026 첨단안전산업인의 밤’ 통해 송년 네트워킹·시상식 개최",
+    "desc": "한국첨단안전산업협회(회장 이성진, 이하 협회)가 10일 서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스에서 ‘2026 첨단안전산업인의 밤’을 성황리에 개최했다.‘AI 대전환, 첨단안전산업의 새로운 미래를 열다’를 주제로 열린 이번 행사는 산업 발전에 기여한 기업과 유공자의 성과를 기리고 정부·공공기관과 산·학·연 관계자 간 협력을 확대하기 위해 마련됐다. 행사에서는 시상식과 함께 ‘Hi-Tech Safety Conference 2026’, ‘Hi-Tech Show 2026’이 연계 진행됐으며, ‘2027 첨단안전산업백서’ 발간회와 공",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147920",
+    "date": "2026-12-10 22:00:00"
   },
   {
     "source": "boannews",
@@ -565,138 +698,5 @@
     "desc": "물리보안 분야 공공사업 선도기업 비알인포텍(대표 오상록)과 AI 공공안전 전문기업 위트콘(대표 이황기)이 1일 차세대 지능형 물리보안 및 AI 관제 솔루션 고도화와 국내외 시장 공동 진출을 위한 전략적 기술제휴 협약(MOU)을 체결했다.이번 협약은 비알인포텍의 공공 물리보안 인프라 구축 역량·조달 경쟁력에 위트콘의 국산 NPU 및 비전언어모델(VLM) 기반 AI 영상분석·고속검색 기술을 결합해 ‘보는 관제’에서 ‘찾아주고 대응을 지원하는 관제’로 전환하기 위해 추진됐다.양사는 기존 지자체 CCTV 관제가 지역별 특성을 반영하지 못한",
     "url": "https://www.boannews.com/news/articleView.html?idxno=147862",
     "date": "2026-12-09 10:25:09"
-  },
-  {
-    "source": "boannews",
-    "title": "조달청, 2027년 혁신제품 시범구매에 1130억원 투입",
-    "desc": "조달청(청장 백승보)이 인공지능(AI)과 로봇, 드론 등 첨단기술 제품의 공공시장 진입을 지원하기 위해 혁신제품 시범구매 및 실증사업을 확대한다.조달청은 2일 국회 본회의 의결을 거쳐 2027년도 예산이 올해보다 26.1% 증가한 3749억원으로 확정됐다고 밝혔다. 내년에는 혁신조달 강화와 공공조달 AI 전환, 공정한 조달시장 조성에 재정을 집중 투입한다.혁신제품 시범구매 예산은 올해보다 306억원 증가한 1130억원으로 확대됐다. 혁신조달은 정부가 기술혁신성이 뛰어난 제품의 첫 구매자가 돼 기업의 기술개발과 초기 판로 개척을 지원",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147865",
-    "date": "2026-12-09 10:24:13"
-  },
-  {
-    "source": "boannews",
-    "title": "시놀로지, 첫 온프레미스 오브젝트 스토리지 ‘GridStation GS3400’ 출시",
-    "desc": "시놀로지(Synology)가 AI 서비스의 본격 도입과 운영을 지원하는 차세대 스케일아웃 데이터 플랫폼 ‘GridStation GS3400’을 출시했다고 9일 밝혔다.시놀로지 최초의 온프레미스 오브젝트 스토리지 솔루션인 GS3400은 비정형 데이터를 파일과 오브젝트 방식으로 통합 관리해 AI 인프라의 데이터 처리 병목을 해소한다. 여러 시스템에 분산된 대용량 데이터를 단일 스토리지로 통합하고 하이브리드 클라우드 환경에서의 관리 부담을 줄여, 기업이 AI 서비스를 대규모로 운영하는 데 필요한 성능과 유연성, 안정성을 제공한다.GS34",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147866",
-    "date": "2026-12-09 10:23:19"
-  },
-  {
-    "source": "boannews",
-    "title": "중기부, 신안보 분야 혁신기업 100개사 선정해 최대 5년간 지원",
-    "desc": "중소벤처기업부(장관 이소영, 이하 중기부)가 신안보 분야 혁신 중소기업 100개사를 발굴해 최대 5년간 집중 육성한다. 중기부는 ‘2027년 신성장 분야 혁신기업 육성사업’을 공고하고 12월 7일부터 30일까지 참여기업을 모집한다고 밝혔다.이번 사업은 지난 8월 관계부처 합동으로 발표한 ‘신성장 분야 혁신기업 육성방안’의 후속 조치다. 분야별 선정 규모는 △신안보 100개사 △제약바이오 50개사 △기후테크 50개사 △K-소비재 100개사 등 총 300개사다.신안보 분야는 인공지능(AI)과 첨단로봇 등 혁신기술을 보유한 중소기업을 대",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147867",
-    "date": "2026-12-09 10:22:47"
-  },
-  {
-    "source": "boannews",
-    "title": "유니온바이오메트릭스, 학교 방문자 통합관리 솔루션 시범 운영",
-    "desc": "생체인식 AI 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 경기도 의왕시 소재 초등학교에 학교 방문자 통합관리 솔루션 ‘비짓 매니저’(Visit Manager)를 시범 공급해 운영 중이라고 9일 밝혔다.최근 학교 내 안전사고와 외부인 출입 관리 강화에 대한 관심이 높아지면서 관련 솔루션 도입 문의가 늘고 있다고 회사 측은 설명했다. 2025년 국회 교육위원회 소속 정을호 의원실이 전국 교육청으로부터 제출받은 자료에 따르면, 2021년부터 2025년 6월까지 전국 교내 외부인 침입은 1272건으로 집계됐다. 이에 따라 방문 예약",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147873",
-    "date": "2026-12-09 10:21:39"
-  },
-  {
-    "source": "boannews",
-    "title": "유니뷰, 한국 진출 10주년 맞아 AIoT 신사업 및 현지화 전략 발표",
-    "desc": "글로벌 AIoT 솔루션 전문기업 유니뷰(한국지사장 유키 공)가 7일 서울 여의도 페어몬트 앰배서더 서울 그랜드볼룸에서 ‘2026 유니뷰 코리아 서밋’(2026 UNIVIEW KOREA SUMMIT)을 개최했다.‘세상을 잇는 AI, 함께 여는 혁신’을 주제로 열린 이번 행사에는 유니뷰 본사 주요 경영진과 국내 고객 및 비즈니스 파트너들이 참석했다. 유니뷰는 한국 시장 진출 10주년을 맞아 그간의 사업 성과를 공유하고 최신 AI 영상보안 기술과 신규 사업 분야, 국내 시장 발전 전략을 발표했다.시먼 얜(Ximen Yan) 유니뷰 부사장",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147863",
-    "date": "2026-12-09 10:20:54"
-  },
-  {
-    "source": "boannews",
-    "title": " “에이전트 3개가 역할분담”... S2W, AI 모의해킹 플랫폼 ‘아트라’ 출시",
-    "desc": "에스투더블유(S2W, 대표 서상덕)가 16일 AI 기반 자율형 모의해킹 플랫폼 ‘아트라’를 정식 출시한다고 9일 밝혔다. AI 에이전트 3개가 각각 정찰, 공격, 검증 역할을 맡아 상시 점검한다. 아트라는 ‘공격의 기술을, 방어를 위해’(The Art of Hacking, Mastered for Defense)를 슬로건으로 내세운다. AI 에이전트를 활용해 고객사 외부 노출 자산 탐색부터 공격자 관점 침투 테스트와 결과 검증에 이르는 모의해킹 전 과정을 단일 플랫폼에서 수행한다.올 한 해 ‘아르텍스’(ARTEX), ‘사이버스트라이크",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147875",
-    "date": "2026-12-09 10:19:41"
-  },
-  {
-    "source": "boannews",
-    "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
-    "desc": "올리브영 개인정보 유출 인원 790명 중 실제 일반 고객은 45명(약 5.7%)이며, 나머지 745명(약 94.3%)은 시스템 권한 설정 오류로 노출된 협력사 직원 정보로 확인되었다. 외부 해킹이 아닌 내부 권한 관리 미흡에서 비롯된 사고로, 유출 규모가 작더라도 피해 당사자 개인에게는 이름·아이디·연락처 등이 노출된 심각한 위협이다. 기업은 엄격한 시스템 권한 통제로 유출을 막아야 하며, 개인은 유출된 연락처를 악용한 사칭 전화와 스미싱 문자의 출처 불명 링크를 클릭하지 않도록 각별한 경계심을 가져야 한다.",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147872",
-    "date": "2026-12-09 09:52:08"
-  },
-  {
-    "source": "boannews",
-    "title": "앤트로픽, 클로드 활용한 현행 암호 공격 연구 금지",
-    "desc": "앤트로픽이 AI 모델 클로드를 현행 암호 해독 연구에 쓰지 못하게 막았다. 앤트로픽은 8일(현지시각) 업데이트 기록에서 이용 정책을 고치고 사이버 보안 장치를 강화했다고 밝혔다. 최신 AI 모델의 수학 실력이 빠르게 좋아지는 데 따른 조치다. 지금 실제로 쓰는 암호를 깨는 기법 연구가 진척되지 않게 하겠다는 취지다.앤트로픽은 이날부터 클로드로 현행 암호를 깨는 기법을 새로 만들거나 고치는 일을 금지했다. 암호 안전성의 근거가 되는 수학 문제를 클로드로 푸는 일도 금지된다.앤트로픽은 보안 장치를 강화해 암호를 깨는 새 방법을 찾는 연",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147869",
-    "date": "2026-12-09 09:38:19"
-  },
-  {
-    "source": "boannews",
-    "title": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
-    "desc": "전자제품 및 반도체 3D 검사장비 전문기업 고영테크놀로지의 내부 데이터를 탈취했다는 랜섬웨어 그룹의 주장이 제기됐다. 공격자는 고영테크놀로지의 내부 기술자료 10.3GB, 총 828개 파일을 탈취했다며 회사를 협박하고 있다. 8일  취재를 종합하면 랜섬웨어 그룹 ‘에베레스트’(Everest)는 고영테크놀로지의 내부 기술자료 10.324GB 규모, 608개 하위 폴더에 걸쳐 828개 물리적 파일을 탈취했다고 주장했다. 이 가운데 실행 파일(EXE)은 54개로 약 5.803GB를 차지하며, PDF 문서는 186개다. 압축파일",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147859",
-    "date": "2026-12-09 08:20:00"
-  },
-  {
-    "source": "boannews",
-    "title": "조작 메일 열면 악성 코드 실행될 수도... 마이크로소프트 익스체인지 결함 악용 중",
-    "desc": "마이크로소프트의 기업용 이메일 서버 익스체인지 웹메일에서 공격에 쓰이는 결함이 나왔다. 정식 보안 업데이트가 아직 없어 관리자들은 완화 조치에 기대야 하는 상황이다.마이크로소프트는 6일(현지시각) 익스체인지 팀 블로그에서 웹메일인 아웃룩 웹 액세스(OWA)의 결함(CVE-2026-145693)을 공개하고 “악용이 탐지됐다”고 밝혔다. 더해커뉴스는 마이크로소프트가 피해 대상이나 업종, 지역을 밝히지 않았다고 짚었다.공격자는 조작한 이메일을 보낸다. 받는 사람이 OWA에서 이를 열고 특정 상호작용 조건이 맞으면 브라우저에서 임의의 자바",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147840",
-    "date": "2026-12-09 07:15:00"
-  },
-  {
-    "source": "thn",
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "desc": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git s",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "date": "2026-12-08T22:11:03"
-  },
-  {
-    "source": "thn",
-    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "desc": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downlo",
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "date": "2026-12-08T19:01:48"
-  },
-  {
-    "source": "thn",
-    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "desc": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for susp",
-    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-    "date": "2026-12-08T18:20:20"
-  },
-  {
-    "source": "thn",
-    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "desc": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what",
-    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "date": "2026-12-08T17:09:46"
-  },
-  {
-    "source": "thn",
-    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the",
-    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-    "date": "2026-12-08T16:50:18"
-  },
-  {
-    "source": "thn",
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay ",
-    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "date": "2026-12-08T16:19:13"
-  },
-  {
-    "source": "thn",
-    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing c",
-    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "date": "2026-12-08T14:18:17"
-  },
-  {
-    "source": "thn",
-    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat ",
-    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "date": "2026-12-08T13:14:42"
-  },
-  {
-    "source": "thn",
-    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has b",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "date": "2026-12-08T11:40:57"
   }
 ]
