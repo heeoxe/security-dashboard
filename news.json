@@ -1,13 +1,6 @@
 [
   {
     "source": "cisa",
-    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability\nCVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability&nbsp;\nCVE-2025",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "date": "Wed, 25 Nov 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability\nCVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&nbsp;\nCVE-2026",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
@@ -29,23 +22,9 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Desigo CC, Siveillance Control",
-    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "CISA Malcolm",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\n\nMalcolm &lt;=v26.10.0 (CVE-2026-11",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Industrial Edge",
-    "desc": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.\nTh",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
     "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
@@ -64,13 +43,6 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Mendix Runtime",
-    "desc": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-    "date": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Siemens Mendix OIDC Provider",
     "desc": "View CSAF\nSummary\nMendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.\nThe following versions of Siemens Mendix OIDC Provid",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
@@ -81,6 +53,27 @@
     "title": "CEFALY Connected",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.\nThe following versions of CEFALY Connected are affected:\n\nConnected vers:all/* (CVE-2026-3414)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Mendix Runtime",
+    "desc": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+    "date": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Industrial Edge",
+    "desc": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.\nTh",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
     "date": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
@@ -162,9 +155,9 @@
   },
   {
     "source": "cisa",
-    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-    "desc": "Purpose\nCISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sen",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "desc": "Update December 11, 2026:\nCISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026.\nPurpose\nCISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework h",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
     "date": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
@@ -204,10 +197,80 @@
   },
   {
     "source": "cisa",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "desc": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actor",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "Fri, 11 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\n\n\n\nCVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability\n\n\n\n\nCVE-2026-80326 Ping Identity PingIDM Improper Pres",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 04 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "boannews",
+    "title": "미국 최소 17개 주 실업급여 시스템 공격받아... 사망자 명의 신청 몰려",
+    "desc": "미국 최소 17개 주의 실업급여 시스템이 6일 동안 잇따라 공격을 받았다. AP통신은 10일(현지시각) 피해 주의 한 관계자를 익명으로 인용해, 인공지능(AI)을 동원한 것으로 보이는 공격 탓에 최소 7개 주가 실업급여 사이트를 닫았다고 보도했다.공격은 4일 시작됐고, 미국 노동부는 9일 주정부들과 연 회의에서 이를 보고받았다. 피해 양상은 주마다 달랐다. 사망자 명의로 실업급여 신청이 몰렸고, 신청자의 이메일과 은행 계좌 정보를 바꾸는 사례도 이례적으로 많았다.9일 저녁엔 캔자스, 메릴랜드, 미주리, 뉴저지, 펜실베이니아, 사우스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147924",
+    "date": "2026-12-12 10:54:03"
+  },
+  {
+    "source": "boannews",
+    "title": "‘실업급여망 마비’ 美, 보안 비상... 트럼프 “연방 보안 전면 점검”",
+    "desc": "AI을 악용한 대규모 사이버 공격이 미국 전역의 공공 행정망과 주요 민간 기업을 강타하면서 연방정부와 주정부가 일제히 초비상 대응에 나섰다. 외신에 따르면 미국 메릴랜드주는 11일(현지시간) 주 실업보험 시스템(BEACON)을 비롯한 공공 전산망을 겨냥한 AI 기반 사이버 공격에 대응하기 위해 미국 50개 주 가운데 처음으로 사이버보안 관련 비상사태를 선포했다.메릴랜드주는 주정부 기관과 협력기관이 피해 경위를 조사하고 추가 보호 조치를 마칠 때까지 실업보험 시스템 운영을 전면 중단하기로 했다. 비상사태 선포에 따라 메릴랜드 주방위군",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147959",
+    "date": "2026-12-12 10:39:06"
+  },
+  {
+    "source": "boannews",
+    "title": "[배종찬의 보안 빅데이터] 해킹당한 내 개인정보는 과연 얼마짜리인가",
+    "desc": "디지털 전환이 가속화될수록 우리 일상의 기록은 편리함이라는 이름 뒤에 숨어 보이지 않는 어두운 그림자를 드리우고 있다. 한번 새어 나간 개인정보는 영구히 회수할 수 없는 족쇄가 되어 개인의 삶과 사회 전체의 신뢰를 뿌리째 흔드는 거대한 위협으로 되돌아온다. 올해 들어 인공지능(AI) 기술이 사이버 공격에 결합하면서 한국 사회의 개인정보 유출 사태가 한층 격화되고 있다.썸트렌드(SomeTrend) 빅데이터 연관어 분석(2026년 11월 3일~12월 2일)에서도 ‘다크웹’과 ‘개인정보유출’을 축으로 ‘해킹’, ‘해커’, ‘한국’, ‘한",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147879",
+    "date": "2026-12-12 10:39:00"
+  },
+  {
+    "source": "boannews",
+    "title": "“ 10대 국가전략기술 시설 보안 강화”... 국가안보실, 민관군 사이버안보 공동대응 회의",
+    "desc": "국가안보실이 10대 국가전략기술 관련 핵심 시설의 보안 태세를 재점검하고 차세대 암호체계 전환에 속도를 내기로 했다.국가안보실은 11일 김휘강 사이버안보비서관 주재로 ‘제11차 민·관·군 사이버안보 공동대응 회의’를 열고, 10대 국가전략기술 관련 주요 시설의 보안 수준을 높이기 위한 대응책을 협의했다.이번 조치는 전날 이재명 대통령이 수석보좌관회의에서 내린 지시에 따른 후속 조치다. 당시 이 대통령은 10대 국가전략기술과 연계된 시설 전반의 보안 관리 현황을 면밀히 살필 것을 당부한 바 있다.이 대통령은 수석보좌관회의 자리에서 발",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147958",
+    "date": "2026-12-12 10:21:44"
+  },
+  {
+    "source": "boannews",
+    "title": "강남언니, 시술 내역·사진도 유출... 7월에도 172만명 피해",
+    "desc": "미용·성형 정보 플랫폼 ‘강남언니’에서 지난 9월 알려진 해킹 사고 이전인 7월에도 동일한 수법의 개인정보 유출이 발생한 사실이 드러났다. 이름과 연락처는 물론 민감한 시술 내역과 사진까지 외부로 빠져나갔다.11일 강남언니 운영사 힐링페이퍼는 개인정보보호위원회의 9월 유출 사고 조사 과정에서 지난 7월 2~6일 사이 상담 내역 조회용 연동 기능(API)에 대한 비정상 외부 접근이 발생해 고객 정보가 유출된 사실을 확인했다고 밝혔다.이번 7월 사고로 피해를 본 이용자는 국내 약 125만명, 해외 약 47만명 등 총 172만명에 달한다",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147957",
+    "date": "2026-12-12 10:13:02"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "date": "2026-12-11T22:11:37"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severi",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "date": "2026-12-11T19:07:18"
+  },
+  {
+    "source": "thn",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "desc": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent,",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "date": "2026-12-11T18:10:00"
+  },
+  {
+    "source": "thn",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "desc": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "date": "2026-12-11T17:30:03"
   },
   {
     "source": "thn",
@@ -257,6 +320,13 @@
     "desc": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authe",
     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
     "date": "2026-12-11T00:14:25"
+  },
+  {
+    "source": "boannews",
+    "title": "[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼",
+    "desc": "10월 금융권은 패닉에 빠졌다. 신한은행과 KB국민은행, 하나은행 등 주요 시중 은행에서 AI 자동화 도구 ‘아르텍스’(ARTEX)를 이용한 공격으로 고객 및 직원 정보가 유출되는 사고가 잇달아 터졌다.공격은 단 몇일 사이 BNK부산은행과 예가람저축은행, 현대캐피탈 등 금융업권 전반으로 번졌다. 금융위원회는 16개 금융사에서 약 10만건의 개인정보가 새나간 것으로 파악했다.금융사 핵심 시스템이 아니라 대출 모집인을 위한 조회 사이트나 업무 지원 시스템 등 상대적으로 관심이 덜 한 외곽 시스템의 관리되지 않은 API를 노려 타격한 것",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147883",
+    "date": "2026-12-11 21:19:28"
   },
   {
     "source": "boannews",
@@ -628,75 +698,5 @@
     "desc": "95조9000억원 규모 국내 불법 도박 시장 중 70% 이상이 온라인에 몰려 있다. 온라인 불법 도박 시장 규모는 68조2000억원으로 추산된다. KAIST 사이버보안연구센터가 AI 기술을 활용, 온라인 불법 도박 사이트 일평균 탐지량을 3.8배 끌어올린 성과를 공개했다. KAIST 사이버보안연구센터는 강원랜드 건전문화팀과 함께 온라인 불법 도박과 기관 사칭을 추적하는 인공지능(AI) 탐지 체계 고도화 과제를 사실상 마무리하고, 9일 강원랜드에서 ‘AI 기반 불법 도박 탐지 시스템 고도화 기술 연구 개발’에 대한 중간보고회를 열었다",
     "url": "https://www.boannews.com/news/articleView.html?idxno=147885",
     "date": "2026-12-10 10:23:18"
-  },
-  {
-    "source": "boannews",
-    "title": "재생 버튼 한 번에 폰·PC 장악... 텔레그램 음성 메시지 결함 수정",
-    "desc": "메신저 텔레그램에서 음성 메시지를 재생하기만 해도 공격자가 스마트폰이나 PC를 원격으로 조종할 수 있는 결함이 공개됐다. 텔레그램은 제보를 확인하고 수정판을 배포했다.보안 기업 피어스오프(FearsOff) 공동창업자이자 최고기술책임자(CTO)인 키릴 피르소프(Kirill Firsov)는 최근 이 결함을 공개하고 엑스(X)에 시연 영상을 올렸다. 피르소프는 연구자 H4x0r.DZ와 함께 결함을 찾았고 공개하기 전에 기술 세부 정보를 모두 텔레그램 보안팀에 넘겼다고 밝혔다. 그는 추가 세부 정보도 공개할 예정이다.공격 방식은 단순하다.",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147831",
-    "date": "2026-12-10 09:29:16"
-  },
-  {
-    "source": "thn",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian sta",
-    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "date": "2026-12-09T22:58:54"
-  },
-  {
-    "source": "thn",
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "desc": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Deb",
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "date": "2026-12-09T20:24:01"
-  },
-  {
-    "source": "thn",
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "desc": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\n\nThe malware has",
-    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "date": "2026-12-09T19:57:04"
-  },
-  {
-    "source": "thn",
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "desc": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.\n\nThe escape worked in gVisor's default configu",
-    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "date": "2026-12-09T18:10:00"
-  },
-  {
-    "source": "thn",
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "desc": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less",
-    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "date": "2026-12-09T17:00:00"
-  },
-  {
-    "source": "thn",
-    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "desc": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micr",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-    "date": "2026-12-09T16:56:24"
-  },
-  {
-    "source": "thn",
-    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "desc": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plug",
-    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "date": "2026-12-09T16:37:42"
-  },
-  {
-    "source": "thn",
-    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, ",
-    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "date": "2026-12-09T12:34:21"
-  },
-  {
-    "source": "thn",
-    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesII",
-    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "date": "2026-12-09T12:12:54"
   }
 ]
