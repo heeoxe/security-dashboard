@@ -8,20 +8,6 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens WIBU CodeMeter Runtime",
-    "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Mitsubishi Electric GX Works3",
-    "desc": "View CSAF\nSummary\nA security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project fil",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Siemens Polarion",
     "desc": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following versions ",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -36,16 +22,16 @@
   },
   {
     "source": "cisa",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "title": "Siemens SIMATIC S7-1500",
+    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Siemens SIMATIC S7-1500",
-    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -64,9 +50,16 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens debsbom",
-    "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+    "title": "Advance Care IP Nurse Call System",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings.\nThe following versions of Advance Care IP Nurse Call System are affected:\n\nIP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700)\n\n\n\n\n\nC",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -74,20 +67,6 @@
     "title": "Schneider Electric PowerLogic Engineering Suite",
     "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Tecnomatix Plant Simulation",
-    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Advance Care IP Nurse Call System",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings.\nThe following versions of Advance Care IP Nurse Call System are affected:\n\nIP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700)\n\n\n\n\n\nC",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -123,6 +102,20 @@
     "title": "Siemens SCALANCE LPE9403 and LPE9423",
     "desc": "View CSAF\nSummary\nSCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet ",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens debsbom",
+    "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -197,6 +190,13 @@
   },
   {
     "source": "cisa",
+    "title": "LPD-MAX LPD-503",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\n\nLPD-503 vers:all/* (CVE-2026-123793)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "date": "Thu, 17 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "Oxford Instruments Imaris Viewer",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\n\nImaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)\n\n\n\n\n\nCVSS\nVendor\nEqui",
     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
@@ -204,10 +204,10 @@
   },
   {
     "source": "cisa",
-    "title": "LPD-MAX LPD-503",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\n\nLPD-503 vers:all/* (CVE-2026-123793)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-    "date": "Thu, 17 Dec 26 12:00:00 +0000"
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoi",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "date": "Fri, 18 Dec 26 12:00:00 +0000"
   },
   {
     "source": "boannews",
@@ -215,6 +215,20 @@
     "desc": "동성제약에서 고객 개인정보가 유출됐다. 사내 랜섬웨어 감염 사고를 조사하는 과정에서 드러났다. 동성제약은 보유한 고객 개인정보가 유출된 사실을 확인했다고 18일 피해자들에게 공지했다. 이 회사는 14일 사내 파일서버의 랜섬웨어 감염 사실을 확인했다. 이후 조사를 위해 로그를 분석하는 과정에서 약 8개월 전인 4월 21일경 외부에서 권한 없이 파일서버에 접속해 고객 개인정보가 포함된 파일을 내려받은 사실을 파악했다는 설명이다. 현재 정확한 침입 경로와 추가 피해 여부를 조사하고 있다.이번 사고로 이름과 전화번호, 안심번호, 이메일,",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148110",
     "date": "2026-12-19 00:46:13"
+  },
+  {
+    "source": "thn",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually map",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "date": "2026-12-18T23:15:31"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "date": "2026-12-18T23:14:35"
   },
   {
     "source": "thn",
@@ -684,19 +698,5 @@
     "desc": "6G 통신과 AI, 양자 기술의 물결 속에서 모바일 보안의 미래를 대비하기 위해 글로벌 산학연 전문가들이 모였다. 제10회 모바일인터넷보안 국제학술대회( MobiSec 2026: The 10th KIISC International Conference on Mobile Internet Security)가 15-17일 대만 타이중에서 열렸다.한국정보보호학회가 주최하고 한국전자통신연구원(ETRI), 한국정보보호학회 6G보안연구회, 대만 동해대학교 및 아시아대학교가 공동 주관한 이번 대회엔 국내외 산학연 관계자 350명 이상이 온오프라인",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148066",
     "date": "2026-12-17 11:21:37"
-  },
-  {
-    "source": "boannews",
-    "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한 획득",
-    "desc": "윈스테크넷(대표 김보연)과 자회사 딥포인트가 글로벌 인공지능(AI) 기업 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과하면서 고성능 AI 활용 기반을 확보했다. 윈스테크넷과 AI 위협탐지·대응 전문기업 자회사 딥포인트는 앤트로픽 CVP 심사를 통과했다고 17일 밝혔다. CVP는 앤트로픽이 사이버보안 분야의 전문성과 활용 목적 등을 검토해 관련 조직에 고도화된 AI 모델의 활용 권한을 부여하는 프로그램이다. 이번 심사를 통해 윈스테크넷은 레드팀 권한을, 딥포인트는 디펜스 권한을 각각 획득했다. 윈스테크넷은 이번 CVP 권한",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148063",
-    "date": "2026-12-17 10:57:34"
-  },
-  {
-    "source": "boannews",
-    "title": "990억원 투입... 2029년 국산 양자컴퓨터 내놓는다",
-    "desc": "2029년 국산 양자 컴퓨터 제조를 위한 990억원 규모 민관 프로젝트가 막을 올렸다. 과학기술정보통신부는 17일 서울 반얀트리호텔에서 ‘7대 시드(SEED)’ 양자 산업계 간담회를 열고 ‘국산 양자컴퓨터 그랜드 제조챌린지’ 시행 계획을 밝혔다. 정부가 지난해 국가 미래 먹거리 창출을 위해 발표한 ‘7대 SEED’ 분야 중 하나인 양자 분야에서 기술 산업화와 민관 협력을 촉진한다는 방침이다. 국산 양자컴퓨터 그랜드 제조챌린지는 국내 기업이 주도하는 국내외 협력 컨소시엄을 통해 풀스택 양자컴퓨터 완제품을 개발 및 제조하는 사업이다.",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148064",
-    "date": "2026-12-17 10:53:12"
   }
 ]
