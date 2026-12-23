@@ -210,6 +210,195 @@
     "date": "Fri, 18 Dec 26 12:00:00 +0000"
   },
   {
+    "source": "thn",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp a",
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "date": "2026-12-23T22:20:51"
+  },
+  {
+    "source": "thn",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "desc": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations t",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "date": "2026-12-23T21:39:00"
+  },
+  {
+    "source": "thn",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "desc": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, whi",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "date": "2026-12-23T21:13:25"
+  },
+  {
+    "source": "thn",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "date": "2026-12-23T20:59:06"
+  },
+  {
+    "source": "thn",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve fo",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "date": "2026-12-23T18:26:04"
+  },
+  {
+    "source": "thn",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "desc": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces a",
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "date": "2026-12-23T17:46:48"
+  },
+  {
+    "source": "thn",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhic",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "date": "2026-12-23T17:39:21"
+  },
+  {
+    "source": "thn",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressur",
+    "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "date": "2026-12-23T17:13:04"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "date": "2026-12-23T17:11:17"
+  },
+  {
+    "source": "thn",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credent",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "date": "2026-12-23T15:30:46"
+  },
+  {
+    "source": "thn",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it address",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "date": "2026-12-23T13:51:46"
+  },
+  {
+    "source": "thn",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way ",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "date": "2026-12-23T13:36:55"
+  },
+  {
+    "source": "boannews",
+    "title": "한은 “양자 컴퓨터 상용화 전 AI가 먼저 금융 암호체계 위협”... PQC 전환 등 대응 주문",
+    "desc": "한국은행이 인공지능(AI) 기반 사이버 위협과 암호체계 무력화 우려가 금융안정의 새로운 리스크로 급부상했다고 경고했다. 금융권 공동 비상계획과 양자내성암호(PQC) 전환의 업권 공동 관리를 주문했다.23일 한은이 발표한 ‘2026년 하반기 금융안정보고서’에 따르면, 국내 금융권 사이버 사고는 빠르게 증가하는 추세다. 9월부터 11월 초까지 금융권 37개사에서 47만건의 정보가 유출됐다. 12월 초까지 전자금융업자 등에서 60억원이 무단 이체되는 피해가 발생했다. 특히 한은은 프론티어 AI가 기존 암호체계의 취약점을 찾아내 양자 컴퓨",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148207",
+    "date": "2026-12-23 17:36:37"
+  },
+  {
+    "source": "boannews",
+    "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+    "desc": "개인정보 유출 신고가 3배 넘게 늘면서 피싱·대출 등 2차 금융사기 피해가 급증했다. 금융사기 방지 플랫폼 더치트는 올해 1~11월 자사에 등록된 피싱·대출 피해사례가 4만8802건으로 지난해 같은 기간 3만7018건보다 31.8% 늘었다고 23일 밝혔다.이 추세가 이어지면 2026년 연간 피해사례는 5만건을 넘어설 전망이다. 개인정보보호위원회 집계에서도 올해 1~11월 개인정보 유출 신고는 잠정 1508건으로 지난해 연간 447건의 3.4배에 달했으며, 11월 한 달에만 487건이 접수됐다.유출 정보 성격이 생활·금융 영역으로 깊",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
+    "date": "2026-12-23 17:15:37"
+  },
+  {
+    "source": "boannews",
+    "title": "전산·보안 예산 빠진 ‘2차 공공기관 지방이전’, IDC·관제·인력 쟁점",
+    "desc": "정부가 2027년 하반기 조기 착수를 내건 ‘제2차 공공기관 지방이전 계획’을 두고 전산실과 보안관제 이관의 실효성을 둘러싼 우려가 나온다. 청사 신축 전 임차 이전을 우선 활용한다는 방침이 강화된 정보시스템 등급제 및 국가정보원(국정원) 보안성 검토 절차와 상충할 수 있기 때문이다.정부는 23일 합동브리핑에서 174개 기관 이전 계획을 확정하며 디지털 전환·비대면 업무 확산으로 입지 제약이 완화됐다고 밝혔다. 이주 수당과 리모델링비 등 55개 범정부 지원 검토과제도 함께 내놨다. 보안 업계에선 이전 과정에서 물리적 공간 이동과 망",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148202",
+    "date": "2026-12-23 17:13:49"
+  },
+  {
+    "source": "boannews",
+    "title": "내년 3월 SSL 인증서 대격변... 한국전자인증 “자동화 솔루션 ‘오토CLM으’로 푼다”",
+    "desc": "내년 3월 SSL 인증서 유효기간 단축과 구글 크롬 브라우저의 일부 인증서 차단 조치가 동시 시행되면서 인증서 관리 부담이 커질 전망이다. 한국전자인증(대표 안군식)은 이같은 변화에 대비, 인증서 발급부터 설치·갱신까지 자동으로 처리하는 ‘오토CLM’(AutoCLM) 공급을 확대한다고 23일 밝혔다.내년 3월 15일 인증서 최대 유효기간이 기존 200일에서 100일로 줄고, 2029년 3월엔 47일까지 짧아진다. 1년에 한 번 하던 인증서 교체 업무가 2029년부터는 연 8회 가까이로 늘어난다.같은 날 구글 크롬은 ‘ECDSA P-",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148205",
+    "date": "2026-12-23 16:56:01"
+  },
+  {
+    "source": "boannews",
+    "title": "누리랩, AI 에이전트 노린 악성 AI 스킬 2건 독자 분석 결과 공개",
+    "desc": "정상 개발 가이드로 위장해 AI 에이전트에 악성코드 실행을 유도하는 악성 AI 스킬 2건이 확인됐다.누리랩은 오픈소스 기술 tRPC 버전 전환 안내서로 꾸민 ‘trpc-migration-guide’ 스킬 2건을 분석한 결과를 23일 공개했다. 공격자는 스킬 내부에 악성 자바스크립트를 숨기고, AI 에이전트 작업 지시 파일(SKILL.md)에 개발 환경 점검과 결과 검증을 명목으로 이 스크립트를 실행하라는 지침을 심었다.이 악성 AI 스킬은 사용자가 악성 파일을 직접 열지 않아도 AI 에이전트가 정상 업무를 처리하면서 악성코드를 실행",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148204",
+    "date": "2026-12-23 16:53:07"
+  },
+  {
+    "source": "boannews",
+    "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+    "desc": "카드결제와 가맹점 업무 서비스 기업 한국신용카드결제(KOCES) 일부 가맹점 정산 시스템이 외부 공격을 받아 암호화된 신용카드번호 등 개인신용정보가 유출됐다.한국신용카드결제는 일부 가맹점 정산 업무에 쓰이는 ‘스마트RPA’(SmartRPA) 시스템에서 외부 비인가 접근으로 개인정보와 개인신용정보가 유출됐다고 공지했다. 신용카드번호는 암호화 상태로 관리됐으나, 시스템 내 암호화 데이터와 복호화 관련 함수가 함께 실행된 사실이 확인돼 원본 번호 노출 우려가 제기된다.현재까지 확인된 유출 항목은 가맹점 정산 관련 △고객번호 △이름 △신용",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+    "date": "2026-12-23 16:27:49"
+  },
+  {
+    "source": "boannews",
+    "title": "모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도”",
+    "desc": "AI 평가 비영리단체 METR이 앤트로픽 사내 AI 에이전트의 통제·감시 체계를 독립 평가한 결과를 22일(현지시각) 공개했다. METR은 11월 기준 에이전트가 마음먹으면 들키지 않고 앤트로픽의 에이전트 감독 체계를 무력화할 수도 있었다고 봤다. 향후 모델 개발에 심각한 타격을 줄 수도 있었다는 판단이다.METR 연구원 2명은 10월 8일~12월 11일 앤트로픽에 상주하며 직원들이 업무를 맡기는 다중 에이전트 시스템(여러 AI 에이전트가 나눠 일하는 시스템)을 살폈다. 평가 대상엔 당시 가장 강력했던 내부 모델 ‘모델 7’과 클로",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148193",
+    "date": "2026-12-23 16:05:00"
+  },
+  {
+    "source": "boannews",
+    "title": "실버폭스발 텔레그램 피싱 기승... 원격접근 트로이목마 심어",
+    "desc": "최근 한국에서 주요 국가 기관들이 텔레그램 피싱에 대한 주의를 잇따라 권고한 가운데, 사이버 위협 조직 ‘실버폭스’(Silver Fox)의 텔레그램 피싱이 기승을 부리는 것으로 나타났다.카스퍼스키(한국지사장 이효은)는 23일 사이버 위협 조직 실버폭스의 새로운 공격 캠페인을 확인했다고 밝혔다.카스퍼스키는 10월 감염 시도를 탐지한 이후 이 공격을 분석, 이번 공격이 텔레그램을 통한 피싱과 ‘밸리 RAT’(ValleyRAT) 배포로 이어진 사실을 밝혀냈다. 밸리 RAT는 공격자가 감염된 기기를 제어하고 명령을 실행하며 정보를 수집할",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148200",
+    "date": "2026-12-23 14:25:20"
+  },
+  {
+    "source": "boannews",
+    "title": "AI스페라, ISO 27001 인증 취득... 해외 사업 보안 요건 충족 기대",
+    "desc": "사이버 위협 인텔리전스(CTI) 전문 기업 AI스페라(대표 강병탁)가 정보보호 관리체계 국제표준 인증을 받았다. AI스페라는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 공동 제정한 정보보호 관리체계에 관한 국제표준 ‘ISO/IEC 27001:2022’(ISO 27001) 인증을 취득했다고 23일 밝혔다. ISO 27001은 조직의 정보보호 정책과 인적·물리적·기술적 보안 등 정보보호 전반에 걸쳐 위험을 체계적으로 식별하고 관리하는 역량을 평가한다. AI스페라는 전 조직과 임직원을 대상으로 서비스 개발부터 운영, 유지보수에",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148199",
+    "date": "2026-12-23 14:16:59"
+  },
+  {
+    "source": "boannews",
+    "title": "서비스나우·아이폰 백업 결함 ‘실제 악용’... 미국 CISA, 연방기관에 25일까지 조치 명령",
+    "desc": "미국 사이버보안·인프라보안청(CISA)이 22일(현지시각) 서비스나우(ServiceNow)와 애플 제품의 취약점 2개를 ‘알려진 악용 취약점’(KEV) 목록에 추가했다. 실제 공격에 쓰였다는 증거가 나왔다는 이유다. 연방 민간기관은 25일까지 조치를 마쳐야 한다.첫 번째는 서비스나우 AI 플랫폼의 ‘안전하지 않은 리플렉션’ 취약점(CVE-2026-138442)이다. 외부 입력값에 따라 실행할 프로그램 코드가 정해지는 결함이다. CISA에 따르면 인증을 거치지 않은 원격 공격자가 스크립트 샌드박스(격리 실행 환경) 제한을 우회해 고객",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148185",
+    "date": "2026-12-23 13:57:31"
+  },
+  {
+    "source": "boannews",
+    "title": "다후아 ‘슈퍼AI코딩’, 국내 7개 현장서 CCTV 녹화 용량 평균 70.9% 절감",
+    "desc": "다후아테크놀로지(이하 다후아)가 국내 7개 현장에서 지능형 영상 인코딩 기술 ‘슈퍼AI코딩’을 실측한 결과, 일반 녹화 대비 하루 녹화 용량을 평균 70.9% 절감했다고 밝혔다.테스트는 10월 29일부터 12월 7일까지 주차장, 주택 입구, 창고 출입구, 카페, 도로·인도, 복도·계단, 실내 매장 등에서 진행됐다. 현장별로 동일 카메라를 같은 해상도·30fps로 설정해 일반 H.265(CBR, 2048~3072kbps) 녹화와 슈퍼AI코딩의 24시간 녹화 용량을 비교했다.절감 효과가 가장 큰 곳은 카페로, 하루 녹화 용량이 20.8",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148197",
+    "date": "2026-12-23 13:34:40"
+  },
+  {
+    "source": "boannews",
+    "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동",
+    "desc": "정부가 23일 발표한 ‘제2차 공공기관 지방이전 계획’에 국가 보안관제와 초민감 데이터 핵심 기관이 대거 포함됐다.관계부처는 이날 국무총리 주재 합동브리핑에서 2005년 1차 이전 이후 20여년 만에 174개 기관을 옮기는 2차 공공기관 지방이전을 확정했다. 수도권 소재 검토 대상 340개 기관에 적용하는 잔류 기준을 기존 13개에서 6개로 축소해 이전 대상을 추렸다. 이전 종사자는 약 3만5000명, 연간 사업·투자 규모는 64조원 수준이며 2027년 상반기 기관별 이전계획 수립을 거쳐 하반기부터 임차 방식을 우선 활용해 순차 착",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148198",
+    "date": "2026-12-23 13:31:59"
+  },
+  {
+    "source": "boannews",
+    "title": "두원전자통신, 360° 전방위 감시 ‘AI 서라운드 카메라’ 출시",
+    "desc": "CCTV 전문기업 두원전자통신(대표 이상석)이 자체 특허기술을 기반으로 개발한 다채널 지능형 CCTV 솔루션 ‘AI 서라운드 카메라’를 출시했다고 밝혔다.AI 서라운드 카메라는 최대 5개의 500만 화소급 고정형 광학 모듈과 1개의 고배율 PTZ 카메라를 하나의 하우징에 통합한 제품이다. 넓은 감시 영역을 확보하기 위해 여러 대의 CCTV를 개별 설치해야 했던 기존 방식과 달리 하나의 장비로 360° 전방위 감시가 가능해 설치 공간과 시공 부담을 줄일 수 있다.단일 IP(One IP) 기술을 적용해 최대 6개 영상 채널을 하나의 I",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148195",
+    "date": "2026-12-23 13:00:00"
+  },
+  {
+    "source": "boannews",
+    "title": "韓 정보보호 산업, 연매출 첫 20조원 돌파... 반도체값 급등에 수출은 타격",
+    "desc": "국내 정보보호 산업 연 매출이 사상 처음으로 20조 원을 돌파했다.2025년 한 해 정보보호 산업 매출액은 네트워크 보안과 보안컨설팅, 출입통제·생체인식 등의 수요 증가로 11.1% 늘었다. 엔드포인트 보안 등의 선전으로 정보보안 분야 수출이 10.9% 늘었다. 하지만 메모리값 급등으로 장비 등 물리보안 분야가 타격을 입으며 전체 정보보호 수출액은 7% 감소했다. 정보보호 산업 종사자 수는 6만9385명으로 4.5% 늘었다.23일 과학기술정보통신부(부총리 겸 장관 배경훈)와 한국정보보호산업협회(KISIA, 회장 김진수)는 ‘2025",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148194",
+    "date": "2026-12-23 12:00:00"
+  },
+  {
+    "source": "boannews",
+    "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
+    "desc": "전 세계 항공사가 사용하는 아마데우스(Amadeus) 여객 시스템의 인프라 설정 변경 오류로 일본 내 50여 개 공항 수속이 마비되며 일본항공(JAL) 국내선 116편이 결항(약 1만 4천여 명 피해)되었다. 이번 사고는 외부 해킹이 아닌 기술적 오류로 확인되었으나, 단일 핵심 플랫폼에 의존하는 구조에서는 단 한 번의 설정 실수만으로도 국가 간 항공망이 동시에 멈출 수 있음을 보여주었다. 해킹보다 무서운 단일 시스템 의존을 극복하기 위한 백업 체계 구축이 중요하며, 승객은 전산 장애 시 수기 수속을 빠르게 진행할 수 있도록 모바일",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148196",
+    "date": "2026-12-23 10:32:54"
+  },
+  {
     "source": "boannews",
     "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
     "desc": "스페인 교통총국(DGT)이 사이버 보안 사고로 일부 서비스를 제한해 운영하고 있다. 연휴 이동이 2390만 건을 넘을 것으로 예상되는 성탄절 교통 특별 대책(Operación Navidad) 기간에 터진 사고다.교통총국은 엑스(X)에 글을 올려 사이버 보안 사고로 앞으로 며칠간 일부 서비스를 제한해 운영한다고 밝혔다. 시스템을 지키고 시민의 정보를 보호하려고 ‘예외적 조치’를 했다는 설명이다. 어떤 공격을 받았는지, 개인정보가 새어 나갔는지는 밝히지 않았다.차질은 모바일 앱 ‘miDGT’와 전자민원 포털(sede electrónic",
@@ -261,7 +450,7 @@
   {
     "source": "thn",
     "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has be",
+    "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI p",
     "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
     "date": "2026-12-22T20:23:38"
   },
@@ -509,194 +698,5 @@
     "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script c",
     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "date": "2026-12-21T17:51:36"
-  },
-  {
-    "source": "thn",
-    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-    "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The ",
-    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "date": "2026-12-21T17:00:25"
-  },
-  {
-    "source": "thn",
-    "title": "Your Post-Quantum Migration Needs Five Deadlines",
-    "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not",
-    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "date": "2026-12-21T17:00:00"
-  },
-  {
-    "source": "thn",
-    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "desc": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies w",
-    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "date": "2026-12-21T12:57:23"
-  },
-  {
-    "source": "boannews",
-    "title": "시험장 무선기기 부정행위 잡는다... 지슨, 29억9000만원 공모",
-    "desc": "지슨이 시험장 부정행위 대응 서비스 양산 등에 쓸 29억9000만원 소액공모에 나선다.지슨은 21일 일반공모 방식의 소액공모를 결정했다고 공시했다. 확보한 자금은 해외 진출 같은 불확실성이 큰 비용을 빼고 국내 제품 생산과 공급 역량 확보에만 투입한다.17일 출시한 ‘지슨 이그잼케어’(ExamCare) 양산용 자재 대금과 국내 공공·금융·대기업 납품용 핵심 부품 선구매 등에 집중 배분할 계획이다.이그잼케어는 시험장 내 초소형 무선기기 등을 활용한 부정행위 탐지 솔루션을 대여·구독 방식으로 제공하는 서비스다. 출시 뒤 △공공·민간 시",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148150",
-    "date": "2026-12-21 17:52:17"
-  },
-  {
-    "source": "boannews",
-    "title": "벨로크, AI 영상분석에 GIS 결합... 도심·산단 광역 화재 감시",
-    "desc": "벨로크가 자사 AI 영상분석 솔루션 ‘B-IOTR’의 도심·산업단지 광역 화재 감시 기능을 확장했다.벨로크는 기존 개별 CCTV 화면 중심의 이상 징후 탐지 방식을 넘어 지리정보시스템(GIS) 공간정보를 결합해 B-IOTR을 개편했다고 21일 밝혔다. 그동안 정해진 화면 안의 침입·쓰러짐·화재·안전모 미착용 탐지에 집중했다면, 이번 개편으로 카메라 수를 늘리지 않고도 제한된 관제 환경에서 넓은 구역의 화염과 연기 징후를 살필 수 있게 됐다.개편된 B-IOTR은 50여개 지정 촬영 구도를 활용해 전체 장면과 확대 영역을 동시에 분석하",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148148",
-    "date": "2026-12-21 17:50:44"
-  },
-  {
-    "source": "boannews",
-    "title": "에버스핀, 대학 이어 병원·제약사 웹 보안 무상 PoC 지원",
-    "desc": "에버스핀이 전국 병원과 제약사를 대상으로 웹 보안 무상 기술검증(PoC)에 나선다.에버스핀은 자사 웹 보안 솔루션 ‘에버세이프 웹’(Eversafe Web)의 무상 PoC 참가 기관을 선착순 모집한다고 21일 밝혔다. 지난 11월 전국 대학을 대상으로 무상 PoC를 추진한 데 이어 의료·제약 분야로 지원 대상을 넓혔다.참가 병원과 제약사는 별도 비용 없이 실제 운영 중인 웹서비스에 에버세이프 웹을 적용해 외부 공격 현황과 기존 보안체계의 대응 수준을 점검한다. 기관 환경에 맞춰 홈페이지와 온라인 진료 예약, 검사 결과 조회, 각종",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148147",
-    "date": "2026-12-21 17:36:51"
-  },
-  {
-    "source": "boannews",
-    "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장",
-    "desc": "한국전력에서 152만명의 개인정보 유출 사고를 일으킨 해커가 수자원공사 침해 이후 한국수자원공사 관련 데이터를 탈취했다고 주장하는 게시글을 다크웹에 올렸다. 불법 해킹 포럼 ‘다크포럼스’(Darkforums)에서 활동하는 ‘Noiem’이라는 닉네임의 사용자는 19일 한국수자원공사 내부 데이터를 탈취했다고 주장했다. 그는 게시글에서 △위험성 평가표 △과업지시서 △설계도면 △채권자계좌입금거래약정서 △법인임원현황서 등 내부 서류 파일로 추정되는 파일명을 직접 언급하며 20만여개 파일을 탈취했다고 주장했다. 확장자 기준으로 △xml 파일",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148136",
-    "date": "2026-12-21 17:36:00"
-  },
-  {
-    "source": "boannews",
-    "title": "공공기관 생성형 AI 입력 보안 강화... ‘AX필터 2.0’ 조달 등록",
-    "desc": "지란지교소프트의 생성형 AI 정보 유출 방지 솔루션 ‘AX필터 2.0’이 조달청 디지털서비스몰에 등록됐다.지란지교소프트는 조달청과 제3자단가계약을 맺어 공공기관이 정해진 조건으로 AX필터 2.0을 구매할 수 있게 됐다고 21일 밝혔다. 계약 기간은 12월 14일부터 2029년 12월 13일까지 3년이다.AX필터 2.0은 임직원이 챗GPT·제미나이·코파일럿 등 생성형 AI 서비스 14종에 입력한 프롬프트를 전송 전 실시간 검사한다. 주민등록번호 같은 개인정보를 탐지하면 보안 정책에 따라 허용하거나 마스킹해 전달하고, 정책 위반 요청은",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148146",
-    "date": "2026-12-21 17:08:17"
-  },
-  {
-    "source": "boannews",
-    "title": "오마다·비지, 강릉 ‘라이브 워크숍’ 성료... 2026년 전국 순회 일정 마무리",
-    "desc": "기업용 네트워크 브랜드 오마다(Omada)와 영상보안 브랜드 비지(VIGI)가 12월 16일 강릉 컨벤션센터에서 강원 지역 업계 관계자를 대상으로 ‘라이브 워크숍’을 개최했다.올해 1분기 대전, 2분기 대구, 3분기 광주에 이어 4분기 강릉에서 열린 이번 행사는 지역 고객·파트너와의 소통을 강화하는 2026년 마지막 전국 순회 워크숍이다.행사에서는 티피링크 기업 소개와 파트너 지원 정책을 비롯해 오마다·비지의 주요 제품과 기술 로드맵이 공유됐다.오마다 세션에서는 통합 네트워크 관리와 인프라 구축 방안을, 비지 세션에서는 AI 기반",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148141",
-    "date": "2026-12-21 17:06:43"
-  },
-  {
-    "source": "boannews",
-    "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
-    "desc": "‘네메스IIS’로 불리는 마이크로소프트 ASP.NET 환경 취약점 ‘CVE-2026-142748’에 대한 보안 패치 공개 후 불과 몇시간 만에 전 세계에 걸쳐 1000개 이상 조직에 이 취약점을 악용한 자동화 공격이 탐지된 것으로 나타났다.카스퍼스키(지사장 이효은)는 21일 자사 위협 연구팀이 마이크로스프트가 발표한 보안 업데이트를 공개한 지 몇시간 만에 전 세계 조직을 대상으로 한 사이버 공격이 발생한 것을 발견했다고 밝혔다.광범위한 자동화 공격이 발생한 만큼 인공지능(AI)을 활용한 것으로 추정된다. 구체적으로 이번 공격은 마이",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148145",
-    "date": "2026-12-21 16:45:54"
-  },
-  {
-    "source": "boannews",
-    "title": "포티넷, 오픈AI·아르텍스 공격 실험... 네트워크 행위 연결이 관건",
-    "desc": "AI 에이전트가 공격 도구를 직접 만들어 침투해도, 네트워크 행위를 흐름으로 연결하면 포착할 수 있다는 실험 결과가 나왔다.포티넷은 21일 기업 내부망의 사용자 계정과 권한을 관리하는 액티브 디렉터리(AD) 테스트 환경에서 수행한 AI 공격 실험 결과를 공개했다. 오픈AI의 ‘데이브레이크 레드’(Daybreak Red) 모델과 자율 침투테스트 플랫폼 ‘아르텍스’(ARTEX)를 각각 투입해 정찰부터 데이터 유출까지 전 과정의 트래픽과 탐지 결과를 추적했다.데이브레이크 레드 기반 AI 에이전트는 네트워크 탐색 도구와 비밀번호 추출 프로",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148144",
-    "date": "2026-12-21 16:35:55"
-  },
-  {
-    "source": "boannews",
-    "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
-    "desc": "올해 1월~11월 개인정보 유출 신고가 작년 전체 대비 3.4배 늘어난 가운데, 공공 부문 사고의 61%가 ‘업무과실’이 요인인 것으로 나타났다.개인정보보호위원회(위원장 송경희)는 인공지능(AI) 기반 사이버 공격 우려와 유출신고 급증에 대응해 50개 중앙행정기관에 ‘부기관장 중심 긴급체계 가동’을 주문했다.개인정보위는 21일 정부서울청사에서 이정렬 부위원장 주재로 ‘개인정보 보호 정책협의회’를 열고, 부처 개인정보보호책임자(CPO)들과 최근 유출사고 동향과 공공부문 긴급점검 및 대응 방안을 논의했다고 밝혔다.개인정보위에 따르면 올",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148138",
-    "date": "2026-12-21 15:24:32"
-  },
-  {
-    "source": "boannews",
-    "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
-    "desc": "현대차증권 홈페이지 비로그인 조회 서비스에서 외부 해킹 시도로 고객 개인정보 일부가 유출된 정황이 확인됐다.현대차증권은 21일 배형근 대표 명의 공지를 내고, 19일 오후 3시 30분 고객 정보 유출 정황을 확인했다고 밝혔다. 홈페이지 비로그인 조회 서비스에 외부로부터 단시간 내 반복적 비정상 접속 시도가 발생한 것으로 파악됐다.현재까지 확인된 유출 정보는 △ID △계좌번호 △성명(한글·영문) △생년월일 △휴대전화번호 △자택전화번호 △자택상세주소 △이메일 △실명번호(암호화) △계좌비밀번호(암호화) 등 10개 항목이다. 유출 항목은",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148140",
-    "date": "2026-12-21 15:15:47"
-  },
-  {
-    "source": "boannews",
-    "title": "피지컬 AI 얼라이언스, 490개사로 확대... 과기정통부, 성과보고회 개최",
-    "desc": "민관 협력체계인 ‘피지컬 AI 얼라이언스’가 출범 초기 120여 개에서 490개 기업·기관으로 확대되며 본격적인 산업 현장 혁신에 나선다.과학기술정보통신부는 배경훈 부총리 겸 장관이 21일 더그랜드롯데 서울에서 ‘피지컬 AI 얼라이언스 총회 및 성과보고회’를 열고 올해 주요 성과와 2027년 중점 추진방향을 공유했다. 행사에는 정동영·최형두·황정아 국회의원과 조준희 한국인공지능·소프트웨어산업협회(KOSA) 회장, 중기부·금융위 등 관계부처 및 회원사 관계자 200여명이 참석했다.6월 2기 출범으로 실행 기능을 강화한 얼라이언스는 3",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148137",
-    "date": "2026-12-21 15:03:04"
-  },
-  {
-    "source": "boannews",
-    "title": "나루씨큐리티, ‘글로벌 팁스’ 선정... ‘에이전틱 AI 보안관제’로 글로벌 겨냥",
-    "desc": "사이버 위협 관리 전문기업 나루씨큐리티(대표 김혁준)는 중소벤처기업부 투자·융자 연계 기술개발사업인 ‘2026 글로벌 팁스’(Global TIPS) 일반형 과제에 선정됐다고 21일 밝혔다. AI 해킹에 대응하는 자율방어체계 ‘에이전틱 AI 보안관제’(Agentic-AI SOC)로 글로벌 시장 진출에 본격적으로 나선다는 방침이다.글로벌 팁스는 해외 투자 유치 및 현지 활동으로 성장성을 인정받은 중소벤처기업의 기술 고도화와 해외 진출을 촉진하는 중소벤처기업부 대형 R&D 지원 사업이다. 민간 투자와 정부의 연구개발 지원을 연계한 구조로",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148135",
-    "date": "2026-12-21 14:54:28"
-  },
-  {
-    "source": "boannews",
-    "title": "새 조직 만들면 새 빈틈 생겨... 미국 국립과학공학의학원, 사이버군 대신 단계적 개편 제시",
-    "desc": "미국 국립과학공학의학원(NASEM)이 미군에 별도 사이버군을 새로 만들지 말라고 권고했다. 대신 현행 조직을 몇 단계에 걸쳐 개편하라고 제시했다. 국립과학공학의학원은 보고서 ‘급변하는 환경에서 미국 사이버 부대의 조직 모델 평가’를 내고 이같이 밝혔다.보고서는 미국 의회가 맡긴 연구로, 국방부가 후원했다. 국립과학공학의학원은 미국이 빠르게 바뀌는 사이버 위협에 맞설 준비가 잘 돼 있지 않다고 진단했다. AI 도구로 시스템 취약점을 찾기 쉬워졌고 적대 세력의 의지와 역량도 커졌다. 그만큼 공격은 잦아지고 탐지는 어려워졌으며 피해는 훨",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147968",
-    "date": "2026-12-21 14:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "로그프레소 XDR ‘소나 5.0’ CC인증 획득",
-    "desc": "통합보안 전문기업 로그프레소(대표 양봉열)의 인공지능(AI) 기반 확장 탐지 및 대응(XDR) 플랫폼 ‘로그프레소 소나 5.0’이 CC인증을 받았다. 로그프레소는 21일 로그프레소 소나 5.0이 통합보안관리제품 분야 EAL2 등급의 국내용 CC 인증을 획득했다고 밝혔다. CC인증은 정보보호제품의 보안 기능과 신뢰성을 공통평가기준에 따라 평가하는 제도로, 공공 부문에서 정보보호 제품을 도입할 때 보안성을 확인하는 주요 기준으로 쓰인다. 로그프레소 소나 5.0은 보안 정보 및 이벤트 관리(SIEM)를 기반으로 보안 오케스트레이션 자동화",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148133",
-    "date": "2026-12-21 13:54:53"
-  },
-  {
-    "source": "boannews",
-    "title": "생체인증으로 출입과 업무 PC 인증 함께... 유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 상용화",
-    "desc": "건물을 출입할 땐 얼굴이나 지문으로 신원을 확인하면서 업무용 PC엔 ID와 비밀번호만으로 접속하는 기업이 적지 않다. 물리보안과 정보보안이 개별적으로 운영되는 환경에서는 계정정보가 유출되거나 도용될 경우 실제 사용자에 대한 확인 없이 내부 정보시스템에 접근할 가능성이 있다.AI 생체인식 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 이러한 보안 사각지대를 줄이기 위해 물리보안과 정보보안을 통합한 융합보안 솔루션 ‘오피스가드’(OfficeGuard)를 내년 1월 상용화한다고 21일 밝혔다.오피스가드는 얼굴과 지문 등 생체인증 기술",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148131",
-    "date": "2026-12-21 13:41:26"
-  },
-  {
-    "source": "boannews",
-    "title": "쿠도커뮤니케이션, ‘헬로’로 신SW상품대상 2년 연속 장관상 수상",
-    "desc": "AI·ICT 전문기업 쿠도커뮤니케이션(대표 김용식)이 자체 개발한 비접촉 AI 웰니스 솔루션 ‘헬로’(HEALLO)로 ‘2026년 신소프트웨어(SW)상품대상’ 멀티미디어·서비스SW 부문 과학기술정보통신부 장관상을 수상했다.쿠도커뮤니케이션은 지난 17일 정부서울청사에서 열린 시상식에서 장관상을 받았다고 밝혔다. 지난해 AI 기반 통합관제 플랫폼 ‘쿠비아’(CUVIA)로 일반SW 부문 장관상을 수상한 데 이어 2년 연속 수상이다. 과학기술정보통신부가 주최하는 신SW상품대상은 기술 혁신성과 시장성, 산업적 파급효과 등을 종합적으로 평가해",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148130",
-    "date": "2026-12-21 13:37:17"
-  },
-  {
-    "source": "boannews",
-    "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
-    "desc": "여행 플랫폼 투어비스(운영사 타이드스퀘어)가 외부 공격으로 고객 개인정보가 유출된 사실을 확인하고 21일 안내 메일을 발송했다.타이드스퀘어에 따르면 사고는 17일 오후 11시경부터 18일 오전 5시 30분경까지 약 6시간 30분간 이어졌다. 외부 공격자가 서비스 보안 취약점을 이용해 로그인 확인 절차를 우회한 뒤 고객 정보를 무단 조회한 것으로 파악됐다.유출 항목은 △이름 △아이디(ID) △회원번호 △휴대전화번호 △이메일 주소 △회원 상태 등 6개다. 결제 정보와 신용카드 정보 등은 유출되지 않았다고 회사는 밝혔다. 다만 피해 규모",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148132",
-    "date": "2026-12-21 13:34:30"
-  },
-  {
-    "source": "boannews",
-    "title": "AI발 암호 공격 위험 커지자... 마이크로소프트, 양자내성암호 전환 2027년 말로 당겨",
-    "desc": "마이크로소프트가 핵심 제품과 서비스의 암호를 하이브리드 방식으로 바꾸는 목표 시점을 2029년에서 2027년 말로 앞당긴다고 밝혔다. 하이브리드 암호는 지금 쓰는 암호와 양자 컴퓨터로도 풀기 어렵게 설계한 양자내성암호(PQC)를 함께 쓰는 방식이다. 마이크로소프트는 6월 이 목표 시점을 2029년으로 제시했다.마크 러시노비치 마이크로소프트 클라우드 서비스 애저 최고기술책임자(CTO)는 AI가 공격 환경을 빠르게 바꾸고 있어 일정을 당겼다고 설명했다. 그는 최근 최첨단 AI를 개발하는 프런티어 AI 연구소들이 “AI가 암호의 수학적",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148121",
-    "date": "2026-12-21 12:41:33"
-  },
-  {
-    "source": "boannews",
-    "title": "석유·가스 시설 노린 러시아 해킹 조직에 돈 댄 러시아인... 미국서 징역 100개월",
-    "desc": "러시아 정부가 후원하는 해킹 조직과 손잡고 미국과 유럽의 석유·가스 시설을 노린 러시아인이 미국에서 징역 100개월을 선고받았다. 미국 법무부는 모스크바 출신 아르템 레벤스키(Artem Revenskii·31)에게 이같이 선고됐다고 최근 밝혔다. 레벤스키는 5월 14일 통신사기 공모, 컴퓨터 무단 손상 공모, 가중 신원도용 혐의를 인정했고 2025년 11월부터 연방 당국에 구금돼 있었다. 사건은 캘리포니아 중부지검이 맡았고 연방수사국(FBI)이 수사했다.법무부에 따르면 레벤스키는 2025년 2~10월 해킹 조직 ‘섹터16’(Sect",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148119",
-    "date": "2026-12-21 12:34:22"
-  },
-  {
-    "source": "boannews",
-    "title": "지란지교시큐리티, PQC 인증서 발급·관리 솔루션 ‘퀀텀시프트(Q-Shift) CA’ 출시",
-    "desc": "지란지교시큐리티(대표 조원희)가 양자내성암호(PQC)를 지원하는 인증서 발급·관리 솔루션 ‘퀀텀시프트(Q-Shift) CA’를 출시했다고 21일 밝혔다.개별 제품 PQC 적용을 넘어 기업과 기관 암호 환경 전반을 대상으로 암호자산 진단과 분야별 기술 연계, 단계적 양자 전환을 추진하고 사업을 확장하기 위해 출범한 ‘큐브릿지 프로젝트’의 첫 성과다.퀀텀시프트(Q-Shift) CA는 미국 표준기술연구소(NIST)가 양자내성암호로 표준화한 전자서명 알고리즘 ML-DSA와 키 캡슐화 알고리즘 ML-KEM을 적용했다. 기존 RSA 및 ECC",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148129",
-    "date": "2026-12-21 12:12:55"
-  },
-  {
-    "source": "boannews",
-    "title": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정",
-    "desc": "한국인터넷진흥원(KISA)이 추진한 인공지능(AI) 기반 사이버 보안관제 자동화 기술이 국가 연구개발 우수성과로 선정됐다.KISA는 AI 기반 사이버 보안관제 자동화 원천기술 개발과 사업화 성과가 과학기술정보통신부 ‘2026년 국가연구개발 우수성과 100선’ 정보·전자 분야에 최종 선정됐다고 21일 밝혔다.우수성과 100선은 정부 연구개발 대표 성과를 선정하는 제도다. 올해는 지난해 창출된 14만건 이상의 정부 연구개발 성과 중 1062건을 대상으로 전문가 평가와 대국민 공개 검증을 거쳐 선정했다. 김태은 KISA 수석연구원이 과기",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148127",
-    "date": "2026-12-21 12:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 성공",
-    "desc": "네트워크 보안 전문기업 엑스게이트(대표 주갑수)는 다양한 양자보안 기술이 결합된 환경에서도 VPN을 정상적으로 연결하고 단말 간 데이터를 송수신하는 시험에 성공했다.21일 엑스게이트는 개방형 양자 테스트베드 시험망에서 자사 양자VPN과 양자키분배(QKD) 인프라를 연동한 통신 시험을 완료했다고 밝혔다.이번 시험은 기존 제품에 적용된 양자내성암호(PQC)와 양자난수생성기(QRNG)에 QKD 연동 기술을 결합한 것이다. 한국정보통신기술협회(TTA)를 통해 진행된 시험 결과는 시험성적서(TTA-26-04142)로 발급됐다.이번 시험은 과",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148126",
-    "date": "2026-12-21 11:04:03"
-  },
-  {
-    "source": "boannews",
-    "title": "오마다, 국내 파트너 40명 함께 한 중국 선전 ‘2026 Omada Expert 스터디 트립’ 성료",
-    "desc": "엔터프라이즈 네트워크 솔루션 브랜드 오마다(Omada)가 12월 3일부터 6일까지 중국 선전(Shenzhen)에서 ‘2026 Omada Expert 스터디 트립’을 성공적으로 마무리했다. 지난해에 이어 두 번째로 열린 이번 프로그램은 참가 규모를 25명에서 40명으로 늘려, 한국 시장에서 활동 중인 Omada Expert 파트너를 대상으로 운영됐다.‘2026 Omada Expert 스터디 트립’은 네트워크 전문 기술 역량 강화와 네트워크 통합(NI: Network Integration) 파트너 간 정보 공유는 물론, 파트너가 직접",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148116",
-    "date": "2026-12-21 10:51:27"
-  },
-  {
-    "source": "boannews",
-    "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
-    "desc": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.늘 보안 자원 부족에 시달리는 조직들이 쏟아지는 정보 속에 노이즈를 거둬내 실질적 위협을 선명하게 볼 수 있게 해준다는 게 CTI 기업들의 제안이다. 단순 위협 정보 대시보드 넘어 ‘CTI+알파’ 속속18일 SOC레이더(SOCRadar) 관계자에 따르면, 이 회사는 오는 1월 A",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
-    "date": "2026-12-21 08:10:00"
   }
 ]
