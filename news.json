@@ -8,9 +8,16 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Polarion",
-    "desc": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following versions ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability\nCVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability\n\nThese types of vulnerabilit",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "date": "Tue, 22 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -29,16 +36,16 @@
   },
   {
     "source": "cisa",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "title": "Siemens Private Mendix Platform",
+    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Siemens Private Mendix Platform",
-    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -57,6 +64,13 @@
   },
   {
     "source": "cisa",
+    "title": "Siemens Building X Access for Android/iOS",
+    "desc": "View CSAF\nSummary\nBuilding X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "Siemens WIBU CodeMeter Runtime",
     "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
@@ -64,16 +78,9 @@
   },
   {
     "source": "cisa",
-    "title": "Schneider Electric PowerLogic Engineering Suite",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Building X Access for Android/iOS",
-    "desc": "View CSAF\nSummary\nBuilding X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -99,13 +106,6 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens SCALANCE LPE9403 and LPE9423",
-    "desc": "View CSAF\nSummary\nSCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Siemens debsbom",
     "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
@@ -113,9 +113,9 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Tecnomatix Plant Simulation",
-    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+    "title": "Siemens Polarion",
+    "desc": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following versions ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -183,13 +183,6 @@
   },
   {
     "source": "cisa",
-    "title": "Netis Systems MW5360",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\n\nMW5360 Router &lt;=V1.0.1.7563 ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-    "date": "Thu, 17 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "LPD-MAX LPD-503",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\n\nLPD-503 vers:all/* (CVE-2026-123793)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
@@ -204,10 +197,66 @@
   },
   {
     "source": "cisa",
+    "title": "Netis Systems MW5360",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\n\nMW5360 Router &lt;=V1.0.1.7563 ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "date": "Thu, 17 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoi",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 18 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "boannews",
+    "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+    "desc": "스페인 교통총국(DGT)이 사이버 보안 사고로 일부 서비스를 제한해 운영하고 있다. 연휴 이동이 2390만 건을 넘을 것으로 예상되는 성탄절 교통 특별 대책(Operación Navidad) 기간에 터진 사고다.교통총국은 엑스(X)에 글을 올려 사이버 보안 사고로 앞으로 며칠간 일부 서비스를 제한해 운영한다고 밝혔다. 시스템을 지키고 시민의 정보를 보호하려고 ‘예외적 조치’를 했다는 설명이다. 어떤 공격을 받았는지, 개인정보가 새어 나갔는지는 밝히지 않았다.차질은 모바일 앱 ‘miDGT’와 전자민원 포털(sede electrónic",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148157",
+    "date": "2026-12-23 10:28:29"
+  },
+  {
+    "source": "boannews",
+    "title": "크리스마스 앞둔 영국 기업들 줄줄이 뚫려... 열흘 새 브랜드 22곳 이상 사고 알려",
+    "desc": "크리스마스를 앞두고 영국에서 영업하는 브랜드 최소 22곳이 열흘 새 고객들에게 사이버 사고를 알렸다. 상당수는 거래하던 외부 기술 업체가 뚫리면서 피해가 고객사로 번진 경우다.마케팅 소프트웨어 업체 욧포(Yotpo)는 10일 침입을 발견해 나흘 뒤 차단했다. 욧포를 쓰던 셔츠 브랜드 TM루윈, 축구 구단 리버풀FC, 윔블던 대회 쇼핑몰, 앤서머스의 고객들이 피해를 봤다. TM루윈은 고객들에게 해커가 이름, 이메일 주소, 전화번호에 접근했을 수 있다고 알렸다. 욧포 최고경영자는 어떤 침해였는지 확인해 주지 않았지만, 공격자들이 일부",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148125",
+    "date": "2026-12-23 10:12:58"
+  },
+  {
+    "source": "boannews",
+    "title": "라온시큐어, 암호 자산 진단·전환 아우른 PQC 솔루션 2종 공개",
+    "desc": "라온시큐어가 양자내성암호(PQC) 진단과 전환을 일괄 지원하는 신규 솔루션 2종을 23일 출시했다.라온시큐어는 암호 자산 진단 도구 ‘PQC 스캐너’(PQC Scanner)와 웹 서비스 전환 도구 ‘PQC 게이트웨이’(PQC Gateway)를 함께 선보였다. 현재 암호화된 데이터를 미리 모아 추후 양자컴퓨터로 해독하는 ‘선수집·후해독’(HNDL) 위협이 커지면서 금융·의료·공공 분야의 선제 대응 요구가 높아진 흐름을 반영했다. 기존 IT 인프라를 유지한 채 암호체계를 단계적으로 바꾸려는 기업과 기관의 기술·비용 부담을 덜어내는 데",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148192",
+    "date": "2026-12-23 10:02:35"
+  },
+  {
+    "source": "boannews",
+    "title": "아우토크립트, 차량용 보안 SW에 양자내성암호 적용",
+    "desc": "아우토크립트가 양자내성암호(PQC)를 적용한 차량용 보안 소프트웨어를 23일 출시했다.아우토크립트는 양자컴퓨터 발전으로 불거진 기존 암호체계 취약성에 대응하고자 차량용 하드웨어 보안 모듈 ‘오토크립트HSM’(AutoCrypt HSM) 3세대에 PQC 기술을 적용했다. 미국 국립표준기술연구소(NIST)가 표준화한 △ML-KEM △ML-DSA △LMS △XMSS 등 4종 알고리즘을 지원한다. 모든 PQC 연산을 HSM 코어 내부에서 직접 처리하도록 설계해 차량 소프트웨어의 무결성과 인증 체계를 강화했다.완성차 제조사와 부품사는 이 제품",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148189",
+    "date": "2026-12-23 10:00:32"
+  },
+  {
+    "source": "boannews",
+    "title": "갓루트, 공격자 관점 보안 운영으로 글로벌 시장 접점 넓혀",
+    "desc": "공격형 사이버보안 기업 갓루트(GOTROOT)가 공격자 관점 보안 운영 역량을 강화하며 해외 보안 기업과 협력 논의에 나섰다.갓루트는 모의침투(레드팀)와 취약점 검증, 실무 교육, 보안 시스템 운영을 하나로 묶은 ‘오펜시브 보안’ 체계를 강화한다. 연 1회 단순 점검 대신 공격 전술 체계인 마이터 어택(MITRE ATT&CK)을 적용해 초기 침투부터 권한 상승, 내부 이동, 핵심 자산 접근까지 지속 점검한다. 도출한 개선점을 현장 보안 장비 운영까지 연결한다.갓루트는 프랑스 버그바운티·취약점 공개(VDP) 플랫폼 ‘예스위핵’(Yes",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148186",
+    "date": "2026-12-23 09:55:49"
+  },
+  {
+    "source": "thn",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and ",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "date": "2026-12-22T23:12:41"
+  },
+  {
+    "source": "thn",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it ",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "date": "2026-12-22T23:01:20"
   },
   {
     "source": "thn",
@@ -649,54 +698,5 @@
     "desc": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.늘 보안 자원 부족에 시달리는 조직들이 쏟아지는 정보 속에 노이즈를 거둬내 실질적 위협을 선명하게 볼 수 있게 해준다는 게 CTI 기업들의 제안이다. 단순 위협 정보 대시보드 넘어 ‘CTI+알파’ 속속18일 SOC레이더(SOCRadar) 관계자에 따르면, 이 회사는 오는 1월 A",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
     "date": "2026-12-21 08:10:00"
-  },
-  {
-    "source": "boannews",
-    "title": "MS 사장 ‘60일 내 기반시설 교란’ 경고... 미·영·EU 대책 마련 총력전 속 국내 현실은?",
-    "desc": "글로벌 빅테크 핵심 경영진이 막연한 미래 위험이 아닌 ‘60일’이라는 구체적인 시한을 거론하며 핵심 기반시설의 사이버 교란 가능성을 경고하고 나섰다. 브래드 스미스(Brad Smith) 마이크로소프트(MS) 사장 겸 이사회 부의장은 최근 외신 인터뷰에서 “우리는 빌린 시간 위에 살고 있다”며 수도·식량·전력망을 겨냥한 인공지능(AI) 관련 사고가 두 달 안에 일어날 수 있다고 내다봤다.AI가 주도했다고 확인되지 않은 공격에도 이들 시설의 운영기술(OT)이 이미 뚫리고 있다는 점도 주목된다. 미국과 유럽에서는 올해 제어설비를 노린 공",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148118",
-    "date": "2026-12-20 22:40:36"
-  },
-  {
-    "source": "boannews",
-    "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
-    "desc": "원자력과 수력 발전 등 사업을 하는 공기업 한국수력원자력이 사이버 공격을 당해 직원 1만7000명의 개인정보가 유출됐다.전국 원자력발전소 등 제어망은 외부와 분리돼 있어 별다른 피해가 없다는 설명이다. 20일 한수원에 따르면, 17일 오후 7시50분께 정부 요청에 따라 긴급 보안 긴급 점검을 하다 전자조달 웹페이지 시스템의 인증 취약점을 통해 해커가 직원 정보를 조회한 사실이 확인됐다.정보 유출은 12일 오전 8시43분께 발생한 것으로 파악됐다. 이 사고로 한수원 전현직 임직원 약 1만7000명의 이름과 사번, 소속 부서 등의 정보",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
-    "date": "2026-12-20 20:05:12"
-  },
-  {
-    "source": "boannews",
-    "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
-    "desc": "웅진씽크빅 일부 서비스에 대한 침해와 개인정보 유출이 일어난 가운데,추가적으로 10개 시스템과 서비스에서도 침해 사실이 확인됐다. 웅진씽크빅은 19일 저녁 △웅진주니어 사이트 △브랜드 사이트 내 자료 다운로드·교사 모집 △기업 사이트 내 증명서 다운로드 △단행본 저자거리·창작자 정산 △AS 관련 웹사이트 △웅진씽크빅 인사정보(추가) △내부 관리자 사이트 △고객 이메일 발송 이력 등 10개 시스템과 서비스에서 개인정보가 유출됐다고 공지했다. 단행본 저자거리 사이트에서는 이름과 생년월일, 주소, 암호화된 주민등록번호 및 사업자번호, 계",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148115",
-    "date": "2026-12-20 16:28:42"
-  },
-  {
-    "source": "boannews",
-    "title": "6개월 시간 벌었다... 미국 하원, 해외정보감시법 702조 단기 연장안 가결",
-    "desc": "미국 하원이 16일(현지시각) 해외정보감시법(FISA) 702조를 6개월 연장하는 안을 찬성 333표, 반대 88표로 통과시켰다. 상원 문턱을 넘을지는 불투명하다. 존 튠(John Thune) 상원 다수당 원내대표는 702조 연장을 우선 과제로 꼽아 왔고, 이번 합의안도 처리하려 하고 있다.702조는 미국 정부가 해외에 있는 외국인을 정보 수집 대상으로 정해 이메일과 통화, 문자 메시지 등을 수집할 수 있게 한 조항이다. 대상자가 미국인과 주고받은 통신도 수집할 수 있다. 이 조항은 올해 의회 연장 논의가 무산되며 효력을 잃었다.",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148085",
-    "date": "2026-12-20 15:25:29"
-  },
-  {
-    "source": "boannews",
-    "title": "금융권, 양자 위협에 공동 대응 나선다... PQC 전환 등 논의",
-    "desc": "금융 당국과 금융 업계가 양자 컴퓨팅 위협에 대응한 보안 강화를 위해 공동으로 나선다. 20일 금융권에 따르면, 금융위원회는 23일 이억원 금융위원장 주재로 금융권과 함께 양자보안 간담회를 개최한다. 유관 기관과 금유 업권별 협회 등이 참석해 양자내성암호(PQC) 전환과 금융 보안 강화 방안을 논의할 계획이다. 전체 금융권이 양자 보안 대응책을 공동 논의하는 자리는 이번이 처음이다. 양자 컴퓨팅 기술 발달과 함께 현재 금융권 등이 안전한 거래를 위해 의존하고 있는 디지털 암호 체계가 무력화되는 ‘Q데이’가 다가오고 있다는 우려가 크",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148114",
-    "date": "2026-12-20 15:19:45"
-  },
-  {
-    "source": "thn",
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kern",
-    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "date": "2026-12-19T12:53:54"
-  },
-  {
-    "source": "thn",
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads a",
-    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "date": "2026-12-19T12:27:04"
   }
 ]
