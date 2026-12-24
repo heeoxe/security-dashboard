@@ -1,6 +1,13 @@
 [
   {
     "source": "cisa",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp;\n\n\n\n\nCVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp;\n\n\n\n\nCVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerab",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "Wed, 23 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;\nCVE-2022-",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
@@ -32,13 +39,6 @@
     "title": "Siemens SIMATIC S7-1500",
     "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Private Mendix Platform",
-    "desc": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -78,6 +78,13 @@
   },
   {
     "source": "cisa",
+    "title": "Siemens Polarion",
+    "desc": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following versions ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "Siemens Tecnomatix Plant Simulation",
     "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
@@ -109,13 +116,6 @@
     "title": "Siemens debsbom",
     "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Polarion",
-    "desc": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.\nThe following versions ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -190,16 +190,16 @@
   },
   {
     "source": "cisa",
-    "title": "Oxford Instruments Imaris Viewer",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\n\nImaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)\n\n\n\n\n\nCVSS\nVendor\nEqui",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "title": "Netis Systems MW5360",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\n\nMW5360 Router &lt;=V1.0.1.7563 ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
     "date": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Netis Systems MW5360",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\n\nMW5360 Router &lt;=V1.0.1.7563 ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "title": "Oxford Instruments Imaris Viewer",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\n\nImaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)\n\n\n\n\n\nCVSS\nVendor\nEqui",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
     "date": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
@@ -208,6 +208,90 @@
     "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoi",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 18 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "thn",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports ",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "date": "2026-12-24T01:06:16"
+  },
+  {
+    "source": "boannews",
+    "title": "이름은 ‘OO페이’… 실체는 2300억원 불법 도박 자금 세탁 ",
+    "desc": "대포통장을 불법 도박 사이트에 공급하고 입출금 금액에서 수수료를 받아 15억원의 수익을 올린 범죄 조직이 덜미를 잡혔다. 경기남부경찰청은 2300억원대 불법 도박 자금을 세탁한 범죄 조직 ‘OO페이’ 조직원 6명을 검거했다고 24일 밝혔다. 구속된 총책 A씨(20대, 남) 등은 함께 대포통장을 모집 및 유통하고, 이 통장을 사용하는 도박 사이트 운영 자금을 세탁한 혐의를 받는다. 이들은 지인 소개나 텔레그램을 통해 모집한 통장 명의자들에게 대포통장 1개당 약 400만~500만원을 주고 계좌를 수집했다. 이어 도박사이트 23개에 대포",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148229",
+    "date": "2026-12-24 11:45:01"
+  },
+  {
+    "source": "boannews",
+    "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+    "desc": "금융 업계에 연쇄 해킹 비상이 걸린 가운데, 이번에는 은행연합회 내부 시스템이 뚫리며 대규모 개인정보 유출 사태가 벌어졌다.24일 은행연합회에 따르면, 최근 대출모집인 조회 시스템이 외부 공격을 받아 대출모집인 약 5만9000명의 개인정보가 빠져나간 것으로 파악됐다. 연합회는 유출 사실을 인지한 직후 관계 당국에 신고 절차를 밟았으며, 피해자들에게 개별적으로 알렸다.이번 사고는 22일 오전 연합회 보안관제 시스템에 이상 신호가 감지되면서 수면 위로 드러났다. 자체 조사 결과 대출모집인 조회 시스템을 경유한 정보 탈취가 확인됐고, 연",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
+    "date": "2026-12-24 11:30:36"
+  },
+  {
+    "source": "boannews",
+    "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+    "desc": "온라인 동영상 서비스(OTT) 플랫폼 왓챠에서 694명의 개인정보 유출 사고가 발생했다.왓챠는 23일 공지사항을 내고 “21일 외부 공격으로 회원 694명이 보낸 개별구매 선물하기 정보와 회원 1명의 계정 정보가 유출됐다”고 밝혔다. 유출된 정보는 회원 694명이 보낸 개별구매 선물하기 1289건으로, △선물 카드 메시지 △콘텐츠 코드 △결제수단 종류 △결제 금액 △선물 상태 정보 등이다. 개인정보가 유출된 회원 1명의 경우 △계정 △로그인 인증값 △구독권 상태 △결제 시각 △프로필 등이 유출됐다.공격자는 왓챠가 운영하는 개별구매",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+    "date": "2026-12-24 11:21:46"
+  },
+  {
+    "source": "boannews",
+    "title": "시큐아이, ‘노사문화 유공’ 국무총리 표창 영예",
+    "desc": "시큐아이가 노사 상생협력과 차별없는 근무 환경 구축 등 상생의 노사문화 조성 공로로 국무총리 표창을 받았다.시큐아이는 24일 ‘2026년도 노사문화 유공 정부포상 수여식’에서 국무총리 표창을 수상했다고 발표했다.고용노동부가 매년 주관하는 이 포상은 △노사 상생협력 △양질의 일자리 확대 △차별 없는 일터 조성 △일·가정 양립 지원 등 건강한 조직문화 정착에 공헌한 인물과 기업에 주어진다.수상의 주역인 김태욱 시큐아이 People팀장(상무)은 지난 10년간 사내 인사·노무 전반을 이끌어 왔다. 특히 직원들이 직접 참여하는 노사협의회 체",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148225",
+    "date": "2026-12-24 11:01:55"
+  },
+  {
+    "source": "boannews",
+    "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
+    "desc": "1만6420명의 개인정보 유출이 발생한 델인터내셔널에 6억3400만원의 과징금이 부과됐다. 개인정보보호위원회(개인정보위)는 23일 제25회 전체회의를 거쳐 개인정보보호 법규를 위반한 델인터내셔널에 과징금 6억3400만원과 함께 공표 명령 부과를 의결했다고 밝혔다. 델인터내셔널을 공격한 해커는 2024년 2월경 제품 보증 및 고객 업무를 지원하는 포털에 최초 접속해 제품 정보를 조회하는 API를 호출, 기업 고객 소속 직원 및 개인 고객 개인정보를 조회·다운로드했다. 이로 인해 성명, 주소, 주문정보 및 보증정보 등의 개인정보가 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148224",
+    "date": "2026-12-24 10:42:19"
+  },
+  {
+    "source": "boannews",
+    "title": "하이크비전, 데이터센터 화재 예방 위한 AI 열화상 솔루션 발표",
+    "desc": "글로벌 AIoT 제품 및 솔루션 전문기업 하이크비전(Hikvision, 한국지사장 타이)이 데이터센터 화재 예방을 위한 AI 기반 열화상 카메라 및 통합 모니터링 솔루션을 발표했다.지난해 9월 국가정보자원관리원 화재 이후 데이터센터 안전관리에 대한 관심이 높아지고 있다. 과학기술정보통신부는 ‘2027년 통신재난관리기본계획안’을 통해 주요 설비의 설치·교체·이설 과정에서 준수해야 할 안전 절차를 시설보호계획에 포함하도록 했다. 소방청도 관계부처와 함께 ‘데이터센터 화재안전관리 강화 방안’을 추진하고 있다.이러한 흐름에 맞춰 하이크비전",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148220",
+    "date": "2026-12-24 10:17:11"
+  },
+  {
+    "source": "boannews",
+    "title": "홈플러스, 8700명 임직원 개인정보 유출",
+    "desc": "홈플러스에서 사내 정보시스템 해킹으로 임직원 약 8700명의 개인정보가 유출되는 사고가 발생했다.홈플러스는 23일 임직원들에게 문자 메시지를 보내 20일 외부 공격자의 불법 접근으로 개인정보가 유출된 사실을 확인했다고 안내했다. 유출 규모는 현재 재직 중인 임직원 전체에 달하는 약 8700명 수준이다. 고객 관련 정보는 유출되지 않은 것으로 알려졌다. 유출된 정보는 직원 이름, 생년월일, 휴대전화번호, 암호화된 비밀번호 등이다. 홈플러스는 20일 새벽 침해사고가 발생했으며, 관계당국에 신고를 완료했다고 밝혔다. 앞서 21일엔 해외",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
+    "date": "2026-12-24 10:16:13"
+  },
+  {
+    "source": "boannews",
+    "title": "금보원, 금융보안 수준진단 프레임워크 고도화한다... “AI 확대·보안 위협 대응”",
+    "desc": "AI 활용 확대와 보안 위협 고도화, 망분리 규제 개선 등이 맞물리면서 금융보안원이 급변하는 금융 환경에 대응해 금융보안 수준진단 프레임워크 고도화에 착수했다. 금융보안원은 24일 금융회사가 위험평가에 기반한 자율적 보안체계를 갖출 수 있도록 금융보안원이 자체 개발한 금융보안 수준진단 프레임워크를 고도화할 계획이라고 밝혔다. 금융보안 수준진단은 금융사가 자사 보안 수준을 객관적으로 측정하고 미흡한 부분을 스스로 개선하도록 지원하는 체계다. 참여 금융사는 진단 결과를 경영진 보고, 보안 투자 결정, 차년도 보안계획 수립의 기초자료로",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148219",
+    "date": "2026-12-24 09:57:48"
+  },
+  {
+    "source": "boannews",
+    "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
+    "desc": "이반티(Ivanti)의 클라우드 IT 서비스 관리(ITSM) 플랫폼을 노린 공격이 AI 공격 도구로 자동화됐다는 분석이 나왔다. 마이크로소프트는 21일(현지시각) 이 공격 활동에 ‘스톰-3429(Storm-3429)’라는 이름을 붙여 추적하고 있다고 밝혔다. 이반티는 22일 모든 상용 고객에게 ITSM에 맡긴 자격증명을 유출된 것으로 보고 바꾸라고 권고했다.ITSM은 기업의 전산 지원 업무를 관리하는 서비스다. 마이크로소프트에 따르면 공격은 19일부터 계정 관리 서비스 엔트라 ID(Entra ID)에 등록된 이반티 앱 계정과 앱 연",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148187",
+    "date": "2026-12-24 09:37:00"
+  },
+  {
+    "source": "boannews",
+    "title": "[인터뷰] 영상보안 넘어 AIoT로 영토 넓히는 유니뷰, 3대 신사업 전략은?",
+    "desc": "글로벌 AIoT 솔루션 전문기업 유니뷰(Uniview)가 한국 시장 진출 10주년을 맞아 영상보안을 넘어 스마트홈, 스포츠, 디스플레이 등으로 사업 영역을 확대한다. 유니뷰는 지난 12월 7일 서울 여의도 페어몬트 앰배서더 서울에서 열린 ‘2026 유니뷰 코리아 서밋’에서 AIoT 기반 신사업과 한국 시장 현지화 전략을 공개했다. 현장에서 유니뷰의 주요 신사업을 이끄는 3명의 사업부 책임자를 만나 핵심 기술과 차별화 전략, 국내 시장 공략 방향을 들었다.장 궈쑹 Youkey 사업부 총괄, “영상 품질·프라이버시·사용자 선택권이 핵심",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148183",
+    "date": "2026-12-24 09:31:39"
+  },
+  {
+    "source": "boannews",
+    "title": "부럽다, 보안전문 VC... 이스라엘 ‘맑은 윗물’ 투자생태계 [K-시큐리티 글로벌도약-강국동향②]",
+    "desc": "이스라엘계 사이버 보안 기업 시에라(Cyera)는 2025년 한 해에만 시리즈E, F를 성공해 총 9억4000만 달러를 유치, 글로벌 사이버 보안 기업들 중 압도적 투자 유치액 1위다. 심지어 이달 초 시리즈H로 10억달러를 또 유치해 기업가치가 120억달러에서 200억달러로 뛰었다.이미 수십조원에 달하는 기업가치를 지니고도 한 해에만 조단위의 투자를, 그것도 잇따라 유치하는 이런 성과는 우리에겐 먼 꿈일까?이스라엘계 보안 기업들의 이 같은 폭발적 성장의 배경에는 ‘보안 전문 VC’들이 있다. 이는 실력있는 기업들을 더 강하게 하고",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148209",
+    "date": "2026-12-24 09:02:07"
   },
   {
     "source": "thn",
@@ -614,89 +698,5 @@
     "desc": "세이퍼존이 생성형 AI 악용 메일 위협을 막는 ‘AI 기반 이메일 스팸 차단 방화벽’(SaferZone E-mail AI-Firewall)을 출시했다고 22일 밝혔다.AI 기반 이메일 스팸 차단 방화벽은 네트워크 구간에서 다단계 필터링과 머신러닝 분석을 결합해 악성 메일을 사용자 메일함 도달 전 격리한다. △변종 랜섬웨어 행위 분석 △표적 사칭(스피어 피싱) 문맥 탐지 △악성 URL·위험 웹사이트 실시간 차단 △가상 분석(샌드박스)·콘텐츠 무해화(CDR) 연동을 지원한다.세이퍼존은 자체 스팸 엔진과 글로벌 스팸 패턴 데이터베이스(D",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148170",
     "date": "2026-12-22 12:55:00"
-  },
-  {
-    "source": "boannews",
-    "title": "퇴직공무원들, 올해 불법 개인정보 유통 6000건 잡아내",
-    "desc": "퇴직공무원들로 이뤄진 ‘개인정보 안전 지킴이’가 올해 불법으로 유통되는 개인정보 게시물 6000여건을 잡아냈다.개인정보보호위원회(위원장 송경희)는 22일 ‘2026년 개인정보 안전 지킴이(이하 ‘안전 지킴이’)’ 해단식을 개최하고, 지난 10개월간의 활동 성과를 공유했다.안전 지킴이는 인사혁신처가 주관하는 퇴직공무원 사회공헌사업의 일환이다. 개인정보보호 분야에서 전문성을 쌓은 퇴직공무원이 공직 경험을 살려 민간 현장의 개인정보보호를 지원하는 예방 중심 제도다. 올해는 퇴직공무원 8명이 지난 3월 위촉돼 온라인상 불법유통 및 유·노출",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148171",
-    "date": "2026-12-22 12:52:51"
-  },
-  {
-    "source": "boannews",
-    "title": "공격 확인 12시간→3분... KISA, C-TAS 우수 사례집 첫 발간",
-    "desc": "한국인터넷진흥원(KISA)이 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집을 발간했다고 22일 밝혔다. 리트러스트·엘앤에프·해성디에스·휴이노 등 보안·제조·디지털 헬스케어 분야 4개사가 이번 사례집 대표 우수 사례로 선정됐다.리트러스트는 공유 위협 정보로 공격 흔적 확인 시간을 12시간에서 3분으로 줄였고 엘앤에프는 위협 정보 확인 시간을 30분에서 1분으로 단축했다고 KISA는 설명했다. 해성디에스는 보안 장비 연계로 월평균 위협 10건을 자동 차단했고 휴이노는 고위험 보안 취약점 3건에 선제 대응했다고 전했다",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148159",
-    "date": "2026-12-22 12:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "사이버 공격 대응 전 과정 훈련... 그룹아이비, AI 기반 ‘사이버 대응 준비 플랫폼’ 출시",
-    "desc": "그룹아이비(Group-IB)가 대규모 사이버 공격 훈련을 지원하는 ‘사이버 대응 준비 플랫폼’(Cyber Readiness Platform)을 출시했다고 22일 밝혔다.사이버 대응 준비 플랫폼은 관리형 보안 서비스 제공업체(MSSP)와 보안 컨설팅 기업이 모의훈련(테이블톱 훈련)을 대규모로 운영하도록 돕는다. AI와 위협 인텔리전스로 시나리오 생성부터 훈련 진행, 자동화 평가 보고서 작성까지 단일 흐름으로 통합했다.훈련 시나리오는 1600건 이상 사이버 범죄 조사에서 축적한 위협 인텔리전스를 반영해 고객사 업종을 노리는 실제 공격",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148156",
-    "date": "2026-12-22 09:55:38"
-  },
-  {
-    "source": "boannews",
-    "title": "안랩, ‘프로스트 레이더 2026’ 엔드포인트 보안 첫 등재",
-    "desc": "안랩이 ‘프로스트 레이더 2026’ 엔드포인트 보안 부문에 처음 등재됐다고 22일 밝혔다.프로스트 앤드 설리번(Frost & Sullivan)은 매년 성장성과 혁신성을 평가해 산업별 우수 기업을 프로스트 레이더로 선정한다. 이번 엔드포인트 보안 부문에서는 글로벌 40여개사를 검토해 안랩과 마이크로소프트·센티넬원·크라우드스트라이크·팔로알토 네트웍스 등 13개사를 올렸다.안랩은 축적된 위협 인텔리전스와 독자 분석 기술을 결합한 AI 보안 운영 역량을 인정받았다. 위협 조사·대응 자동화를 강화하고 장기적인 에이전틱 AI 전략을 제시한 점",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148155",
-    "date": "2026-12-22 09:51:43"
-  },
-  {
-    "source": "boannews",
-    "title": "S2W-한국MS, 금융권 AI 취약점 대응 사업 협력 본격화",
-    "desc": "에스투더블유(S2W)가 한국마이크로소프트와 국내 금융권 AI 보안 사업 협력에 나선다고 22일 밝혔다.S2W는 마이크로소프트(MS)의 멀티 에이전트 보안 시스템 ‘퍼셉션’(Perception)을 도입하는 국내 금융사를 대상으로 전문 보안 서비스를 지원한다. 지난달 출시된 퍼셉션은 취약점을 찾는 레드, 위협을 분석하는 블루, 조치를 맡는 그린 에이전트가 협업해 기업 보안 상태를 지속 점검하는 체계다.S2W는 사이버 위협 인텔리전스(CTI) 역량과 자체 AI 기술로 퍼셉션이 소스코드 점검에서 찾아낸 취약점의 실질 위험도를 평가한다. 같",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148153",
-    "date": "2026-12-22 09:29:23"
-  },
-  {
-    "source": "boannews",
-    "title": "‘네메스IIS’ 취약점 공격 국내 확산... 한미약품 등 20여 기업·기관·언론사까지",
-    "desc": "한미약품 등 국내 20개 이상의 기업 및 기관에서 ‘네메스IIS’(NemesIIS) 취약점을 악용한 침해 피해 또는 공격 시도가 발생한 정황이 포착됐다. 앞서 한미약품그룹에서는 개인정보 유출 사고가 발생한 바 있다. 22일 보안 업계에 따르면, 한미약품과 한미사이언스 등 국내 조직 다수에 네메스IIS 취약점 악용으로 인한 자격증명·데이터 탈취 흔적 및 악성코드 배포 흔적이 발견됐다. 국내 보안 기업들과 다크웹 연구가들이 다수의 글로벌 사이버 위협 인텔리전스(CTI) 플랫폼을 활용해 분석한 결과다.최고 등급 취약점으로 분류된 네메스I",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148151",
-    "date": "2026-12-22 08:15:00"
-  },
-  {
-    "source": "boannews",
-    "title": "AI 에이전트 계정 보안 강화 나선 팔로알토네트웍스... 이스라엘 ‘클러치’ 품는다",
-    "desc": "미국 보안 기업 팔로알토네트웍스가 이스라엘 스타트업 클러치시큐리티(Clutch Security)를 인수한다고 최근 발표했다. 두 회사는 인수 금액을 공개하지 않았다. 11월 이스라엘 현지에선 팔로알토네트웍스가 약 5억달러에 클러치 인수를 협상하고 있다는 보도가 나온 바 있다.클러치는 사람이 아닌 AI 에이전트나 소프트웨어가 쓰는 계정 정보나 토큰, 권한 등 ‘비인간 신원’(NHI)을 보호하는 기업이다. 기업들이 AI 에이전트를 업무에 들이면서 비인간 신원 보안 수요도 늘고 있다. 에이전트는 기계용 계정 정보와 위임받은 권한으로 사내",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148120",
-    "date": "2026-12-22 07:15:00"
-  },
-  {
-    "source": "thn",
-    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-    "desc": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains ",
-    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-    "date": "2026-12-21T23:39:44"
-  },
-  {
-    "source": "thn",
-    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-    "desc": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka W",
-    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "date": "2026-12-21T23:26:57"
-  },
-  {
-    "source": "thn",
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software downloa",
-    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "date": "2026-12-21T20:40:41"
-  },
-  {
-    "source": "thn",
-    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-    "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install cou",
-    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "date": "2026-12-21T17:59:54"
-  },
-  {
-    "source": "thn",
-    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-    "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script c",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "date": "2026-12-21T17:51:36"
   }
 ]
