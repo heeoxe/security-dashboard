@@ -210,6 +210,90 @@
     "date": "Fri, 18 Dec 26 12:00:00 +0000"
   },
   {
+    "source": "thn",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "date": "2026-12-25T21:23:47"
+  },
+  {
+    "source": "thn",
+    "title": " Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its c",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "date": "2026-12-25T15:31:01"
+  },
+  {
+    "source": "thn",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "desc": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get p",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "date": "2026-12-25T14:45:38"
+  },
+  {
+    "source": "thn",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "desc": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The a",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "date": "2026-12-25T12:23:34"
+  },
+  {
+    "source": "thn",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "date": "2026-12-25T11:39:38"
+  },
+  {
+    "source": "thn",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "date": "2026-12-25T11:16:28"
+  },
+  {
+    "source": "boannews",
+    "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+    "desc": "국내 대표 클라우드 서비스 제공사(CSP)인 네이버클라우드의 공공기관용 클라우드 서비스에서 외부 침해사고가 발생해 일부 고객사의 관리자 정보가 유출된 것으로 확인됐다.최근 NHN클라우드에서도 침해사고가 발생한 데 이어 주요 클라우드 사업자가 잇따라 해킹 공격의 표적이 되면서 공공·민간 전반의 클라우드 공급망 보안에 대한 우려가 커지고 있다.네이버클라우드 측은 공공기관용 클라우드의 ‘관리형 쿠버네티스 서비스(NKS)’에서 외부 공격자의 비정상적인 접근 시도를 인지했다고 25일 밝혔다. 네이버클라우드는 사고 인지 직후 개인정보보호위원회",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
+    "date": "2026-12-25 22:41:43"
+  },
+  {
+    "source": "boannews",
+    "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
+    "desc": "카드 탈취 조직 ‘퀵페치(QuickFetch)’가 인증서 발급 업체 디지서트(DigiCert)의 온라인 장바구니에 카드 정보를 빼돌리는 코드를 심었다. 전자상거래 보안 기업 샌섹(Sansec)은 22일(현지시각) 이 코드를 발견했다고 밝혔다.코드는 디지서트가 쓰는 번역 서비스를 거쳐 들어왔다. 트랜스퍼펙트(TransPerfect)의 원링크(OneLink)는 고객사마다 설정 파일을 따로 보관하는데, 공격자는 디지서트 설정 파일의 모든 언어 버전에 코드를 끼워 넣었다. 이 코드는 외부 서버 wxqzav[.]com에서 스크립트를 불러온다",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148213",
+    "date": "2026-12-25 22:40:59"
+  },
+  {
+    "source": "boannews",
+    "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+    "desc": "최근 공공·민간·의료·교육 분야를 가리지 않고 사이버 침해사고가 잇따르는 가운데, 정부가 연말연시 연휴 기간 보안 공백을 노린 사이버공격에 대비해 비상 대응태세 점검에 나섰다.청와대 국가안보실은 25일 연말연시 사이버위협에 대비한 관계기관 합동 대응태세 강화 조치를 발표했다.이번 조치는 최근 서울대학교병원 결제 수탁사 개인정보 유출, 연세대학교 서버 해킹 및 대표 홈페이지 접속 장애, 관세청 여행자 휴대품 세관신고 웹 해킹 추정 사고 등 굵직한 보안 사고가 연이어 발생한 상황에서, 보안 관리가 상대적으로 소홀해질 수 있는 연휴 기간",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148244",
+    "date": "2026-12-25 15:46:53"
+  },
+  {
+    "source": "boannews",
+    "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+    "desc": "관세청이 운영하는 여행자 휴대품 세관신고 웹 시스템이 외부 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 추정된다.특히 이번 사고는 인공지능(AI)을 활용한 해킹 정황이 의심되면서, 공공 대민 서비스 보안과 지능형 사이버 위협 대응 체계에 대한 경각심이 커지고 있다.관세청은 25일 보도자료를 통해 “지난 22일 여행자 휴대품 세관신고 웹에서 인공지능(AI)을 활용한 해킹으로 판단되는 비정상적 접근을 확인하고 즉시 긴급 차단 등 보안 조치를 실시했다”고 밝혔다.현재까지 관세청이 파악한 유출 추정 규모는 약 86만명 수준이다",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+    "date": "2026-12-25 15:27:49"
+  },
+  {
+    "source": "boannews",
+    "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+    "desc": "연세대학교가 약 두 달 만에 또다시 외부 사이버 공격을 받은 정황이 포착된 가운데, 대표 홈페이지 접속 장애까지 이어지면서 학내외 혼란이 커지고 있다.25일 오후 2시 기준 연세대 대표 홈페이지 접속이 원활하지 않은 상황이 지속되고 있다. 대학 측은 지난 12월 24일 오후 서버 해킹 사실을 인지한 뒤 경찰에 수사를 요청하고 관계기관에 사고를 신고한 상태다.이번 공격은 랜섬웨어로 추정되는 서버 침해 형태로 파악됐다. 연세대는 신고 접수 이후 교육부 사이버안전센터와 한국인터넷진흥원(KISA)에도 관련 내용을 알렸고, 서울경찰청 사이버",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+    "date": "2026-12-25 15:01:53"
+  },
+  {
+    "source": "boannews",
+    "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+    "desc": "AI 코딩 에이전트용 지침 모음인 ‘스킬’로 위장한 악성코드가 대량으로 퍼지고 있다. 보안 기업 제이프로그(JFrog)는 스킬을 모아 둔 사이트 skills.sh에서 악성 스킬 9100개가량을 찾았다며 실제 규모는 더 클 수 있고 공격도 아직 진행 중이라고 밝혔다.skills.sh는 스킬 설치 도구가 익명으로 보내는 설치 횟수를 바탕으로 ‘인기’와 ‘급상승’ 순위를 매긴다. 공격자는 무료 호스팅 서비스 surge.sh의 사이트 33곳에 3778개, 이름이 ‘-kit’로 끝나는 깃허브 저장소 448곳에 5327개를 올렸다. surge",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
+    "date": "2026-12-25 14:30:00"
+  },
+  {
     "source": "boannews",
     "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
     "desc": "서울대학교병원의 카드 결제 서비스를 위탁 운영했던 한국결제네트웍스(KPN)에서 외부인의 비인가 접근에 따른 개인정보 유출 사고가 발생했다.서울대학교병원은 24일 공식 홈페이지를 통해 외부 결제 수탁업체 개인정보 유출 사고 안내문을 게시하고, 사고 개요와 유출 항목, 대응 조치 및 피해 예방 방법 등을 안내했다.이번 사고는 2026년 12월 12일 오전 6시 58분경 한국결제네트웍스(KPN)가 운영하는 가맹점 업무 서비스 시스템(SmartRPA)에 외부인이 비인가 접근하면서 발생했다. 이로 인해 해당 시스템에서 관리하던 일부 고객의",
@@ -614,89 +698,5 @@
     "desc": "미국 사이버보안·인프라보안청(CISA)이 22일(현지시각) 서비스나우(ServiceNow)와 애플 제품의 취약점 2개를 ‘알려진 악용 취약점’(KEV) 목록에 추가했다. 실제 공격에 쓰였다는 증거가 나왔다는 이유다. 연방 민간기관은 25일까지 조치를 마쳐야 한다.첫 번째는 서비스나우 AI 플랫폼의 ‘안전하지 않은 리플렉션’ 취약점(CVE-2026-138442)이다. 외부 입력값에 따라 실행할 프로그램 코드가 정해지는 결함이다. CISA에 따르면 인증을 거치지 않은 원격 공격자가 스크립트 샌드박스(격리 실행 환경) 제한을 우회해 고객",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148185",
     "date": "2026-12-23 13:57:31"
-  },
-  {
-    "source": "boannews",
-    "title": "다후아 ‘슈퍼AI코딩’, 국내 7개 현장서 CCTV 녹화 용량 평균 70.9% 절감",
-    "desc": "다후아테크놀로지(이하 다후아)가 국내 7개 현장에서 지능형 영상 인코딩 기술 ‘슈퍼AI코딩’을 실측한 결과, 일반 녹화 대비 하루 녹화 용량을 평균 70.9% 절감했다고 밝혔다.테스트는 10월 29일부터 12월 7일까지 주차장, 주택 입구, 창고 출입구, 카페, 도로·인도, 복도·계단, 실내 매장 등에서 진행됐다. 현장별로 동일 카메라를 같은 해상도·30fps로 설정해 일반 H.265(CBR, 2048~3072kbps) 녹화와 슈퍼AI코딩의 24시간 녹화 용량을 비교했다.절감 효과가 가장 큰 곳은 카페로, 하루 녹화 용량이 20.8",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148197",
-    "date": "2026-12-23 13:34:40"
-  },
-  {
-    "source": "boannews",
-    "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동",
-    "desc": "정부가 23일 발표한 ‘제2차 공공기관 지방이전 계획’에 국가 보안관제와 초민감 데이터 핵심 기관이 대거 포함됐다.관계부처는 이날 국무총리 주재 합동브리핑에서 2005년 1차 이전 이후 20여년 만에 174개 기관을 옮기는 2차 공공기관 지방이전을 확정했다. 수도권 소재 검토 대상 340개 기관에 적용하는 잔류 기준을 기존 13개에서 6개로 축소해 이전 대상을 추렸다. 이전 종사자는 약 3만5000명, 연간 사업·투자 규모는 64조원 수준이며 2027년 상반기 기관별 이전계획 수립을 거쳐 하반기부터 임차 방식을 우선 활용해 순차 착",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148198",
-    "date": "2026-12-23 13:31:59"
-  },
-  {
-    "source": "boannews",
-    "title": "두원전자통신, 360° 전방위 감시 ‘AI 서라운드 카메라’ 출시",
-    "desc": "CCTV 전문기업 두원전자통신(대표 이상석)이 자체 특허기술을 기반으로 개발한 다채널 지능형 CCTV 솔루션 ‘AI 서라운드 카메라’를 출시했다고 밝혔다.AI 서라운드 카메라는 최대 5개의 500만 화소급 고정형 광학 모듈과 1개의 고배율 PTZ 카메라를 하나의 하우징에 통합한 제품이다. 넓은 감시 영역을 확보하기 위해 여러 대의 CCTV를 개별 설치해야 했던 기존 방식과 달리 하나의 장비로 360° 전방위 감시가 가능해 설치 공간과 시공 부담을 줄일 수 있다.단일 IP(One IP) 기술을 적용해 최대 6개 영상 채널을 하나의 I",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148195",
-    "date": "2026-12-23 13:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "韓 정보보호 산업, 연매출 첫 20조원 돌파... 반도체값 급등에 수출은 타격",
-    "desc": "국내 정보보호 산업 연 매출이 사상 처음으로 20조 원을 돌파했다.2025년 한 해 정보보호 산업 매출액은 네트워크 보안과 보안컨설팅, 출입통제·생체인식 등의 수요 증가로 11.1% 늘었다. 엔드포인트 보안 등의 선전으로 정보보안 분야 수출이 10.9% 늘었다. 하지만 메모리값 급등으로 장비 등 물리보안 분야가 타격을 입으며 전체 정보보호 수출액은 7% 감소했다. 정보보호 산업 종사자 수는 6만9385명으로 4.5% 늘었다.23일 과학기술정보통신부(부총리 겸 장관 배경훈)와 한국정보보호산업협회(KISIA, 회장 김진수)는 ‘2025",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148194",
-    "date": "2026-12-23 12:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
-    "desc": "전 세계 항공사가 사용하는 아마데우스(Amadeus) 여객 시스템의 인프라 설정 변경 오류로 일본 내 50여 개 공항 수속이 마비되며 일본항공(JAL) 국내선 116편이 결항(약 1만 4천여 명 피해)되었다. 이번 사고는 외부 해킹이 아닌 기술적 오류로 확인되었으나, 단일 핵심 플랫폼에 의존하는 구조에서는 단 한 번의 설정 실수만으로도 국가 간 항공망이 동시에 멈출 수 있음을 보여주었다. 해킹보다 무서운 단일 시스템 의존을 극복하기 위한 백업 체계 구축이 중요하며, 승객은 전산 장애 시 수기 수속을 빠르게 진행할 수 있도록 모바일",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148196",
-    "date": "2026-12-23 10:32:54"
-  },
-  {
-    "source": "boannews",
-    "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
-    "desc": "스페인 교통총국(DGT)이 사이버 보안 사고로 일부 서비스를 제한해 운영하고 있다. 연휴 이동이 2390만 건을 넘을 것으로 예상되는 성탄절 교통 특별 대책(Operación Navidad) 기간에 터진 사고다.교통총국은 엑스(X)에 글을 올려 사이버 보안 사고로 앞으로 며칠간 일부 서비스를 제한해 운영한다고 밝혔다. 시스템을 지키고 시민의 정보를 보호하려고 ‘예외적 조치’를 했다는 설명이다. 어떤 공격을 받았는지, 개인정보가 새어 나갔는지는 밝히지 않았다.차질은 모바일 앱 ‘miDGT’와 전자민원 포털(sede electrónic",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148157",
-    "date": "2026-12-23 10:28:29"
-  },
-  {
-    "source": "boannews",
-    "title": "크리스마스 앞둔 영국 기업들 줄줄이 뚫려... 열흘 새 브랜드 22곳 이상 사고 알려",
-    "desc": "크리스마스를 앞두고 영국에서 영업하는 브랜드 최소 22곳이 열흘 새 고객들에게 사이버 사고를 알렸다. 상당수는 거래하던 외부 기술 업체가 뚫리면서 피해가 고객사로 번진 경우다.마케팅 소프트웨어 업체 욧포(Yotpo)는 10일 침입을 발견해 나흘 뒤 차단했다. 욧포를 쓰던 셔츠 브랜드 TM루윈, 축구 구단 리버풀FC, 윔블던 대회 쇼핑몰, 앤서머스의 고객들이 피해를 봤다. TM루윈은 고객들에게 해커가 이름, 이메일 주소, 전화번호에 접근했을 수 있다고 알렸다. 욧포 최고경영자는 어떤 침해였는지 확인해 주지 않았지만, 공격자들이 일부",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148125",
-    "date": "2026-12-23 10:12:58"
-  },
-  {
-    "source": "boannews",
-    "title": "라온시큐어, 암호 자산 진단·전환 아우른 PQC 솔루션 2종 공개",
-    "desc": "라온시큐어가 양자내성암호(PQC) 진단과 전환을 일괄 지원하는 신규 솔루션 2종을 23일 출시했다.라온시큐어는 암호 자산 진단 도구 ‘PQC 스캐너’(PQC Scanner)와 웹 서비스 전환 도구 ‘PQC 게이트웨이’(PQC Gateway)를 함께 선보였다. 현재 암호화된 데이터를 미리 모아 추후 양자컴퓨터로 해독하는 ‘선수집·후해독’(HNDL) 위협이 커지면서 금융·의료·공공 분야의 선제 대응 요구가 높아진 흐름을 반영했다. 기존 IT 인프라를 유지한 채 암호체계를 단계적으로 바꾸려는 기업과 기관의 기술·비용 부담을 덜어내는 데",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148192",
-    "date": "2026-12-23 10:02:35"
-  },
-  {
-    "source": "boannews",
-    "title": "아우토크립트, 차량용 보안 SW에 양자내성암호 적용",
-    "desc": "아우토크립트가 양자내성암호(PQC)를 적용한 차량용 보안 소프트웨어를 23일 출시했다.아우토크립트는 양자컴퓨터 발전으로 불거진 기존 암호체계 취약성에 대응하고자 차량용 하드웨어 보안 모듈 ‘오토크립트HSM’(AutoCrypt HSM) 3세대에 PQC 기술을 적용했다. 미국 국립표준기술연구소(NIST)가 표준화한 △ML-KEM △ML-DSA △LMS △XMSS 등 4종 알고리즘을 지원한다. 모든 PQC 연산을 HSM 코어 내부에서 직접 처리하도록 설계해 차량 소프트웨어의 무결성과 인증 체계를 강화했다.완성차 제조사와 부품사는 이 제품",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148189",
-    "date": "2026-12-23 10:00:32"
-  },
-  {
-    "source": "boannews",
-    "title": "갓루트, 공격자 관점 보안 운영으로 글로벌 시장 접점 넓혀",
-    "desc": "공격형 사이버보안 기업 갓루트(GOTROOT)가 공격자 관점 보안 운영 역량을 강화하며 해외 보안 기업과 협력 논의에 나섰다.갓루트는 모의침투(레드팀)와 취약점 검증, 실무 교육, 보안 시스템 운영을 하나로 묶은 ‘오펜시브 보안’ 체계를 강화한다. 연 1회 단순 점검 대신 공격 전술 체계인 마이터 어택(MITRE ATT&CK)을 적용해 초기 침투부터 권한 상승, 내부 이동, 핵심 자산 접근까지 지속 점검한다. 도출한 개선점을 현장 보안 장비 운영까지 연결한다.갓루트는 프랑스 버그바운티·취약점 공개(VDP) 플랫폼 ‘예스위핵’(Yes",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148186",
-    "date": "2026-12-23 09:55:49"
-  },
-  {
-    "source": "thn",
-    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-    "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and ",
-    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "date": "2026-12-22T23:12:41"
-  },
-  {
-    "source": "thn",
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it ",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "date": "2026-12-22T23:01:20"
   }
 ]
