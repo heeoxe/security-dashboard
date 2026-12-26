@@ -1,5 +1,25 @@
 [
   {
+    "cve": "CVE-2026-42504",
+    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "mime"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-06-02",
+    "updated": "2026-12-25",
+    "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-101883",
     "title": "OpenClaw Windows Node through 2026.12.16 SSRF via canvas.present",
     "desc": "OpenClaw Windows Node through 2026.12.16 contains a server-side request forgery vulnerability in the canvas.present capability that bypasses URL risk evaluation enforced by canvas.navigate. Attackers with gateway or agent access can issue canvas.present to make the node's WebView send requests to localhost, private networks, or tailnet services from the user's machine.",
@@ -1065,28 +1085,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-155831",
-    "title": "WebP Convert prior to 2.10.3 Improper Certificate Validation in Wpc and Ewww Converters",
-    "desc": "WebP Convert prior to 2.10.3 contains an improper certificate validation vulnerability in the Wpc and Ewww converters, where Wpc::doActualConvert in src/Convert/Converters/Wpc.php and two requests in src/Convert/Converters/Ewww.php set CURLOPT_SSL_VERIFYPEER to false. Attackers with an on-path network position between a site using either converter and its conversion API can present any certificate",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-295"
-    ],
-    "affected": [
-      {
-        "vendor": "rosell-dk",
-        "product": "WebP Convert"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-23",
-    "updated": "2026-12-25",
-    "url": "https://github.com/rosell-dk/webp-convert/issues/374",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-156101",
     "title": "JupyterLab 4.5.7 before 4.6.7 Command Link Prompt Bypass in Notebooks",
     "desc": "JupyterLab 4.5.7 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, as bundled in Notebook 7, skips the \"Run Command?\" prompt for Markdown-cell command links once all code cells are trusted, a state that saving, clearing outputs, or adding a cell reaches without the user granting trust. Attackers can share notebooks whose disguised button runs arbitrary commands, such as executing cells in the user's kerne",
@@ -1358,50 +1356,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-77231",
-    "title": "Camunda 8 Cross-Tenant Job Access via StreamActivatedJobs tenantIds",
-    "desc": "Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job streaming, where the PROVIDED tenant filter branch of BpmnJobActivationBehavior only checks that a job's tenant appears in the client-supplied tenantIds list without verifying the caller's tenant memberships. Authenticated workers with multi-tenancy checks enabled can open a StreamA",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-863"
-    ],
-    "affected": [
-      {
-        "vendor": "Camunda",
-        "product": "Camunda 8"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-22",
-    "updated": "2026-12-25",
-    "url": "https://github.com/camunda/camunda/commit/083921fc831493a2b58aacc90b83e65870ec47c9",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-81752",
-    "title": "ZITADEL prior to 4.23.0 Instance-Wide Username Claim via LIKE Wildcards in Organization Domain",
-    "desc": "ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards vulnerability in the organization domain claim, where the query in internal/query/user.go and user_claimed_user_ids.sql matches users against the pattern LIKE '%@' + domain without escaping the LIKE metacharacters % and _ in the verified domain. An attacker with permission to manage the domains of any organization (org.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-155"
-    ],
-    "affected": [
-      {
-        "vendor": "ZITADEL",
-        "product": "ZITADEL"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-23",
-    "updated": "2026-12-25",
-    "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-g7q4-vwjg-vxcq",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-82643",
     "title": "WWBN AVideo Unauthenticated Rate Limit Bypass via preauthorize.json.php",
     "desc": "WWBN AVideo before 29.1.0 contains an unauthenticated credential submission vulnerability in plugin/Live/api/preauthorize.json.php that accepts credentials over GET without rate limiting. Attackers can submit correct credentials repeatedly to trigger uncapped two-factor confirmation emails and perform sustained password guessing attacks against user accounts.",
@@ -1663,26 +1617,6 @@
     "published": "2026-09-03",
     "updated": "2026-12-25",
     "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-r69x-6mr2-q23v",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-42504",
-    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "mime"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-06-02",
-    "updated": "2026-12-25",
-    "url": "https://go.dev/issue/79217",
     "source": "CISA Vulnrichment"
   },
   {
@@ -3868,6 +3802,92 @@
     "published": "2026-12-21",
     "updated": "2026-12-25",
     "url": "https://vuldb.com/vuln/462439",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-155831",
+    "title": "WebP Convert prior to 2.10.3 Improper Certificate Validation in Wpc and Ewww Converters",
+    "desc": "WebP Convert prior to 2.10.3 contains an improper certificate validation vulnerability in the Wpc and Ewww converters, where Wpc::doActualConvert in src/Convert/Converters/Wpc.php and two requests in src/Convert/Converters/Ewww.php set CURLOPT_SSL_VERIFYPEER to false. Attackers with an on-path network position between a site using either converter and its conversion API can present any certificate",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-295"
+    ],
+    "affected": [
+      {
+        "vendor": "rosell-dk",
+        "product": "WebP Convert"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-23",
+    "updated": "2026-12-24",
+    "url": "https://github.com/rosell-dk/webp-convert/issues/374",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-12-24",
+    "url": "https://go.dev/issue/80405",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-77231",
+    "title": "Camunda 8 Cross-Tenant Job Access via StreamActivatedJobs tenantIds",
+    "desc": "Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job streaming, where the PROVIDED tenant filter branch of BpmnJobActivationBehavior only checks that a job's tenant appears in the client-supplied tenantIds list without verifying the caller's tenant memberships. Authenticated workers with multi-tenancy checks enabled can open a StreamA",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-863"
+    ],
+    "affected": [
+      {
+        "vendor": "Camunda",
+        "product": "Camunda 8"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-12-22",
+    "updated": "2026-12-24",
+    "url": "https://github.com/camunda/camunda/commit/083921fc831493a2b58aacc90b83e65870ec47c9",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-81752",
+    "title": "ZITADEL prior to 4.23.0 Instance-Wide Username Claim via LIKE Wildcards in Organization Domain",
+    "desc": "ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards vulnerability in the organization domain claim, where the query in internal/query/user.go and user_claimed_user_ids.sql matches users against the pattern LIKE '%@' + domain without escaping the LIKE metacharacters % and _ in the verified domain. An attacker with permission to manage the domains of any organization (org.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-155"
+    ],
+    "affected": [
+      {
+        "vendor": "ZITADEL",
+        "product": "ZITADEL"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-23",
+    "updated": "2026-12-24",
+    "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-g7q4-vwjg-vxcq",
     "source": "CISA Vulnrichment"
   },
   {
@@ -7791,26 +7811,6 @@
     "published": "2026-12-23",
     "updated": "2026-12-24",
     "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1808",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2026-12-24",
-    "url": "https://go.dev/issue/80405",
     "source": "CISA Vulnrichment"
   },
   {
