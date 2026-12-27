@@ -1,5 +1,63 @@
 [
   {
+    "cve": "CVE-2026-152760",
+    "title": "Org.jgroups:jgroups: jgroups x509token shared cipher race, token replay, and case-insensitive secret comparison",
+    "desc": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-362"
+    ],
+    "affected": [
+      {
+        "vendor": "Red Hat",
+        "product": "Exploit Intelligence"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Exploit Intelligence"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat AMQ Broker 7"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat build of Apache Camel 4 for Quarkus 3"
+      },
+      {
+        "vendor": "Red Hat",
+        "product": "Red Hat build of Apache Camel for Spring Boot 4"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-15",
+    "updated": "2026-12-27",
+    "url": "https://access.redhat.com/security/cve/CVE-2026-152760",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-12-27",
+    "url": "https://go.dev/issue/80405",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-42504",
     "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
     "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
@@ -15,8 +73,603 @@
     "exploitation": "none",
     "isKev": false,
     "published": "2026-06-02",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158088",
+    "title": "NASA CryptoLib SDLS Extended Procedures Key Management crypto_key_mgmt.c Crypto_Key_verify out-of-bounds write",
+    "desc": "A vulnerability was found in NASA CryptoLib 1.5.0/1.5.1/1.5.2. Impacted is the function Crypto_Key_verify of the file src/core/crypto_key_mgmt.c of the component SDLS Extended Procedures Key Management. The manipulation results in out-of-bounds write. The attack can be launched remotely. The exploit has been made public and could be used. The project was informed of the problem early through an is",
+    "cvss": 6.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-787",
+      "CWE-119"
+    ],
+    "affected": [
+      {
+        "vendor": "NASA",
+        "product": "CryptoLib"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-12-23",
+    "updated": "2026-12-27",
+    "url": "https://vuldb.com/vuln/463843",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-157312",
+    "title": "Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG Resize",
+    "desc": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-190"
+    ],
+    "affected": [
+      {
+        "vendor": "Proxmox Server Solutions GmbH",
+        "product": "spiceterm"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-12-22",
+    "updated": "2026-12-27",
+    "url": "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=1a4035ceb72160e2fe305219873e62e66bad511f",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2023-4378",
+    "title": "Insertion of Sensitive Information Into Sent Data in GitLab",
+    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions starting from 11.8 before 16.1.5, all versions starting from 16.2 before 16.2.5, all versions starting from 16.3 before 16.3.1. A malicious Maintainer can, under specific circumstances, leak the sentry token by changing the configured URL in the Sentry error tracking settings page. This was as a result of an incomplete fix for CVE",
+    "cvss": 5.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-201"
+    ],
+    "affected": [
+      {
+        "vendor": "GitLab",
+        "product": "GitLab"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2023-09-01",
+    "updated": "2026-12-26",
+    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/422134",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2023-6371",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in GitLab",
+    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions before 16.8.5, all versions starting from 16.9 before 16.9.3, all versions starting from 16.10 before 16.10.1. A wiki page with a crafted payload may lead to a Stored XSS, allowing attackers to perform arbitrary actions on behalf of victims.",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "GitLab",
+        "product": "GitLab"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2024-03-28",
+    "updated": "2026-12-26",
+    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/433021",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2023-7028",
+    "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab",
+    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5, 16.5 prior to 16.5.6, 16.6 prior to 16.6.4, and 16.7 prior to 16.7.2 in which user account password reset emails could be delivered to an unverified email address.",
+    "cvss": 10,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-640"
+    ],
+    "affected": [
+      {
+        "vendor": "GitLab",
+        "product": "GitLab"
+      }
+    ],
+    "exploitation": "active",
+    "isKev": true,
+    "published": "2024-01-12",
+    "updated": "2026-12-26",
+    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/436084",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-150978",
+    "title": "WordPress Car Rental Manager plugin < 1.5.11 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. Car Rental Manager car-rental-manager allows Stored XSS.This issue affects Car Rental Manager: from n/a before 1.5.11.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Magepeople inc.",
+        "product": "Car Rental Manager"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/car-rental-manager/vulnerability/wordpress-car-rental-manager-plugin-1-5-11-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152474",
+    "title": "WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Reflected XSS.This issue affects Thim Elementor Kit: from n/a before 1.5.2.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "ThimPress",
+        "product": "Thim Elementor Kit"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/thim-elementor-kit/vulnerability/wordpress-thim-elementor-kit-plugin-1-5-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152525",
+    "title": "WordPress Everest Backup plugin < 2.3.19 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everestthemes Everest Backup everest-backup allows Reflected XSS.This issue affects Everest Backup: from n/a before 2.3.19.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Everestthemes",
+        "product": "Everest Backup"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/everest-backup/vulnerability/wordpress-everest-backup-plugin-2-3-19-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152540",
+    "title": "WordPress Simply Static plugin < 3.9.7 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.7.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Patrick Posner",
+        "product": "Simply Static"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-7-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152554",
+    "title": "WordPress KA3 Accessibility Issue Register plugin < 0.2.1 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in KA3 Intelligent Digital Solutions KA3 Accessibility Issue Register ka3-accessibility-issue-register allows Stored XSS.This issue affects KA3 Accessibility Issue Register: from n/a before 0.2.1.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "KA3 Intelligent Digital Solutions",
+        "product": "KA3 Accessibility Issue Register"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/ka3-accessibility-issue-register/vulnerability/wordpress-ka3-accessibility-issue-register-plugin-0-2-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152560",
+    "title": "WordPress Majestic Support plugin < 1.2.8 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad Majestic Support majestic-support allows Stored XSS.This issue affects Majestic Support: from n/a before 1.2.8.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Ahmad",
+        "product": "Majestic Support"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/majestic-support/vulnerability/wordpress-majestic-support-plugin-1-2-8-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152561",
+    "title": "WordPress Flexible Subscriptions plugin < 1.8.15 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Desk Flexible Subscriptions flexible-subscriptions allows Stored XSS.This issue affects Flexible Subscriptions: from n/a before 1.8.15.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "WP Desk",
+        "product": "Flexible Subscriptions"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/flexible-subscriptions/vulnerability/wordpress-flexible-subscriptions-plugin-1-8-15-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152578",
+    "title": "WordPress Webba Booking plugin < 6.5.14 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webba Plugins Webba Booking webba-booking-lite allows Stored XSS.This issue affects Webba Booking: from n/a before 6.5.14.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Webba Plugins",
+        "product": "Webba Booking"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/webba-booking-lite/vulnerability/wordpress-webba-booking-plugin-6-5-14-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152580",
+    "title": "WordPress Appointment Hour Booking plugin < 1.6.18 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appointment Hour Booking appointment-hour-booking allows Stored XSS.This issue affects Appointment Hour Booking: from n/a before 1.6.18.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Codepeople",
+        "product": "Appointment Hour Booking"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/appointment-hour-booking/vulnerability/wordpress-appointment-hour-booking-plugin-1-6-18-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-152581",
+    "title": "WordPress weForms plugin < 1.6.32 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid weForms weforms allows DOM-Based XSS.This issue affects weForms: from n/a before 1.6.32.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Bold Grid",
+        "product": "weForms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/weforms/vulnerability/wordpress-weforms-plugin-1-6-32-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-156995",
+    "title": "WordPress Essential Real Estate plugin < 5.4.1 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in g5theme Essential Real Estate essential-real-estate allows Stored XSS.This issue affects Essential Real Estate: from n/a before 5.4.1.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "g5theme",
+        "product": "Essential Real Estate"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/essential-real-estate/vulnerability/wordpress-essential-real-estate-plugin-5-4-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-157142",
+    "title": "WordPress Automatic Domain Changer plugin < 3.0.2 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in nuagelab Automatic Domain Changer automatic-domain-changer allows Stored XSS.This issue affects Automatic Domain Changer: from n/a before 3.0.2.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "nuagelab",
+        "product": "Automatic Domain Changer"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/automatic-domain-changer/vulnerability/wordpress-automatic-domain-changer-plugin-3-0-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-157189",
+    "title": "WordPress Conversios.io plugin < 7.2.31 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Conversios Conversios.io enhanced-e-commerce-for-woocommerce-store allows Reflected XSS.This issue affects Conversios.io: from n/a before 7.2.31.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Conversios",
+        "product": "Conversios.io"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/enhanced-e-commerce-for-woocommerce-store/vulnerability/wordpress-conversios-io-plugin-7-2-31-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-157194",
+    "title": "WordPress WP Directory Kit plugin < 1.6.10 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit WP Directory Kit wpdirectorykit allows Stored XSS.This issue affects WP Directory Kit: from n/a before 1.6.10.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Wp Directory Kit",
+        "product": "WP Directory Kit"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/wpdirectorykit/vulnerability/wordpress-wp-directory-kit-plugin-1-6-10-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-157196",
+    "title": "WordPress WPMobile.App plugin < 11.100 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a before 11.100.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Amauri.IO",
+        "product": "WPMobile.App"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/wpappninja/vulnerability/wordpress-wpmobile-app-plugin-11-100-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158153",
+    "title": "WordPress Freesoul Deactivate Plugins – Plugin manager and cleanup plugin < 2.9.0 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Jose Mortellaro Freesoul Deactivate Plugins – Plugin manager and cleanup freesoul-deactivate-plugins allows Reflected XSS.This issue affects Freesoul Deactivate Plugins – Plugin manager and cleanup: from n/a before 2.9.0.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Jose Mortellaro",
+        "product": "Freesoul Deactivate Plugins – Plugin manager and cleanup"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/freesoul-deactivate-plugins/vulnerability/wordpress-freesoul-deactivate-plugins-plugin-manager-and-cleanup-plugin-2-9-0-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158503",
+    "title": "WordPress Ultra Addons for WPForms plugin < 1.1.4 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Ultra Addons for WPForms ultra-addons-for-wpforms allows DOM-Based XSS.This issue affects Ultra Addons for WPForms: from n/a before 1.1.4.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Themefic",
+        "product": "Ultra Addons for WPForms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/ultra-addons-for-wpforms/vulnerability/wordpress-ultra-addons-for-wpforms-plugin-1-1-4-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158523",
+    "title": "WordPress Starbox plugin < 3.5.5 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in SEO Squirrly Starbox starbox allows Stored XSS.This issue affects Starbox: from n/a before 3.5.5.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "SEO Squirrly",
+        "product": "Starbox"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/starbox/vulnerability/wordpress-starbox-plugin-3-5-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158654",
+    "title": "WordPress Testimonial Slider plugin < 3.0.6 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Stored XSS.This issue affects Testimonial Slider: from n/a before 3.0.6.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Mamunur Rashid",
+        "product": "Testimonial Slider"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/testimonial-slider-and-showcase/vulnerability/wordpress-testimonial-slider-plugin-3-0-6-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158660",
+    "title": "WordPress HivePress plugin < 1.8.8 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HivePress HivePress hivepress allows Stored XSS.This issue affects HivePress: from n/a before 1.8.8.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "HivePress",
+        "product": "HivePress"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/hivepress/vulnerability/wordpress-hivepress-plugin-1-8-8-cross-site-scripting-xss-vulnerability-3?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-158754",
+    "title": "WordPress Ultimate Post Kit plugin < 4.6.9 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate Post Kit ultimate-post-kit allows Stored XSS.This issue affects Ultimate Post Kit: from n/a before 4.6.9.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "BdThemes",
+        "product": "Ultimate Post Kit"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/ultimate-post-kit/vulnerability/wordpress-ultimate-post-kit-plugin-4-6-9-cross-site-scripting-xss-vulnerability?_s_id=cve",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-159721",
+    "title": "WordPress Absolutely Glamorous Custom Admin plugin < 7.2.9 - Cross Site Scripting (XSS) vulnerability",
+    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Stored XSS.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9.",
+    "cvss": 6.5,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-79"
+    ],
+    "affected": [
+      {
+        "vendor": "Cusmin",
+        "product": "Absolutely Glamorous Custom Admin"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-25",
+    "updated": "2026-12-26",
+    "url": "https://patchstack.com/database/wordpress/plugin/ag-custom-admin/vulnerability/wordpress-absolutely-glamorous-custom-admin-plugin-7-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
@@ -406,72 +1059,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2023-4378",
-    "title": "Insertion of Sensitive Information Into Sent Data in GitLab",
-    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions starting from 11.8 before 16.1.5, all versions starting from 16.2 before 16.2.5, all versions starting from 16.3 before 16.3.1. A malicious Maintainer can, under specific circumstances, leak the sentry token by changing the configured URL in the Sentry error tracking settings page. This was as a result of an incomplete fix for CVE",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-201"
-    ],
-    "affected": [
-      {
-        "vendor": "GitLab",
-        "product": "GitLab"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2023-09-01",
-    "updated": "2026-12-26",
-    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/422134",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2023-6371",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in GitLab",
-    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions before 16.8.5, all versions starting from 16.9 before 16.9.3, all versions starting from 16.10 before 16.10.1. A wiki page with a crafted payload may lead to a Stored XSS, allowing attackers to perform arbitrary actions on behalf of victims.",
-    "cvss": 8.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "GitLab",
-        "product": "GitLab"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2024-03-28",
-    "updated": "2026-12-26",
-    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/433021",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2023-7028",
-    "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab",
-    "desc": "An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5, 16.5 prior to 16.5.6, 16.6 prior to 16.6.4, and 16.7 prior to 16.7.2 in which user account password reset emails could be delivered to an unverified email address.",
-    "cvss": 10,
-    "severity": "CRITICAL",
-    "cwes": [
-      "CWE-640"
-    ],
-    "affected": [
-      {
-        "vendor": "GitLab",
-        "product": "GitLab"
-      }
-    ],
-    "exploitation": "active",
-    "isKev": true,
-    "published": "2024-01-12",
-    "updated": "2026-12-26",
-    "url": "https://gitlab.com/gitlab-org/gitlab/-/issues/436084",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-109652",
     "title": "Frappe ERPNext before 15.119.1 Server-Side Template Injection via Message Fields",
     "desc": "Frappe ERPNext before 15.119.1 and 16.x before 16.32.0 contains a server-side template injection vulnerability because user-controlled message fields are not validated before template rendering, allowing expressions to run in an unrestricted context. Authenticated attackers holding a common operational role can inject template expressions to read and write arbitrary database data, delete documents",
@@ -645,26 +1232,6 @@
     "published": "2026-12-24",
     "updated": "2026-12-26",
     "url": "https://github.com/openclaw/mcporter/commit/d4f510efa30573f0b9149bc642110e1b69b5b360",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2026-12-25",
-    "url": "https://go.dev/issue/80405",
     "source": "CISA Vulnrichment"
   },
   {
@@ -897,226 +1464,6 @@
     "published": "2026-12-17",
     "updated": "2026-12-25",
     "url": "https://github.com/luarvique/openwebrx/commit/cc796714a5aa2764c35e274cb3b5d65f82f7dc73",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-150978",
-    "title": "WordPress Car Rental Manager plugin < 1.5.11 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. Car Rental Manager car-rental-manager allows Stored XSS.This issue affects Car Rental Manager: from n/a before 1.5.11.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Magepeople inc.",
-        "product": "Car Rental Manager"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/car-rental-manager/vulnerability/wordpress-car-rental-manager-plugin-1-5-11-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152474",
-    "title": "WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Reflected XSS.This issue affects Thim Elementor Kit: from n/a before 1.5.2.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "ThimPress",
-        "product": "Thim Elementor Kit"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/thim-elementor-kit/vulnerability/wordpress-thim-elementor-kit-plugin-1-5-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152525",
-    "title": "WordPress Everest Backup plugin < 2.3.19 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everestthemes Everest Backup everest-backup allows Reflected XSS.This issue affects Everest Backup: from n/a before 2.3.19.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Everestthemes",
-        "product": "Everest Backup"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/everest-backup/vulnerability/wordpress-everest-backup-plugin-2-3-19-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152540",
-    "title": "WordPress Simply Static plugin < 3.9.7 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.7.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Patrick Posner",
-        "product": "Simply Static"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-7-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152554",
-    "title": "WordPress KA3 Accessibility Issue Register plugin < 0.2.1 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in KA3 Intelligent Digital Solutions KA3 Accessibility Issue Register ka3-accessibility-issue-register allows Stored XSS.This issue affects KA3 Accessibility Issue Register: from n/a before 0.2.1.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "KA3 Intelligent Digital Solutions",
-        "product": "KA3 Accessibility Issue Register"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/ka3-accessibility-issue-register/vulnerability/wordpress-ka3-accessibility-issue-register-plugin-0-2-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152560",
-    "title": "WordPress Majestic Support plugin < 1.2.8 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad Majestic Support majestic-support allows Stored XSS.This issue affects Majestic Support: from n/a before 1.2.8.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Ahmad",
-        "product": "Majestic Support"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/majestic-support/vulnerability/wordpress-majestic-support-plugin-1-2-8-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152561",
-    "title": "WordPress Flexible Subscriptions plugin < 1.8.15 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Desk Flexible Subscriptions flexible-subscriptions allows Stored XSS.This issue affects Flexible Subscriptions: from n/a before 1.8.15.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "WP Desk",
-        "product": "Flexible Subscriptions"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/flexible-subscriptions/vulnerability/wordpress-flexible-subscriptions-plugin-1-8-15-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152578",
-    "title": "WordPress Webba Booking plugin < 6.5.14 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webba Plugins Webba Booking webba-booking-lite allows Stored XSS.This issue affects Webba Booking: from n/a before 6.5.14.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Webba Plugins",
-        "product": "Webba Booking"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/webba-booking-lite/vulnerability/wordpress-webba-booking-plugin-6-5-14-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152580",
-    "title": "WordPress Appointment Hour Booking plugin < 1.6.18 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appointment Hour Booking appointment-hour-booking allows Stored XSS.This issue affects Appointment Hour Booking: from n/a before 1.6.18.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Codepeople",
-        "product": "Appointment Hour Booking"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/appointment-hour-booking/vulnerability/wordpress-appointment-hour-booking-plugin-1-6-18-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-152581",
-    "title": "WordPress weForms plugin < 1.6.32 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid weForms weforms allows DOM-Based XSS.This issue affects weForms: from n/a before 1.6.32.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Bold Grid",
-        "product": "weForms"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/weforms/vulnerability/wordpress-weforms-plugin-1-6-32-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
@@ -2421,116 +2768,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-156995",
-    "title": "WordPress Essential Real Estate plugin < 5.4.1 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in g5theme Essential Real Estate essential-real-estate allows Stored XSS.This issue affects Essential Real Estate: from n/a before 5.4.1.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "g5theme",
-        "product": "Essential Real Estate"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/essential-real-estate/vulnerability/wordpress-essential-real-estate-plugin-5-4-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157142",
-    "title": "WordPress Automatic Domain Changer plugin < 3.0.2 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in nuagelab Automatic Domain Changer automatic-domain-changer allows Stored XSS.This issue affects Automatic Domain Changer: from n/a before 3.0.2.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "nuagelab",
-        "product": "Automatic Domain Changer"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/automatic-domain-changer/vulnerability/wordpress-automatic-domain-changer-plugin-3-0-2-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157189",
-    "title": "WordPress Conversios.io plugin < 7.2.31 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Conversios Conversios.io enhanced-e-commerce-for-woocommerce-store allows Reflected XSS.This issue affects Conversios.io: from n/a before 7.2.31.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Conversios",
-        "product": "Conversios.io"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/enhanced-e-commerce-for-woocommerce-store/vulnerability/wordpress-conversios-io-plugin-7-2-31-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157194",
-    "title": "WordPress WP Directory Kit plugin < 1.6.10 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit WP Directory Kit wpdirectorykit allows Stored XSS.This issue affects WP Directory Kit: from n/a before 1.6.10.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Wp Directory Kit",
-        "product": "WP Directory Kit"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/wpdirectorykit/vulnerability/wordpress-wp-directory-kit-plugin-1-6-10-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157196",
-    "title": "WordPress WPMobile.App plugin < 11.100 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a before 11.100.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Amauri.IO",
-        "product": "WPMobile.App"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/wpappninja/vulnerability/wordpress-wpmobile-app-plugin-11-100-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-158120",
     "title": "kurtmckee feedparser strict.py convert_to_utf8 unusual condition",
     "desc": "A vulnerability has been found in kurtmckee feedparser up to 6.0.14. Affected is the function startElementNS/endElementNS/convert_to_utf8 of the file feedparser/parsers/strict.py. The manipulation leads to improper check for unusual conditions. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance.",
@@ -2550,160 +2787,6 @@
     "published": "2026-12-23",
     "updated": "2026-12-25",
     "url": "https://vuldb.com/vuln/463914",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158153",
-    "title": "WordPress Freesoul Deactivate Plugins – Plugin manager and cleanup plugin < 2.9.0 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Jose Mortellaro Freesoul Deactivate Plugins – Plugin manager and cleanup freesoul-deactivate-plugins allows Reflected XSS.This issue affects Freesoul Deactivate Plugins – Plugin manager and cleanup: from n/a before 2.9.0.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Jose Mortellaro",
-        "product": "Freesoul Deactivate Plugins – Plugin manager and cleanup"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/freesoul-deactivate-plugins/vulnerability/wordpress-freesoul-deactivate-plugins-plugin-manager-and-cleanup-plugin-2-9-0-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158503",
-    "title": "WordPress Ultra Addons for WPForms plugin < 1.1.4 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Ultra Addons for WPForms ultra-addons-for-wpforms allows DOM-Based XSS.This issue affects Ultra Addons for WPForms: from n/a before 1.1.4.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Themefic",
-        "product": "Ultra Addons for WPForms"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/ultra-addons-for-wpforms/vulnerability/wordpress-ultra-addons-for-wpforms-plugin-1-1-4-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158523",
-    "title": "WordPress Starbox plugin < 3.5.5 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in SEO Squirrly Starbox starbox allows Stored XSS.This issue affects Starbox: from n/a before 3.5.5.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "SEO Squirrly",
-        "product": "Starbox"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/starbox/vulnerability/wordpress-starbox-plugin-3-5-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158654",
-    "title": "WordPress Testimonial Slider plugin < 3.0.6 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Stored XSS.This issue affects Testimonial Slider: from n/a before 3.0.6.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Mamunur Rashid",
-        "product": "Testimonial Slider"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/testimonial-slider-and-showcase/vulnerability/wordpress-testimonial-slider-plugin-3-0-6-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158660",
-    "title": "WordPress HivePress plugin < 1.8.8 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HivePress HivePress hivepress allows Stored XSS.This issue affects HivePress: from n/a before 1.8.8.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "HivePress",
-        "product": "HivePress"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/hivepress/vulnerability/wordpress-hivepress-plugin-1-8-8-cross-site-scripting-xss-vulnerability-3?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-158754",
-    "title": "WordPress Ultimate Post Kit plugin < 4.6.9 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate Post Kit ultimate-post-kit allows Stored XSS.This issue affects Ultimate Post Kit: from n/a before 4.6.9.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "BdThemes",
-        "product": "Ultimate Post Kit"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/ultimate-post-kit/vulnerability/wordpress-ultimate-post-kit-plugin-4-6-9-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-159721",
-    "title": "WordPress Absolutely Glamorous Custom Admin plugin < 7.2.9 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Stored XSS.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Cusmin",
-        "product": "Absolutely Glamorous Custom Admin"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "url": "https://patchstack.com/database/wordpress/plugin/ag-custom-admin/vulnerability/wordpress-absolutely-glamorous-custom-admin-plugin-7-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
@@ -20290,44 +20373,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-152760",
-    "title": "Org.jgroups:jgroups: jgroups x509token shared cipher race, token replay, and case-insensitive secret comparison",
-    "desc": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared",
-    "cvss": 7.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-362"
-    ],
-    "affected": [
-      {
-        "vendor": "Red Hat",
-        "product": "Exploit Intelligence"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Exploit Intelligence"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat AMQ Broker 7"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat build of Apache Camel 4 for Quarkus 3"
-      },
-      {
-        "vendor": "Red Hat",
-        "product": "Red Hat build of Apache Camel for Spring Boot 4"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-15",
-    "updated": "2026-12-23",
-    "url": "https://access.redhat.com/security/cve/CVE-2026-152760",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-153512",
     "title": "A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG edito",
     "desc": "A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG editor library. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.",
@@ -23116,52 +23161,6 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "url": "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-7-1-content-injection-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157166",
-    "title": "makunet maku-boot maku-generator auth.yml DataSourceController.test authorization",
-    "desc": "A vulnerability was identified in makunet maku-boot 5.0.0. This vulnerability affects the function DataSourceController.save/DataSourceController.test of the file maku-boot-module/maku-module-generator/src/main/resources/auth.yml of the component maku-generator. Such manipulation of the argument connUrl leads to missing authorization. It is possible to launch the attack remotely. The exploit is pu",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-862",
-      "CWE-863"
-    ],
-    "affected": [
-      {
-        "vendor": "makunet",
-        "product": "maku-boot"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-22",
-    "updated": "2026-12-23",
-    "url": "https://vuldb.com/vuln/463071",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157172",
-    "title": "NASA CryptoLib TM Security Processing crypto_tm.c Crypto_TM_Do_Decrypt integer underflow",
-    "desc": "A vulnerability has been found in NASA CryptoLib up to 1.5.1. This impacts the function Crypto_TM_Do_Decrypt of the file src/core/crypto_tm.c of the component TM Security Processing. Such manipulation leads to integer underflow. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond",
-    "cvss": 7.3,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-191",
-      "CWE-189"
-    ],
-    "affected": [
-      {
-        "vendor": "NASA",
-        "product": "CryptoLib"
-      }
-    ],
-    "exploitation": "poc",
-    "isKev": false,
-    "published": "2026-12-23",
-    "updated": "2026-12-23",
-    "url": "https://vuldb.com/vuln/463077",
     "source": "CISA Vulnrichment"
   },
   {
