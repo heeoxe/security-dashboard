@@ -1,5 +1,51 @@
 [
   {
+    "cve": "CVE-2026-42504",
+    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "mime"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-06-02",
+    "updated": "2026-12-26",
+    "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-56813",
+    "title": "Cookie attribute injection in Plug.Conn.Cookies.encode/2",
+    "desc": "Improper Neutralization of Parameter/Argument Delimiters vulnerability in elixir-plug plug allows an attacker to inject or override HTTP cookie attributes.\n\nThe Plug.Conn.Cookies.encode/2 function in lib/plug/conn/cookies.ex builds the Set-Cookie response header by interpolating the cookie value and its path, domain, same_site, and extra attributes directly into the header without neutralizing the",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-141"
+    ],
+    "affected": [
+      {
+        "vendor": "elixir-plug",
+        "product": "plug"
+      },
+      {
+        "vendor": "elixir-plug",
+        "product": "plug"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-07-10",
+    "updated": "2026-12-26",
+    "url": "https://github.com/elixir-plug/plug/security/advisories/GHSA-wpmj-jh88-rpgm",
+    "source": "CISA Vulnrichment"
+  },
+  {
     "cve": "CVE-2026-137492",
     "title": "Budibase before 4.0.0 Workspace Backup Authorization Bypass via backupId",
     "desc": "Budibase before 4.0.0 contains an authorization bypass vulnerability that allows workspace-scoped builders to access other workspaces' backups by supplying a foreign backupId. Attackers can substitute predictable backup IDs in backup download, import, update, or delete routes to steal archives, restore victim data into their workspace, or delete backups.",
@@ -360,26 +406,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-42504",
-    "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-    "desc": "Decoding a maliciously-crafted MIME header containing many invalid encoded-words can consume excessive CPU.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "mime"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-06-02",
-    "updated": "2026-12-26",
-    "url": "https://go.dev/issue/79217",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2023-4378",
     "title": "Insertion of Sensitive Information Into Sent Data in GitLab",
     "desc": "An issue has been discovered in GitLab CE/EE affecting all versions starting from 11.8 before 16.1.5, all versions starting from 16.2 before 16.2.5, all versions starting from 16.3 before 16.3.1. A malicious Maintainer can, under specific circumstances, leak the sentry token by changing the configured URL in the Sentry error tracking settings page. This was as a result of an incomplete fix for CVE",
@@ -619,6 +645,26 @@
     "published": "2026-12-24",
     "updated": "2026-12-26",
     "url": "https://github.com/openclaw/mcporter/commit/d4f510efa30573f0b9149bc642110e1b69b5b360",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-12-25",
+    "url": "https://go.dev/issue/80405",
     "source": "CISA Vulnrichment"
   },
   {
@@ -2734,26 +2780,6 @@
     "published": "2026-12-17",
     "updated": "2026-12-25",
     "url": "https://access.redhat.com/security/cve/CVE-2026-18410",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2026-12-25",
-    "url": "https://go.dev/issue/80405",
     "source": "CISA Vulnrichment"
   },
   {
@@ -23136,28 +23162,6 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "url": "https://vuldb.com/vuln/463077",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-157193",
-    "title": "WordPress Vidplex plugin < 1.0.6 - Cross Site Scripting (XSS) vulnerability",
-    "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Untapwp Vidplex vidplex allows Stored XSS.This issue affects Vidplex: from n/a before 1.0.6.",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-79"
-    ],
-    "affected": [
-      {
-        "vendor": "Untapwp",
-        "product": "Vidplex"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-23",
-    "updated": "2026-12-23",
-    "url": "https://patchstack.com/database/wordpress/plugin/vidplex/vulnerability/wordpress-vidplex-plugin-1-0-6-cross-site-scripting-xss-vulnerability?_s_id=cve",
     "source": "CISA Vulnrichment"
   },
   {
