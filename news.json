@@ -36,20 +36,6 @@
   },
   {
     "source": "cisa",
-    "title": "Schneider Electric Google Brotli Decoder",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens debsbom",
-    "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Siemens SIMATIC S7 PLCs Web Server",
     "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
@@ -57,9 +43,9 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens Tecnomatix Plant Simulation",
-    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+    "title": "Siemens debsbom",
+    "desc": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -74,6 +60,13 @@
     "title": "Siemens WIBU CodeMeter Runtime",
     "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "desc": "View CSAF\nSummary\nSiemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -110,6 +103,13 @@
     "desc": "View CSAF\nSummary\nSICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.\nThe fo",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "desc": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability\n\nThis type of vulnerability is a frequent a",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "Thu, 31 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
@@ -211,6 +211,41 @@
   },
   {
     "source": "thn",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "desc": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted i",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "date": "2026-12-31T20:47:26"
+  },
+  {
+    "source": "thn",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "desc": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions work",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "date": "2026-12-31T17:24:01"
+  },
+  {
+    "source": "thn",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "desc": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThe",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "date": "2026-12-31T14:21:31"
+  },
+  {
+    "source": "thn",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "date": "2026-12-31T14:18:35"
+  },
+  {
+    "source": "thn",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "date": "2026-12-31T14:04:19"
+  },
+  {
+    "source": "thn",
     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
     "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the pla",
     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -229,6 +264,55 @@
     "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. ",
     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
     "date": "2026-12-31T06:44:13"
+  },
+  {
+    "source": "boannews",
+    "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+    "desc": "KFC를 운영하는 주식회사 케이에프씨코리아(KFC코리아)에서 외부 공격으로 전현직 임직원과 협력사 관계자 개인정보가 유출되는 사고가 났다.KFC코리아는 31일 “내부 그룹웨어 시스템이 외부 비인가 접근을 받아 일부 개인정보가 유출된 사실을 확인했다”며 “정확한 사고 원인 및 전체 유출 범위를 파악하고 있다”고 공지했다. 26-28일 외부에서 계정정보를 이용해 사내 그룹웨어에 무단 접속, 문서를 다운로드했다는 설명이다. 유출된 일부 문서에 전현직 임직원과 협력사 관계자 개인정보가 포함돼 있었다. 이번 사고로 유출된 임직원 개인정보는",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
+    "date": "2026-12-31 18:37:30"
+  },
+  {
+    "source": "boannews",
+    "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+    "desc": "소노 호텔과 리조트를 운영하는 소노인터내셔널에서 고객 개인정보가 유출됐다. 내부 시스템 설정 오류 때문이다. 소노인터내셔널은 31일 소노호텔앤리조트 홈페이지에 올린 공지에서 “시스템 설정 오류로 고객 개인정보 유출이 확인돼 사과 말씀을 드린다”고 밝혔다. 유출된 개인정보 항목은 입·퇴실일자, 호텔·리조트명, 일부 차량번호와 온라인 회원번호, 이름 등이다. 비밀번호 등 인증 정보는 유출되지 않았다는 설명이다. 구체적 유출 규모와 기간은 밝히지 않았다. 소노인터내셔널은 시스템 운영 과정에서 권한 설정 오류로 일정 기간 일부 고객 정보가",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
+    "date": "2026-12-31 18:19:06"
+  },
+  {
+    "source": "boannews",
+    "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+    "desc": "구글 인공지능(AI) 모델 소스코드 탈취 사고가 알려진 지 하루 만에 앤트로픽을 겨냥한 유사 해킹 시도가 있었던 사실이 드러났다. 다리오 아모데이 앤트로픽 CEO는 “이번 공격을 방어하는 데 성공했으나 운이 작용했다”며 “2027년엔 개발 속도가 늦어지더라도 보안을 최우선 순위에 두겠다”고 밝혔다.30일(현지시간) 로이터 등 외신에 따르면, 앤트로픽은 구글이 발표한 침해 사고와 비슷한 시기에 자사 시스템에 침투하려는 시도를 탐지해 차단했다. 익명의 소식통은 소스코드, 고객 및 임직원 데이터, AI 모델, 모델 가중치 등 유출이나 피",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
+    "date": "2026-12-31 17:00:00"
+  },
+  {
+    "source": "boannews",
+    "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
+    "desc": "미국 정부가 디지털 서명에 쓰이는 P-256 타원곡선암호(ECC) 등을 취약한 알고리즘으로 지목하고, 양자내성암호(PQC)로 전환하라고 권고했다.미국 국가안보국(NSA)은 30일(현지시간) 사이버보안및인프라보안국(CISA), 국립 표준기술연구소(NIST) 등과 발표한 ‘양자내성암호에 대한 후속 공동 성명’에서 인공지능(AI) 기반의 새로운 공격에 취약한 암호화 알고리즘을 지목하며, 기업과 기관들에 더 강력한 차세대 암호 체계로 신속히 전환하라고 촉구했다. 이 발표는 2일 NSA가 첨단 AI 기업들이 암호 체계에 대한 ‘중대한 위협’",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148380",
+    "date": "2026-12-31 15:20:00"
+  },
+  {
+    "source": "boannews",
+    "title": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아",
+    "desc": "미국 사이버보안·인프라보안국(CISA)이 12월 30일(현지시각) 트렐릭스(Trellix) HX 콘솔과 인쇄 서버 제품 페이퍼컷(PaperCut), VM웨어 v센터의 결함 8건을 ‘알려진 악용 취약점(KEV)’ 목록에 추가했다. 모두 실제 공격에 악용된 증거가 확인된 결함이다.제품별로는 트렐릭스 HX 콘솔 3건, 페이퍼컷 4건, VM웨어 v센터 1건이다. 미국 연방 민간 행정기관은 구속력 있는 운영 지침(BOD 26-04)에 따라 6건은 2027년 1월 2일까지, 페이퍼컷 결함 2건은 1월 13일까지 조치해야 한다. 이 지침에 따르",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148370",
+    "date": "2026-12-31 14:00:00"
+  },
+  {
+    "source": "boannews",
+    "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+    "desc": "데이터베이스관리시스템(DBMS) 기업 티맥스티베로와 기업용 소프트웨어 기업 티맥스소프트)에서 시스템 침해 사고 여파로 임직원 및 협력사 개인정보 유출 가능성이 제기됐다. 양사는 각각 홈페이지에 안내문을 게시하고 긴급 대응 및 조사에 착수했다.티맥스티베로는 24일 공지를 내고 사내 업무용 시스템 GTIMS에서 비인가 DB 조회 정황이 확인돼 임직원과 협력사 계정 정보가 유출됐을 가능성이 있다고 밝혔다.같은 날 티맥스소프트 역시 공식 홈페이지에 안내 및 사과문을 올리고, “22일 관계사로부터 침해사고 발생 사실을 통보받았다”고 밝혔다.",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
+    "date": "2026-12-31 12:22:01"
+  },
+  {
+    "source": "boannews",
+    "title": "보안뉴스 기자들이 선정한 “2027 물리보안 Hot Keywords”",
+    "desc": "AI가 보안산업의 경쟁 기준을 바꾸고 있다. 물리보안에서는 영상 속 상황을 이해하고 스스로 판단하는 AI 관제 기술이 발전하고 있으며 보안 데이터의 활용 가치와 시장의 영역도 확대되고 있다. 사이버보안에서는 AI 기반 공격의 고도화에 맞춰 방어체계가 진화하는 가운데 침해사고 대응과 회복 역량이 중요해지고 있다. 국가 사이버보안 거버넌스의 재편과 전문인력의 수급 등 제도적·사회적 과제에도 관심이 쏠린다.이에 는 보안산업과 기술, 정책 현장을 취재해 온 기자 6인과 함께 2027년 주목해야 할 보안 키워드를 선정했다. 물리보",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148281",
+    "date": "2026-12-31 11:00:00"
   },
   {
     "source": "boannews",
@@ -614,89 +698,5 @@
     "desc": "떡볶이 프렌차이즈 ‘동대문엽기떡볶이’의 가맹본부 핫시즈너에서 웹 서버 파일 업로드 공격으로 개인정보 유출 가능성이 제기됐다.핫시즈너는 홈페이지 공지사항을 통해 “이달 10일부터 12일까지 당사에서 운영하고 있는 웹 서버에 외부의 비정상적인 접근 및 이상 파일 업로드 정황을 확인했다”며 “이후 15일 한국인터넷진흥원(KISA) 신고 및 전문 분석업체에 정밀 분석을 의뢰한 결과 회원 개인정보가 유출됐을 가능성이 확인됐다”고 밝혔다.회사 측은 실제 유출 여부와 범위를 조사하고 있다. 유출 가능성이 제기된 항목은 △성명 △아이디 △이메일",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148325",
     "date": "2026-12-29 17:26:21"
-  },
-  {
-    "source": "boannews",
-    "title": "티피링크, 경남 함안에 국내 첫 체험 스토어 개점",
-    "desc": "티피링크코리아(한국 지사장 장차오판)가 지난 12월 23일 경남 함안에 국내 첫 체험 스토어 ‘함안점’을 개점했다. 영상보안 및 네트워크 장비를 직접 비교하고 설치 환경에 적합한 시스템 구성을 상담할 수 있는 공간이다. 함안점에서는 티피링크의 영상보안 브랜드 ‘비기’(VIGI)와 기업용 네트워크 브랜드 ‘오마다’(Omada) 제품을 함께 선보인다.매장에는 VIGI 카메라와 네트워크 영상 녹화기(NVR)가 제품군별로 전시돼 있으며 대형 모니터를 통해 카메라의 실시간 영상을 확인할 수 있다.영상보안 시스템 구축에 필요한 Omada 라우",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148323",
-    "date": "2026-12-29 17:19:40"
-  },
-  {
-    "source": "boannews",
-    "title": "[테크칼럼] 외부 업체에 맡긴 키로 들어오는 공격... 12월 API 키 사고와 대응 방안",
-    "desc": "2026년 12월, 기업이 외부 업체에 넘긴 API 키가 침투 통로가 된 사고가 잇따라 드러났다. 공격자는 피해 기업을 직접 공격하지 않았다. 먼저 연동 업체를 침해해 그곳에 보관된 키를 확보한 뒤, 정상 연동처럼 꾸며 피해 기업의 업무 도구와 클라우드에 들어갔다.해외에서는 고객 자격증명(Credential)을 보관하던 서비스형 소프트웨어(SaaS) 업체들이 줄줄이 침해를 알렸고, 국내에서도 같은 구조의 사고가 나왔다. 개인정보보호위원회는 22일 공공·민간 개인정보 보호책임자(CPO) 간담회에서 2026년 1~11월 개인정보 유출",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148321",
-    "date": "2026-12-29 17:17:40"
-  },
-  {
-    "source": "boannews",
-    "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
-    "desc": "보안 기업 그룹아이비(Group-IB)가 공격자 한 명이 AI 에이전트로 우즈베키스탄에서 인터넷에 드러난 시스템 전체를 훑은 사례를 28일 공개했다. 에이전트는 약 16시간 동안 호스트 9378개를 기록했고 시스템 37개에 접근했다는 기록을 남겼다.그룹아이비는 공격자의 서버에서 누구나 볼 수 있게 열려 있던 디렉터리를 찾아내 AI 도구의 작업 기록과 보고서를 확보했다. 이 공격자를 ‘캐러밴크롤러(CaravanCrawler)’로 부르지만 누구인지, 어느 나라에 있는지는 밝히지 않았다.공격은 10월 12~13일 우즈베키스탄의 IPv4",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148297",
-    "date": "2026-12-29 17:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "PC 하드웨어·보안 설정까지 살폈다... 앤트로픽, 클로드 데스크톱 점검 시험 중단",
-    "desc": "앤트로픽이 ‘클로드 데스크톱’ 앱에서 일부 계정 이용자의 PC를 점검하던 시험을 중단했다고 밝혔다. 한 연구자가 이 앱이 PC의 하드웨어 정보와 보안 설정까지 확인할 수 있다는 분석을 공개하자 내놓은 답이다.‘와일드베리어블01’(WildVariable01)이라는 이름으로 활동하는 연구자가 27일(현지시각) 엑스(X)에 분석 결과를 올렸다. 이 연구자는 클로드 데스크톱에 ‘엄버 핀치(Umber Finch)’라는 암호화된 구성요소가 함께 들어 있다고 밝혔다. 앱은 로그인 뒤 앤트로픽 서버에 기기 점검용 토큰을 요청했고, 서버가 내준 키",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148302",
-    "date": "2026-12-29 16:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "라온시큐리티, ‘핵스피언’으로 재출발... 인스피언, 공격·방어 결합",
-    "desc": "인스피언이 인수 자회사 라온시큐리티의 사명을 ‘핵스피언’으로 바꾸고 공격자 관점 보안 사업을 본격화한다.인스피언은 모의해킹 자회사 라온시큐리티가 사명을 ‘핵스피언’(HAXPIEN)으로 변경하고 공격자 관점 보안(오펜시브 시큐리티)에 나선다고 28일 밝혔다. 지난 11월 지분 80% 인수 계약을 맺은 지 한 달여 만의 새 출발이다. 신동하 인스피언 솔루션1사업본부장이 핵스피언 대표를 겸직해 양사 기술 연계와 공동 사업 발굴을 이끈다.핵심 사업 축은 인스피언의 통합보안관리 솔루션 ‘BizInsider SIEM’과 모의해킹 기술의 결합이",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148326",
-    "date": "2026-12-29 15:47:28"
-  },
-  {
-    "source": "boannews",
-    "title": "이글루코퍼레이션 27년 만의 변화… 김은중·이현서 각자대표",
-    "desc": "이글루코퍼레이션이 창립 27년 만에 창업자 단독 체제를 마치고 각자대표 체제로 전환한다.이글루코퍼레이션은 29일 이사회에서 김은중 사업총괄과 이현서 경영총괄 부사장을 2027년 1월 1일 자 각자대표로 선임하기로 의결했다. 창업자 이득춘 대표는 같은 날 대표직을 사임하고 회장 겸 이사회 의장으로서 사내이사직을 유지한다.새 경영 체제는 2027년부터 3축 책임경영 구도로 가동된다. 이득춘 회장은 중장기 비전과 자본 배분 방향, 전략 투자, 이사회 운영에 집중한다. 김은중 대표는 영업·마케팅·제품·R&D 등 사업 전략과 실행을 주도하고",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148322",
-    "date": "2026-12-29 15:37:32"
-  },
-  {
-    "source": "boannews",
-    "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
-    "desc": "한국교육학술정보원이 운영하는 학술연구정보서비스(RISS)가 홈페이지 악성코드 삽입 공격으로 회원 정보 및 소셜 로그인 정보가 유출됐다. RISS는 29일 공지사항을 통해 “26일 오후 7시38분 교육부 사이버안전센터에서 침해사고를 탐지, 사고 원인 및 피해 범위에 대한 조사 과정에서 27일 오전 1시 개인정보 유출 사실을 최초로 인지했다”며 “외부 공격자가 홈페이지에 악성코드를 삽입해 회원정보와 소셜로그인정보를 유출한 것으로 확인됐다”고 밝혔다.유출 항목은 △이름 △영문이름 △ID △일방향 암호화된 비밀번호 △주소 △핸드폰번호 △이",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148324",
-    "date": "2026-12-29 15:34:55"
-  },
-  {
-    "source": "boannews",
-    "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
-    "desc": "콜센터 솔루션 운영사 매트릭스클라우드 침해 사고 여파가 오뚜기로 번졌다. 오뚜기에서 개인정보 1621건이 유출됐다.오뚜기는 매트릭스클라우드 서버 해킹으로 25일 오뚜기 1023건, 오뚜기라면 598건 등 총 1621건의 개인정보가 유출됐다고 29일 밝혔다. 유출된 개인정보는 전화번호와 통화 식별번호, 통화 날짜 등 3개 항목이다. 고객 이름과 주소, 상담 내용, 통화 녹음 음성 등은 유출되지 않은 것으로 확인됐다.앞서 매트릭스클라우드는 29일 공지사항을 통해 “당사 서버에 대한 외부 침입으로 일부 고객사에 전화 상담을 이용한 고객의",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148320",
-    "date": "2026-12-29 15:15:29"
-  },
-  {
-    "source": "boannews",
-    "title": "과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회",
-    "desc": "과학기술정보통신부(부총리 겸 장관 배경훈)는 최근 국내 클라우드 서비스 제공기업(CSP)의 침해사고가 지속됨에 따라, CSP 보안점검 계획을 긴급 마련했다.과기정통부는 29일 오후 서울 양재 타임스페이스에서 ‘클라우드 서비스 제공기업(CSP) 보안 간담회’를 개최했다. 이번 간담회는 과기정통부 정보보호네트워크정책실장 주재로 열렸으며, 한국인터넷진흥원(KISA) 및 국내 주요 CSP 정보보호최고책임자(CISO) 등 15여 명이 참석했다.최근 국내 클라우드 서비스에서 침해사고와 정보 유출이 지속적으로 발생하면서 클라우드 보안 전반에 대",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148319",
-    "date": "2026-12-29 15:13:11"
-  },
-  {
-    "source": "boannews",
-    "title": "크랜베리, 한강 인명구조 피지컬 AI 서비스 ‘풍덩’ 실증",
-    "desc": "한강에서 사람이 물에 빠지는 소리를 AI가 감지하면 드론이 사고 지점으로 출동한다. 관제요원이 CCTV와 드론 영상으로 현장 상황을 확인하고 구명튜브 투하를 결정하면 119 구조대가 도착하기 전까지 초기 대응이 이뤄진다. 사운드 AI 전문기업 크랜베리(대표 이은혜)는 24일 서울 반포한강공원 세빛섬에서 한강 인명구조 피지컬 AI 서비스 ‘풍덩’의 실증 성과를 공개하는 시연회를 마련했다.이번 사업은 과학기술정보통신부와 정보통신산업진흥원(NIPA) ‘2026년 AI 응용제품 신속 상용화 지원사업’의 일환으로 5월부터 추진됐다. 크랜베리",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148313",
-    "date": "2026-12-29 15:09:47"
-  },
-  {
-    "source": "boannews",
-    "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
-    "desc": "의료인 커뮤니티 플랫폼 ‘메디스태프’에서 외부 공격에 의한 개인정보 유출 사고가 발생했다. 메디스태프는 25일 공지사항을 통해 “23일 외부 공격자가 시스템 취약점을 이용해 일부 회원 계정에 접근해 정보를 조회했다”며 “12월 24일 오전 4시 23분부터 7시 43분까지 회원 정보를 대량으로 조회한 것으로 파악됐다”고 밝혔다.메디스태프는 같은 날 오전 5시 13분 이상 징후를 포착했으며, 오전 7시 44분경 앱 서버를 중지했다. 이후 조사 과정에서 개인정보 유출 사실이 확인됐다.유출이 확인된 항목은 △암호화된 이름(6만4984명)",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148318",
-    "date": "2026-12-29 15:06:55"
-  },
-  {
-    "source": "boannews",
-    "title": "인터엠, 네트워크 오디오 기술 국산화 공로 대통령표창 수상",
-    "desc": "산업용 방송·음향 전문기업 인터엠(대표 조남용)이 10일 서울 피스앤파크컨벤션에서 열린 ‘2026 신기술실용화 촉진대회’에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았다고 밝혔다.산업통상부 국가기술표준원이 주최하는 신기술실용화 촉진대회는 신기술 개발과 실용화에 기여한 기업 및 유공자에게 정부포상을 수여하는 행사다. 인터엠은 외산 의존도가 높은 네트워크 오디오 분야에서 저지연 수신 기술을 자체 개발하고 상용화한 공로를 인정받았다. 올해 신기술실용화 유공기업 부문에서 포상받은 18개 기업 중 대통령표창을 받은 기업은 인터엠",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148312",
-    "date": "2026-12-29 15:04:09"
   }
 ]
