@@ -1,6 +1,13 @@
 [
   {
     "source": "cisa",
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\n\n\nCVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability\n\n\n\n\nCVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability\n\n\n\n\nCVE-2026-107",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "date": "Wed, 30 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
     "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp;\n\n\n\n\nCVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp;\n\n\n\n\nCVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerab",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -29,51 +36,9 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens WIBU CodeMeter Runtime",
-    "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens SICAM FCM Configurator",
-    "desc": "View CSAF\nSummary\nSICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.\nThe fo",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens SIMATIC S7-1500",
-    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens SIMATIC S7 PLCs Web Server",
-    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Advance Care IP Nurse Call System",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings.\nThe following versions of Advance Care IP Nurse Call System are affected:\n\nIP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700)\n\n\n\n\n\nC",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-    "date": "Tue, 15 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
-    "title": "Siemens Building X Access for Android/iOS",
-    "desc": "View CSAF\nSummary\nBuilding X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "title": "Schneider Electric Google Brotli Decoder",
+    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -85,9 +50,9 @@
   },
   {
     "source": "cisa",
-    "title": "Schneider Electric PowerLogic Engineering Suite",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -99,16 +64,51 @@
   },
   {
     "source": "cisa",
-    "title": "Siemens SIMATIC S7 PLCs Web Server",
-    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
     "source": "cisa",
-    "title": "Schneider Electric Google Brotli Decoder",
-    "desc": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "desc": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens Building X Access for Android/iOS",
+    "desc": "View CSAF\nSummary\nBuilding X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authen",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens SIMATIC S7-1500",
+    "desc": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+    "date": "Tue, 15 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "Siemens SICAM FCM Configurator",
+    "desc": "View CSAF\nSummary\nSICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.\nThe fo",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
     "date": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
@@ -176,13 +176,6 @@
   },
   {
     "source": "cisa",
-    "title": "LPD-MAX LPD-503",
-    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\n\nLPD-503 vers:all/* (CVE-2026-123793)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-    "date": "Thu, 17 Dec 26 12:00:00 +0000"
-  },
-  {
-    "source": "cisa",
     "title": "Netis Systems MW5360",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\n\nMW5360 Router &lt;=V1.0.1.7563 ",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
@@ -193,6 +186,13 @@
     "title": "Oxford Instruments Imaris Viewer",
     "desc": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\n\nImaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)\n\n\n\n\n\nCVSS\nVendor\nEqui",
     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "date": "Thu, 17 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "cisa",
+    "title": "LPD-MAX LPD-503",
+    "desc": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\n\nLPD-503 vers:all/* (CVE-2026-123793)\n\n\n\n\n\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
     "date": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
@@ -208,6 +208,48 @@
     "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoi",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "date": "Fri, 18 Dec 26 12:00:00 +0000"
+  },
+  {
+    "source": "thn",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the pla",
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "date": "2026-12-31T07:47:50"
+  },
+  {
+    "source": "thn",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "desc": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment ",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "date": "2026-12-31T06:48:44"
+  },
+  {
+    "source": "thn",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. ",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "date": "2026-12-31T06:44:13"
+  },
+  {
+    "source": "boannews",
+    "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
+    "desc": "KG스틸이 외부 공격자의 비정상적 시스템 접근으로 고객 및 협력사 관계자 개인정보와 업무 관련 정보가 유출되는 침해사고를 당했다.KG스틸은 “24일 외부의 불법적 접근으로 당사가 운영하는 일부 시스템에서 개인정보가 유출된 사실을 확인했다”며 “이번 사고를 엄중하게 인식하고 있으며, 추가 피해 방지와 신속한 피해 구제를 위해 최선을 다하겠다\"고 최근 공지했다. 공지에 따르면 이번 유출 사고는 △비즈플라자 △전자구매 △안전보건시스템 등 사내 3개 시스템에서 발생했다. 유출 항목엔 주민등록번호와 계좌번호, 일부 비밀번호 등 민감정보가 포",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148377",
+    "date": "2026-12-31 10:19:39"
+  },
+  {
+    "source": "boannews",
+    "title": "종이는 없애고 효력은 그대로... KISA 모바일 전자증명, ‘2026년 대국민 체감형 서비스’ 선정",
+    "desc": "한국인터넷진흥원(KISA, 원장 이상중)은 내용증명 등 각종 공공 통지와 증명을 스마트폰으로 처리할 수 있는 ‘모바일 전자증명 서비스’가 올해 재정경제부 ‘2026년 대국민 체감형 서비스’에 선정됐다고 31일 밝혔다.모바일 전자증명은 기관과 기업, 개인이 종이로 주고받던 각종 통지와 증명을 스마트폰으로 작성·발송하고, 송수신 및 보관 사실을 법적으로 증명할 수 있는 서비스다. 우체국을 방문하지 않고 즉시 발송할 수 있고 수신자 열람 여부를 실시간 확인할 수 있다. KISA는 지난해 2월 국민참여예산제도를 통해 접수된 국민 제안을 바",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148376",
+    "date": "2026-12-31 09:41:12"
+  },
+  {
+    "source": "boannews",
+    "title": "美 금융범죄 단속 기관, “침입자, 더는 시스템에 없다고 확신”... 금융사 보고 기한 잇따라 연장",
+    "desc": "미국 재무부 산하 금융범죄단속네트워크(FinCEN)가 11월 드러난 시스템 침입 사고와 관련해 침입자가 더는 시스템에 없다고 확신한다고 밝혔다. FinCEN은 시스템 중단으로 보고서를 제때 내지 못한 금융회사에 제출 기한을 늦춰 주고 지연만을 이유로 제재할 뜻이 없다는 입장도 내놨다.FinCEN은 최근 서비스 중단과 관련한 문답 자료를 냈다. 자료를 보면 재무부는 11월 18일 FinCEN의 비기밀 시스템에서 이상 활동이 있다는 통보를 받았다. FinCEN은 은행비밀법(BSA)에 따라 받은 정보를 보호하려고 같은 날 예방 차원에서",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148346",
+    "date": "2026-12-31 09:30:00"
   },
   {
     "source": "thn",
@@ -656,47 +698,5 @@
     "desc": "산업용 방송·음향 전문기업 인터엠(대표 조남용)이 10일 서울 피스앤파크컨벤션에서 열린 ‘2026 신기술실용화 촉진대회’에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았다고 밝혔다.산업통상부 국가기술표준원이 주최하는 신기술실용화 촉진대회는 신기술 개발과 실용화에 기여한 기업 및 유공자에게 정부포상을 수여하는 행사다. 인터엠은 외산 의존도가 높은 네트워크 오디오 분야에서 저지연 수신 기술을 자체 개발하고 상용화한 공로를 인정받았다. 올해 신기술실용화 유공기업 부문에서 포상받은 18개 기업 중 대통령표창을 받은 기업은 인터엠",
     "url": "https://www.boannews.com/news/articleView.html?idxno=148312",
     "date": "2026-12-29 15:04:09"
-  },
-  {
-    "source": "boannews",
-    "title": "“이스라엘 보안 산업의 힘은 ‘국제공조’의 묘” [K-시큐리티 글로벌 도약-강국동향③]",
-    "desc": "“이스라엘 보안 산업과 국가 방어 체계의 동력은 ‘역동적인 협력 구조’와 ‘적극적인 국제 공조’입니다. 탄탄한 제조 및 IT 인프라를 갖춘 한국은 글로벌 보안 시장에서 이스라엘과의 파트너십으로 시너지를 낼 잠재력이 큽니다.”타마르 마론 코셔(Tamar Maron Kosher) 주한 이스라엘 대사관 경제참사관 겸 경제무역대표부(TradeIL) 대표는 와의 인터뷰에서 이 같이 밝혔다.2022년부터 주한이스라엘대사관 경제참사관을 맡아 온 쿄셔 대표는 이 직책을 맡은 최초의 여성이다. 이스라엘 기업들이 한국 시장에 진출하고 사업",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148293",
-    "date": "2026-12-29 15:00:00"
-  },
-  {
-    "source": "boannews",
-    "title": "류제명 차관 “보안특파모 1월부터 현장 투입... GPU 추가 지원”",
-    "desc": "과학기술정보통신부가 ‘사이버 보안 특화 AI 파운데이션 모델’(보안특파모)을 당초 목표인 내년 7월보다 앞당겨 1월부터 현장에 투입한다. 류제명 과기정통부 제2차관은 이주희 더불어민주당 의원이 보안특파모 준비 상황에 대해 질문하자 이같이 밝혔다.류 차관은 “보안 특화 AI 모델 개발은 내년 7월 목표로 해왔다”며 “추가적 자원인 그래픽처리장치(GPU) 등을 더 투입해 1월쯤 중간 버전을 만들어내 그것들부터 현장에 투입하려 한다\"고 답변했다.네이버클라우드 등 33개 조직으로 구성된 컨소시엄은 현재 보안특파모를 개발 중이다. 주요 정보",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148317",
-    "date": "2026-12-29 14:48:57"
-  },
-  {
-    "source": "boannews",
-    "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
-    "desc": "토스증권에서 거래처 개인정보가 유출됐다. 업무상 대금 지급 대상자 명단 관리 시스템이 외부와 연결되면서 이 명단에 포함된 개인정보를 비인가자가 조회, 유출한 것으로 확인됐다. 29일 토스증권 공지에 따르면, 외부에 설문을 공개하는 과정에서 급여와 대금 등 업무상 지급할 금액을 정산하기 위해 관리하는 지급 대상자 명단을 조회하는 기능이 잘못 연결됐고, 외부에서 명단을 조회할 수 있는 상태가 되면서 이번 사고가 발생한 것으로 파악됐다.17일 외부 비정상적 접근 및 정보조회가 발생했고 26일 이를 차단하기까지 외부 IP에서 반복적으로 명",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148316",
-    "date": "2026-12-29 14:46:42"
-  },
-  {
-    "source": "boannews",
-    "title": "사이버차르 속도... “국가안보실 중심 사이버 보안 전담기구 구성 중”",
-    "desc": "류제명 과학기술정보통신부 제2차관이 “국가안보실을 중심으로 사이버 보안 전담기구 구성 작업이 진행 중”이라고 밝혔다.류 차관은 29일 국회 과학기술정보방송통신위원회 전체회의에서 진행된 ‘개인정보 유출 등 대규모 사이버 침해사고 관련 현안보고’에 출석해 이같이 답변했다.이 날 회의에서 류 차관은 최근 잇따른 사이버 침해사고들에 대한 범정부 대응체계 개편 상황에 대해 밝혔다. 특히 정부가 침해 사고 대응을 위한 ‘사이버차르’ 구성을 논의해 온 가운데 류 차관이 사이버 보안 전담기구에 대해 언급해 눈길을 끌었다.사이버차르는 부처와 기관별",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148315",
-    "date": "2026-12-29 14:35:02"
-  },
-  {
-    "source": "boannews",
-    "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
-    "desc": "대한의사협회에서 해킹 공격으로 인해 개인정보가 유출되는 사고가 발생했다. 협회는 29일 공지사항을 통해 “해커가 협회 홈페이지에 24일 침입해 회원정보를 유출한 사실을 확인했다”며 “협회는 27일 구축업체의 연락으로 유출 사실을 인지했다”고 공지했다. 유출 항목은 △성명 △면허번호 △성별 △생년월일 △휴대전화 △자택전화 △이메일 △자택주소 △면허 취득일 △전문 과목 △출신 의대 △신고 상태 △소속 의사회 △근무 정보 △입회비 내역 △징계 여부 △개인정보 동의 여부 △의협신문 구독번호 △발송처 등이다. 협회는 해킹 사고 인지 진후 공",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148314",
-    "date": "2026-12-29 14:28:15"
-  },
-  {
-    "source": "boannews",
-    "title": "[배종찬의 보안 빅데이터] 흉악범죄보다 무서운 AI 범죄의 경제적 습격",
-    "desc": "어느새 인공지능(AI)은 일상의 편리함을 넘어 우리 사회의 안전과 자산을 위협하는 거대한 그림자로 다가오고 있다. 과거 범죄에 대한 대중의 공포는 주로 절도, 강도, 살인 등 물리적 폭력을 수반하는 전통적 강력범죄에 집중되어 있었다.그러나 최근 소셜 빅데이터 분석 결과는 범죄의 패러다임이 완전히 뒤바뀌었음을 경고한다. 빅데이터 분석 도구 썸트렌드(SomeTrend)를 통해 최근 한 달간(2026년 11월 24일~12월 23일) ‘AI 범죄’에 대한 연관어를 분석해 보면, 이러한 현실이 여실히 드러난다.분석 결과에서 가장 두드러진 핵",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148308",
-    "date": "2026-12-29 14:00:00"
   }
 ]
