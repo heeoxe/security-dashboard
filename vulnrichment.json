@@ -1,8 +1,92 @@
 [
   {
-    "cve": "CVE-2026-156686",
-    "title": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9",
-    "desc": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9 - The resume save task accepted a submitted user id for an existing resume. Registered users can make themselves the owner of the resume of another user and read its personal data. The issue is fixed in version 1.6.0.",
+    "cve": "CVE-2025-70290",
+    "title": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow vulnerability in the ZFS filesystem support c",
+    "desc": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow vulnerability in the ZFS filesystem support can be triggered by malformed on-disk metadata. The issue may result in incorrect memory allocation followed by out-of-bounds memory access, potentially leading to a crash or arbitrary code execution during the boot process.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "n/a",
+        "product": "n/a"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-26",
+    "updated": "2027-01-01",
+    "url": "https://gist.github.com/c0zy1/4d9648d10a5ff07bda2771ea1298e469",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2025-70293",
+    "title": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow vulnerability exists in function ext4fs_get_b",
+    "desc": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow vulnerability exists in function ext4fs_get_bgdtable, the size calculation can lead to under allocation and this underallocated buffer will be used in memcpy() which could lead to arbitrary code execution, a denial of service, or other unspecified impacts.",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "n/a",
+        "product": "n/a"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-26",
+    "updated": "2027-01-01",
+    "url": "https://gist.github.com/c0zy1/4d9648d10a5ff07bda2771ea1298e469",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-2345",
+    "title": "Insufficient Origin Validation in Proctorio Chrome Extension postMessage Handlers",
+    "desc": "Proctorio Chrome Extension is a browser extension used for online proctoring. The extension contains multiple window.addEventListener('message', ...) handlers that do not properly validate the origin of incoming messages. Specifically, an internal messaging bridge processes messages based solely on the presence of a fromWebsite property without verifying the event.origin attribute.",
+    "cvss": 3.6,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-346"
+    ],
+    "affected": [
+      {
+        "vendor": "Proctorio",
+        "product": "Secure Exam Proctor Extension"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-02-11",
+    "updated": "2027-01-01",
+    "url": "https://www.hckrt.com/hacktivity/46b61f36-b685-4667-aebf-82a67ad69ad6",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-79987",
+    "title": "Low-privilege RCE through element-search eager loading",
+    "desc": "A remote, authenticated, non-admin Craft CMS Control Panel user with only the accessCp permission can execute operating system commands as the PHP web worker.",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-470"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-09-10",
+    "updated": "2027-01-01",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-9TSYY2",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-79990",
+    "title": "GQL entry mutation `siteId` bypasses schema site scope, enabling cross-site content read/write/delete",
+    "desc": "Craft CMS GraphQL entry mutation resolvers (saveEntry, deleteEntry) read siteIddirectly from$argumentswithout passing throughArgumentManagerprepareArguments(), which is the function that enforces site-scope filtering via array_intersect against the GraphQL schema’s allowed sites. The query path (ElementResolverprepareElementQuery) correctly calls prepareArguments()`, so queries to unauthorized sit",
     "cvss": null,
     "severity": "",
     "cwes": [
@@ -10,35 +94,15 @@
     ],
     "affected": [
       {
-        "vendor": "joomsky.com",
-        "product": "JS Jobs extension for Joomla"
+        "vendor": "craftcms",
+        "product": "cms"
       }
     ],
     "exploitation": "none",
     "isKev": false,
-    "published": "2026-12-26",
+    "published": "2026-09-02",
     "updated": "2027-01-01",
-    "url": "https://www.joomsky.com/products/js-jobs.html",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-33818",
-    "title": "Enforce maximum recursion depth in encoding/asn1",
-    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [],
-    "affected": [
-      {
-        "vendor": "Go standard library",
-        "product": "encoding/asn1"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-08-13",
-    "updated": "2027-01-01",
-    "url": "https://go.dev/issue/80405",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-XEQKMX",
     "source": "CISA Vulnrichment"
   },
   {
@@ -59,6 +123,139 @@
     "published": "2026-06-02",
     "updated": "2027-01-01",
     "url": "https://go.dev/issue/79217",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-78416",
+    "title": "Authenticated RCE via `condition.config` JSON cleanse bypass",
+    "desc": "Craft CMS versions from 4.0.0-RC1 before 4.18.2 and from 5.0.0-RC1 before 5.10.6 contain an authenticated remote code execution vulnerability in control panel element-search condition handling. A JSON cleanse bypass in condition.config allows Yii behavior/event configuration keys to be interpreted after decoding, enabling command execution as the PHP/web user.",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-915"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-24",
+    "updated": "2027-01-01",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-JD662P",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-79989",
+    "title": "Arbitrary user password reset leading to administrator account takeover",
+    "desc": "The vulnerability allows any authenticated user to change their own password without providing the current password or having an active elevated session. It also allows the attacker to change other users’ passwords if the attacker’s account has Edit users permission (which doesn’t allow changing others’ passwords) and lacks Administrate users permission (which is required to change others’ passwor",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-285"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-09-02",
+    "updated": "2027-01-01",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-ZDSZJH",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-79991",
+    "title": "Authenticated SQL Injection via nested eager-loading criteria",
+    "desc": "Craft CMS GraphQL entry mutation resolvers (saveEntry, deleteEntry) read siteIddirectly from$argumentswithout passing throughArgumentManagerprepareArguments(), which is the function that enforces site-scope filtering via array_intersect against the GraphQL schema’s allowed sites. The query path (ElementResolverprepareElementQuery) correctly calls prepareArguments()`, so queries to unauthorized sit",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-09-02",
+    "updated": "2027-01-01",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-B5BSMM",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-159501",
+    "title": "asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data",
+    "desc": "When a client upgraded a connection to TLS with asyncio.StreamWriter.start_tls(), data that was received before the upgrade but not yet read stayed in the asyncio.StreamReader buffer. Later reads returned that data as if it had been received over TLS. An attacker able to modify the plaintext part of the connection could append data to the server's reply before the handshake, and the application wo",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-349"
+    ],
+    "affected": [
+      {
+        "vendor": "Python Software Foundation",
+        "product": "CPython"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-29",
+    "updated": "2027-01-01",
+    "url": "https://github.com/python/cpython/issues/164495",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-160316",
+    "title": "seerr-team seerr User Settings Notifications API usersettings.ts authorization",
+    "desc": "A security vulnerability has been detected in seerr-team seerr up to 3.5.2. This impacts an unknown function of the file server/routes/user/usersettings.ts of the component User Settings Notifications API. Such manipulation of the argument ID leads to incorrect authorization. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. It is still unclear if this v",
+    "cvss": 2.7,
+    "severity": "LOW",
+    "cwes": [
+      "CWE-863",
+      "CWE-285"
+    ],
+    "affected": [
+      {
+        "vendor": "seerr-team",
+        "product": "seerr"
+      }
+    ],
+    "exploitation": "poc",
+    "isKev": false,
+    "published": "2026-12-27",
+    "updated": "2027-01-01",
+    "url": "https://vuldb.com/vuln/465585",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-156686",
+    "title": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9",
+    "desc": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9 - The resume save task accepted a submitted user id for an existing resume. Registered users can make themselves the owner of the resume of another user and read its personal data. The issue is fixed in version 1.6.0.",
+    "cvss": null,
+    "severity": "",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "joomsky.com",
+        "product": "JS Jobs extension for Joomla"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-26",
+    "updated": "2027-01-01",
+    "url": "https://www.joomsky.com/products/js-jobs.html",
     "source": "CISA Vulnrichment"
   },
   {
@@ -111,28 +308,6 @@
     "published": "2026-12-29",
     "updated": "2027-01-01",
     "url": "https://www.cve.org/CVERecord?id=CVE-2026-162055",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-162674",
-    "title": "ireader media-server through 1.0.0 Heap Buffer Overflow via libmov stsz/stsc",
-    "desc": "ireader media-server through 1.0.0 contains an integer overflow in libmov's mov_read_stsz(), mov_read_stz2() and mov_read_stsc() that leads to a heap buffer overflow. Attackers can supply a crafted MP4 file with a stsz, stz2 or stsc count of 0xFFFFFFFF to wrap the allocation size, causing memory corruption and crashes.",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-190"
-    ],
-    "affected": [
-      {
-        "vendor": "ireader",
-        "product": "media-server"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-30",
-    "updated": "2027-01-01",
-    "url": "https://github.com/ireader/media-server/security/advisories/GHSA-w6gh-f2gc-pv59",
     "source": "CISA Vulnrichment"
   },
   {
@@ -341,28 +516,6 @@
     "published": "2026-10-10",
     "updated": "2027-01-01",
     "url": "https://patchstack.com/database/wordpress/plugin/ultimate-social-media-plus/vulnerability/wordpress-social-share-icons-social-share-buttons-plugin-3-7-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2023-54430",
-    "title": "eventsource 1.0.0 before 2.0.3 Improper Certificate Validation via EventSource Constructor",
-    "desc": "eventsource 1.0.0 before 2.0.3 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omits rejectUnauthorized. Network-positioned attackers can impersonate the event stream server with any certificate to read credentials in request headers and inject forged events.",
-    "cvss": 7.4,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-295"
-    ],
-    "affected": [
-      {
-        "vendor": "EventSource",
-        "product": "eventsource"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-26",
-    "updated": "2027-01-01",
-    "url": "https://github.com/EventSource/eventsource/issues/322",
     "source": "CISA Vulnrichment"
   },
   {
@@ -675,28 +828,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-160790",
-    "title": "MikoPBX before 2026.12.32 Unauthenticated Path Traversal via CDR v2 Playback Endpoint",
-    "desc": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers ca",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-22"
-    ],
-    "affected": [
-      {
-        "vendor": "MIKO",
-        "product": "MikoPBX"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-28",
-    "updated": "2027-01-01",
-    "url": "https://github.com/mikopbx/Core/commit/8ff1d52a1d2933dcf8b398dde0bebe9899b910fe",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-160792",
     "title": "NUglify before 1.24.2 Regular Expression Denial of Service in CssScanner SASS Source-Directive Regex",
     "desc": "NUglify before 1.24.2 contains a regular expression denial of service vulnerability in the CSS scanner that allows attackers who can submit CSS to an application minifying it with NUglify to exhaust CPU. The s_sassSourceDirective regular expression in CssScanner is matched against every /* */ comment without a match timeout, and its overlapping whitespace and path groups cause super-quadratic back",
@@ -917,28 +1048,6 @@
     "source": "CISA Vulnrichment"
   },
   {
-    "cve": "CVE-2026-162547",
-    "title": "Krayin CRM before 2.2.8 Unauthenticated Import File Disclosure via storage/imports",
-    "desc": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an unrestricted file exposure vulnerability that allows unauthenticated remote attackers to access imported CRM data by directly requesting import source files and error reports stored on the publicly linked storage disk. Attackers can enumerate predictable timestamp-based filenames under storage/imports to download sensitiv",
-    "cvss": 8.7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-434"
-    ],
-    "affected": [
-      {
-        "vendor": "krayin",
-        "product": "laravel-crm"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-30",
-    "updated": "2027-01-01",
-    "url": "https://github.com/krayin/laravel-crm/releases/tag/v2.2.8",
-    "source": "CISA Vulnrichment"
-  },
-  {
     "cve": "CVE-2026-162548",
     "title": "Krayin CRM before 2.2.8 Sensitive File Exposure via imports Directory",
     "desc": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains a vulnerability where import source files and error reports are stored under the public web root and given predictable filenames based on a Unix timestamp, allowing unauthenticated attackers to bypass the authenticated ImportController download route. Attackers can enumerate timestamps to directly request files such as impor",
@@ -958,50 +1067,6 @@
     "published": "2026-12-30",
     "updated": "2027-01-01",
     "url": "https://github.com/krayin/laravel-crm/releases/tag/v2.2.8",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-163567",
-    "title": "Jpom before 2.11.17 Cross-Workspace Host Information Disclosure",
-    "desc": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by supplying a foreign machineId parameter to endpoints like processList, disk-info, hw-disk-info, network-interfaces, and machine-info. Attackers can exploit the missing workspace ownership check in Ma",
-    "cvss": 4.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "dromara",
-        "product": "Jpom"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-31",
-    "updated": "2027-01-01",
-    "url": "https://github.com/dromara/Jpom",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-163579",
-    "title": "Jpom before 2.11.17 Cross-Workspace File Disclosure via FileStorageController",
-    "desc": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file metadata by querying GET /file-storage/has-file with a known file MD5, since the handler resolves records without workspace-scoping and bypasses the PermissionInterceptor check applied to LIST method",
-    "cvss": 5.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-639"
-    ],
-    "affected": [
-      {
-        "vendor": "dromara",
-        "product": "Jpom"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-31",
-    "updated": "2027-01-01",
-    "url": "https://github.com/dromara/Jpom",
     "source": "CISA Vulnrichment"
   },
   {
@@ -1224,6 +1289,290 @@
     "published": "2026-12-23",
     "updated": "2027-01-01",
     "url": "https://github.com/haproxy/haproxy/commit/a0799275a26691a792950f46f7898a51beea17cf",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-160790",
+    "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint",
+    "desc": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers ca",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-22"
+    ],
+    "affected": [
+      {
+        "vendor": "MIKO",
+        "product": "MikoPBX"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-28",
+    "updated": "2026-12-31",
+    "url": "https://github.com/mikopbx/Core/commit/8ff1d52a1d2933dcf8b398dde0bebe9899b910fe",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-163567",
+    "title": "Jpom before 2.11.17 Cross-Workspace Host Information Disclosure",
+    "desc": "Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by supplying a foreign machineId parameter to endpoints like processList, disk-info, hw-disk-info, network-interfaces, and machine-info. Attackers can exploit the missing workspace ownership check in Ma",
+    "cvss": 4.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "dromara",
+        "product": "Jpom"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "url": "https://github.com/dromara/Jpom",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-163579",
+    "title": "Jpom before 2.11.17 Cross-Workspace File Disclosure via FileStorageController",
+    "desc": "Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file metadata by querying GET /file-storage/has-file with a known file MD5, since the handler resolves records without workspace-scoping and bypasses the PermissionInterceptor check applied to LIST method",
+    "cvss": 5.3,
+    "severity": "MEDIUM",
+    "cwes": [
+      "CWE-639"
+    ],
+    "affected": [
+      {
+        "vendor": "dromara",
+        "product": "Jpom"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "url": "https://github.com/dromara/Jpom",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-33818",
+    "title": "Enforce maximum recursion depth in encoding/asn1",
+    "desc": "Enforce a recursion limit in Unmarshal to prevent stack exhaustion when parsing deeply-nested, recursive structures.",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [],
+    "affected": [
+      {
+        "vendor": "Go standard library",
+        "product": "encoding/asn1"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-08-13",
+    "updated": "2026-12-31",
+    "url": "https://go.dev/issue/80405",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2023-54430",
+    "title": "eventsource 1.0.0 before 3.0.0 Improper Certificate Validation via EventSource Constructor",
+    "desc": "eventsource 1.0.0 before 2.0.3 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omits rejectUnauthorized. Network-positioned attackers can impersonate the event stream server with any certificate to read credentials in request headers and inject forged events.",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-295"
+    ],
+    "affected": [
+      {
+        "vendor": "EventSource",
+        "product": "eventsource"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-26",
+    "updated": "2026-12-31",
+    "url": "https://github.com/EventSource/eventsource/issues/322",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-105985",
+    "title": "Authenticated RCE via render-components Entry Type overrides",
+    "desc": "Craft CMS 5.10.13.2 contains an authenticated remote code execution vulnerability in the Control Panel action app/render-components.\n\n\n\nAny authenticated user with basic Control Panel access can submit request-controlled component classes and property overrides. By first overriding an EntryType object’s uiLabelFormat and then rendering an Entry that resolves the same request-cached entry type, an ",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1336"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-06",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-PVWH7W",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-115934",
+    "title": "SQL injection leading to privilege escalation",
+    "desc": "An unauthenticated SQL injection can occur on the front end of any site that uses craft.search to perform a search, allowing stacked query execution and enabling escalation to an administrator.\n\n\n\nNote that this only affects MySQL/MariaDB.\n\nImpact  *  SQL injection — The attribute parameter is concatenated into the query unsanitized, and because PDO runs with emulated prepares, stacked statements ",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-11-09",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-Y64NY8",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-115935",
+    "title": "Control panel only API response emulation replaces \"securityKey\" and reaches server RCE",
+    "desc": "The app/process-api-response-headers action accepts fake Craft API response headers from any authenticated control panel user.\n\n\n\nA non-admin user with only accessCp can place newline characters in X-Craft-Plugin-Licenses. Craft passes this value to its .env writer without removing the newlines.\n\n\n\nThis lets the user insert a new attacker-known CRAFT_SECURITY_KEY into .env. After Craft loads that ",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-94"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-23",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-WM3VSE",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-115937",
+    "title": "Unauthenticated payment reuse allows unpaid orders to be marked as paid",
+    "desc": "The Mollie webhook endpoint accepts two independent, attacker-controlled parameters and never verifies that they belong together:\n\n  *  commerceTransactionHash — selects which Craft Commerce transaction is completed\n  *  id — selects which Mollie payment is queried for its status\n\n\n\n\nAn unauthenticated attacker holding any paid Mollie payment ID from the merchant’s account can pair it with any tra",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-345"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "commerce-mollie"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-23",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-6RB2BC",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-115938",
+    "title": "Low privilege condition filter escapes Twig sandbox, recovers \"securityKey\" and reaches RCE",
+    "desc": "Craft CMS allows any authenticated control panel user to submit an element-search condition whose element selector is evaluated as a sandboxed Twig object template. Craft’s allowed column filter delegates property lookup to Yii ArrayHelper, outside Twig’s SecurityPolicy. Repeated single-segment lookups therefore bypass the sandbox’s empty property/method allowlists.\n\n\n\nThe vulnerable condition val",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-1336"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-10-23",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-DRNL9W",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-149920",
+    "title": "Unauthenticated SQL injection via GraphQL \"relatedTo*\" arguments",
+    "desc": "If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately.\n\n\n\nIf you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API.\n\n\n\nPreconditions:\n\n  *  The GraphQL API is reachable, and the public schema is enabled with read access to at least one section.\n  *  Dev Mode is disabled, which is th",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "cwes": [
+      "CWE-89"
+    ],
+    "affected": [
+      {
+        "vendor": "craftcms",
+        "product": "cms"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-10",
+    "updated": "2026-12-31",
+    "url": "https://www.hckrt.com/hacktivity/HCKRT-435GN4",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-162547",
+    "title": "Krayin CRM before 2.2.8 Unauthenticated Import File Disclosure via storage/imports",
+    "desc": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an unrestricted file exposure vulnerability that allows unauthenticated remote attackers to access imported CRM data by directly requesting import source files and error reports stored on the publicly linked storage disk. Attackers can enumerate predictable timestamp-based filenames under storage/imports to download sensitiv",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-434"
+    ],
+    "affected": [
+      {
+        "vendor": "krayin",
+        "product": "laravel-crm"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-30",
+    "updated": "2026-12-31",
+    "url": "https://github.com/krayin/laravel-crm/releases/tag/v2.2.8",
+    "source": "CISA Vulnrichment"
+  },
+  {
+    "cve": "CVE-2026-162674",
+    "title": "ireader media-server through 1.0.0 Heap Buffer Overflow via libmov stsz/stsc",
+    "desc": "ireader media-server through 1.0.0 contains an integer overflow in libmov's mov_read_stsz(), mov_read_stz2() and mov_read_stsc() that leads to a heap buffer overflow. Attackers can supply a crafted MP4 file with a stsz, stz2 or stsc count of 0xFFFFFFFF to wrap the allocation size, causing memory corruption and crashes.",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "cwes": [
+      "CWE-190"
+    ],
+    "affected": [
+      {
+        "vendor": "ireader",
+        "product": "media-server"
+      }
+    ],
+    "exploitation": "none",
+    "isKev": false,
+    "published": "2026-12-30",
+    "updated": "2026-12-31",
+    "url": "https://github.com/ireader/media-server/security/advisories/GHSA-w6gh-f2gc-pv59",
     "source": "CISA Vulnrichment"
   },
   {
@@ -34531,582 +34880,6 @@
     "published": "2026-12-08",
     "updated": "2026-12-31",
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130241",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130243",
-    "title": "Microsoft Authenticator Elevation of Privilege Vulnerability",
-    "desc": "",
-    "cvss": 6.3,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-290"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Authenticator for Android"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130243",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130248",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-415"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130248",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130252",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130252",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130255",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130255",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130257",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130257",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130267",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130267",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130272",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130272",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130274",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 7.5,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130274",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130276",
-    "title": "Microsoft Office Excel Information Disclosure Vulnerability",
-    "desc": "",
-    "cvss": 6.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-908"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130276",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130285",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130285",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130289",
-    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 8.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-122"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130289",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-130316",
-    "title": "Microsoft Office Word Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 7.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-125"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft 365 Apps for Enterprise"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office 365 for Mac"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2021"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC 2024"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Microsoft Office LTSC for Mac 2021"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130316",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-131669",
-    "title": "M365 Copilot Elevation of Privilege Vulnerability",
-    "desc": "",
-    "cvss": 7.8,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-285"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "M365 Copilot for Desktop"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-131677",
-    "title": "Windows WLAN AutoConfig Service Information Disclosure Vulnerability",
-    "desc": "",
-    "cvss": 5.5,
-    "severity": "MEDIUM",
-    "cwes": [
-      "CWE-126"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1607"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1809"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 21H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 22H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 11 Version 24H2"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131677",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-132563",
-    "title": "Windows Quality of Service (QoS) Packet Scheduler Elevation of Privilege Vulnerability",
-    "desc": "",
-    "cvss": 7,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-416"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1607"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1809"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 21H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 22H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 11 Version 24H2"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132563",
-    "source": "CISA Vulnrichment"
-  },
-  {
-    "cve": "CVE-2026-132564",
-    "title": "Windows EAP-TTLS Remote Code Execution Vulnerability",
-    "desc": "",
-    "cvss": 7.1,
-    "severity": "HIGH",
-    "cwes": [
-      "CWE-787"
-    ],
-    "affected": [
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1607"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 1809"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 21H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 10 Version 22H2"
-      },
-      {
-        "vendor": "Microsoft",
-        "product": "Windows 11 Version 24H2"
-      }
-    ],
-    "exploitation": "none",
-    "isKev": false,
-    "published": "2026-12-08",
-    "updated": "2026-12-31",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132564",
     "source": "CISA Vulnrichment"
   }
 ]
